@@ -2,13 +2,13 @@
 // best-of-each-source pools of every char run through ONE combine() pass
 // (the same math a real save uses), no class talents gated. Use topArtifactFlatForClass(classKey).
 // Large file: lazy-load it, don't import statically.
-// Generated 2026-12-01T22:17:40.904Z · 89 players. Refresh: scripts/update-top-artifact.ts.
+// Generated 2026-12-04T14:02:14.788Z · 90 players. Refresh: scripts/update-top-artifact.ts.
 
 type FlatMap = Readonly<Record<string, number>>;
 
 export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
   "all": {
-    "Artifact Find": 3447099025810209300,
+    "Artifact Find": 3465214247984621000,
     "Artifact Find / ☠️ Davey Jones": 16.799999999999997,
     "Artifact Find / ☠️ Davey Jones / Davey Jones": 16.799999999999997,
     "Artifact Find / ☠️ Davey Jones / Davey Jones / Sailing(\"DaveyJonesBonus\", 0, 0)": 16.799999999999997,
@@ -16,7 +16,7 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26)": 7.998674705139815,
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26) / GamingStatType(\"SuperBitType\", 26, 0)": 1,
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26) / Spelunk[6].length": 105,
-    "Artifact Find / ➕ Additive Pool": 86.26043061955077,
+    "Artifact Find / ➕ Additive Pool": 86.71374711955077,
     "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 32)": 302.970297029703,
     "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 32) / ArcadeBonus(32)": 302.970297029703,
     "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 66)": 120.59701492537313,
@@ -29,8 +29,8 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / ➕ Additive Pool / Boat Captain (Artifact Find Chance) / CaptBonusCalc(3, 15)": 2345,
     "Artifact Find / ➕ Additive Pool / Captains of type 6": 500,
     "Artifact Find / ➕ Additive Pool / Captains of type 6 / NONdummies.60": 20,
-    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2)": 1066.76325,
-    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2) / FarmingStuffs(\"StickerBonus\", 2, 99)": 1066.76325,
+    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2)": 1112.0949,
+    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2) / FarmingStuffs(\"StickerBonus\", 2, 99)": 1112.0949,
     "Artifact Find / ➕ Additive Pool / Fauxory Tusk (Artifact 3)": 2674,
     "Artifact Find / ➕ Additive Pool / Fauxory Tusk (Artifact 3) / Sailing(\"ArtifactBonus\", 3, 0)": 2674,
     "Artifact Find / ➕ Additive Pool / Higher Artifact Find Chance Shiny Pet (Breeding 21)": 180,

@@ -13,17 +13,17 @@
 // default tree (they would all resolve to identical numbers anyway).
 // Auto-refreshed by scripts/update-top-talents.ts.
 //
-// Snapshot generated: 2026-12-01T22:20:00.327Z
-// Players scanned: 89
+// Snapshot generated: 2026-12-04T14:03:54.013Z
+// Players scanned: 90
 
 import type { ArkhNode } from "../dropRate/node";
 
-export const HYPO_TALENTS_GENERATED_AT = "2026-12-01T22:20:00.327Z";
-export const HYPO_TALENTS_PLAYERS_SCANNED = 89;
+export const HYPO_TALENTS_GENERATED_AT = "2026-12-04T14:03:54.013Z";
+export const HYPO_TALENTS_PLAYERS_SCANNED = 90;
 
 export const HYPO_DEFAULT_TREE: ArkhNode = {
   "name": "Effective Level",
-  "val": 864,
+  "val": 865,
   "fmt": "raw",
   "note": "Base + Bonus + Super",
   "children": [
@@ -251,7 +251,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
     },
     {
       "name": "Bonus Levels",
-      "val": 298,
+      "val": 299,
       "fmt": "+",
       "children": [
         {
@@ -497,13 +497,13 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Best Mage Lv",
-              "val": 2019,
+              "val": 2020,
               "fmt": "raw",
               "note": "max across account — 1 mage char",
               "children": [
                 {
                   "name": "Char 1 Lv",
-                  "val": 2001,
+                  "val": 2007,
                   "fmt": "raw",
                   "note": "Mirakki — elemental sorcerer (cls 34)"
                 }
@@ -781,7 +781,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
             },
             {
               "name": "Bubble Y2 Active",
-              "val": 1.4999305619850014,
+              "val": 1.4999306691810643,
               "fmt": "raw",
               "note": "0 unless BIG_P is equipped or Sheepie owned; Prisma included"
             },
@@ -801,7 +801,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
         },
         {
           "name": "Equinox Symbols (Dream 10)",
-          "val": 70,
+          "val": 71,
           "fmt": "raw",
           "children": [
             {
@@ -812,7 +812,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
             },
             {
               "name": "Summoning WinBonus 24",
-              "val": 51,
+              "val": 52,
               "fmt": "raw",
               "note": "slot 24 is RAW (no multiplicative chain)",
               "children": [
@@ -824,13 +824,13 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
                 },
                 {
                   "name": "Endless Wins Bonus",
-                  "val": 51,
+                  "val": 52,
                   "fmt": "raw",
                   "note": "floor(wins/40) × perCycle + partial cycle",
                   "children": [
                     {
                       "name": "Endless Wins Count",
-                      "val": 407,
+                      "val": 416,
                       "fmt": "raw",
                       "note": "OLA[319] — total endless summoning victories"
                     },
@@ -888,7 +888,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Player Lv",
-              "val": 2086,
+              "val": 2091,
               "fmt": "raw",
               "note": "Lv0[0]"
             }
@@ -958,7 +958,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
 export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
   "Elemental_Sorcerer": {
     "name": "Effective Level",
-    "val": 871,
+    "val": 872,
     "fmt": "raw",
     "note": "Base + Bonus + Super",
     "children": [
@@ -1186,7 +1186,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
       },
       {
         "name": "Bonus Levels",
-        "val": 305,
+        "val": 306,
         "fmt": "+",
         "children": [
           {
@@ -1432,13 +1432,13 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Best Mage Lv",
-                "val": 2019,
+                "val": 2020,
                 "fmt": "raw",
                 "note": "max across account — 1 mage char",
                 "children": [
                   {
                     "name": "Char 1 Lv",
-                    "val": 2001,
+                    "val": 2007,
                     "fmt": "raw",
                     "note": "Mirakki — elemental sorcerer (cls 34) — ACTIVE char (gets Family Guy buff if it wins the slot)"
                   }
@@ -1716,7 +1716,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
               },
               {
                 "name": "Bubble Y2 Active",
-                "val": 1.4999305619850014,
+                "val": 1.4999306691810643,
                 "fmt": "raw",
                 "note": "0 unless BIG_P is equipped or Sheepie owned; Prisma included"
               },
@@ -1736,7 +1736,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
           },
           {
             "name": "Equinox Symbols (Dream 10)",
-            "val": 70,
+            "val": 71,
             "fmt": "raw",
             "children": [
               {
@@ -1747,7 +1747,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
               },
               {
                 "name": "Summoning WinBonus 24",
-                "val": 51,
+                "val": 52,
                 "fmt": "raw",
                 "note": "slot 24 is RAW (no multiplicative chain)",
                 "children": [
@@ -1759,13 +1759,13 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
                   },
                   {
                     "name": "Endless Wins Bonus",
-                    "val": 51,
+                    "val": 52,
                     "fmt": "raw",
                     "note": "floor(wins/40) × perCycle + partial cycle",
                     "children": [
                       {
                         "name": "Endless Wins Count",
-                        "val": 407,
+                        "val": 416,
                         "fmt": "raw",
                         "note": "OLA[319] — total endless summoning victories"
                       },
@@ -1823,7 +1823,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Player Lv",
-                "val": 2086,
+                "val": 2091,
                 "fmt": "raw",
                 "note": "Lv0[0]"
               }
