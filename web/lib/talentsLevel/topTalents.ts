@@ -13,17 +13,17 @@
 // default tree (they would all resolve to identical numbers anyway).
 // Auto-refreshed by scripts/update-top-talents.ts.
 //
-// Snapshot generated: 2026-12-04T14:03:54.013Z
-// Players scanned: 90
+// Snapshot generated: 2026-12-07T14:45:13.881Z
+// Players scanned: 95
 
 import type { ArkhNode } from "../dropRate/node";
 
-export const HYPO_TALENTS_GENERATED_AT = "2026-12-04T14:03:54.013Z";
-export const HYPO_TALENTS_PLAYERS_SCANNED = 90;
+export const HYPO_TALENTS_GENERATED_AT = "2026-12-07T14:45:13.881Z";
+export const HYPO_TALENTS_PLAYERS_SCANNED = 95;
 
 export const HYPO_DEFAULT_TREE: ArkhNode = {
   "name": "Effective Level",
-  "val": 865,
+  "val": 866,
   "fmt": "raw",
   "note": "Base + Bonus + Super",
   "children": [
@@ -251,7 +251,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
     },
     {
       "name": "Bonus Levels",
-      "val": 299,
+      "val": 300,
       "fmt": "+",
       "children": [
         {
@@ -497,7 +497,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Best Mage Lv",
-              "val": 2020,
+              "val": 2024,
               "fmt": "raw",
               "note": "max across account — 1 mage char",
               "children": [
@@ -882,13 +882,13 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
         },
         {
           "name": "Super Bit 47 Lv Bonus",
-          "val": 15,
+          "val": 16,
           "fmt": "raw",
           "note": "max(0, floor((Lv − 500)/100))",
           "children": [
             {
               "name": "Player Lv",
-              "val": 2091,
+              "val": 2100,
               "fmt": "raw",
               "note": "Lv0[0]"
             }
@@ -958,7 +958,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
 export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
   "Elemental_Sorcerer": {
     "name": "Effective Level",
-    "val": 872,
+    "val": 873,
     "fmt": "raw",
     "note": "Base + Bonus + Super",
     "children": [
@@ -1186,7 +1186,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
       },
       {
         "name": "Bonus Levels",
-        "val": 306,
+        "val": 307,
         "fmt": "+",
         "children": [
           {
@@ -1432,7 +1432,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Best Mage Lv",
-                "val": 2020,
+                "val": 2024,
                 "fmt": "raw",
                 "note": "max across account — 1 mage char",
                 "children": [
@@ -1817,13 +1817,13 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
           },
           {
             "name": "Super Bit 47 Lv Bonus",
-            "val": 15,
+            "val": 16,
             "fmt": "raw",
             "note": "max(0, floor((Lv − 500)/100))",
             "children": [
               {
                 "name": "Player Lv",
-                "val": 2091,
+                "val": 2100,
                 "fmt": "raw",
                 "note": "Lv0[0]"
               }
