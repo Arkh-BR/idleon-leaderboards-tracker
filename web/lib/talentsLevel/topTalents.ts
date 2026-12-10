@@ -13,12 +13,12 @@
 // default tree (they would all resolve to identical numbers anyway).
 // Auto-refreshed by scripts/update-top-talents.ts.
 //
-// Snapshot generated: 2026-12-07T14:45:13.881Z
+// Snapshot generated: 2026-12-10T19:20:11.847Z
 // Players scanned: 95
 
 import type { ArkhNode } from "../dropRate/node";
 
-export const HYPO_TALENTS_GENERATED_AT = "2026-12-07T14:45:13.881Z";
+export const HYPO_TALENTS_GENERATED_AT = "2026-12-10T19:20:11.847Z";
 export const HYPO_TALENTS_PLAYERS_SCANNED = 95;
 
 export const HYPO_DEFAULT_TREE: ArkhNode = {
@@ -497,7 +497,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Best Mage Lv",
-              "val": 2024,
+              "val": 2025,
               "fmt": "raw",
               "note": "max across account — 1 mage char",
               "children": [
@@ -781,7 +781,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
             },
             {
               "name": "Bubble Y2 Active",
-              "val": 1.4999306691810643,
+              "val": 1.4999316502589317,
               "fmt": "raw",
               "note": "0 unless BIG_P is equipped or Sheepie owned; Prisma included"
             },
@@ -888,7 +888,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Player Lv",
-              "val": 2100,
+              "val": 2102,
               "fmt": "raw",
               "note": "Lv0[0]"
             }
@@ -1432,7 +1432,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Best Mage Lv",
-                "val": 2024,
+                "val": 2025,
                 "fmt": "raw",
                 "note": "max across account — 1 mage char",
                 "children": [
@@ -1716,7 +1716,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
               },
               {
                 "name": "Bubble Y2 Active",
-                "val": 1.4999306691810643,
+                "val": 1.4999316502589317,
                 "fmt": "raw",
                 "note": "0 unless BIG_P is equipped or Sheepie owned; Prisma included"
               },
@@ -1823,7 +1823,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Player Lv",
-                "val": 2100,
+                "val": 2102,
                 "fmt": "raw",
                 "note": "Lv0[0]"
               }
@@ -1927,7 +1927,7 @@ export const STAR_TALENT_CEILING: Readonly<Record<number, number>> = {
   "635": 100,
   "636": 101,
   "637": 101,
-  "638": 101,
+  "638": 100,
   "639": 100,
   "640": 101,
   "641": 440,

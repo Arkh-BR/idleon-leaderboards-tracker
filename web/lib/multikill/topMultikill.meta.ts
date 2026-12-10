@@ -2,9 +2,9 @@
 // imported). The path table lives in topMultikill.ts and is lazy-loaded.
 // Both auto-refreshed by scripts/update-top-multikill.ts.
 
-export const TOP_MULTIKILL_GENERATED_AT = "2026-12-07T14:40:09.703Z";
+export const TOP_MULTIKILL_GENERATED_AT = "2026-12-10T19:15:31.941Z";
 export const TOP_MULTIKILL_PLAYERS_SCANNED = 95;
 // Best Multikill a single CLASS's best-of-each-source build reaches.
-export const TOP_MULTIKILL_HYPOTHETICAL_TOTAL = 136832;
+export const TOP_MULTIKILL_HYPOTHETICAL_TOTAL = 136851;
 // Highest Multikill of a single real player, for context.
-export const TOP_MULTIKILL_BEST = {"player":"PerkOne","char":"PerkOne","total":121747};
+export const TOP_MULTIKILL_BEST = {"player":"Arlong","char":"MyWifeLeftMe","total":119871};
