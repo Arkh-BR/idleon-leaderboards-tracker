@@ -2,13 +2,13 @@
 // best-of-each-source pools of every char run through ONE combine() pass
 // (the same math a real save uses), no class talents gated. Use topArtifactFlatForClass(classKey).
 // Large file: lazy-load it, don't import statically.
-// Generated 2026-12-10T19:17:58.418Z · 95 players. Refresh: scripts/update-top-artifact.ts.
+// Generated 2026-12-13T18:54:56.185Z · 93 players. Refresh: scripts/update-top-artifact.ts.
 
 type FlatMap = Readonly<Record<string, number>>;
 
 export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
   "all": {
-    "Artifact Find": 3557052281396973000,
+    "Artifact Find": 3594160759483070500,
     "Artifact Find / ☠️ Davey Jones": 16.799999999999997,
     "Artifact Find / ☠️ Davey Jones / Davey Jones": 16.799999999999997,
     "Artifact Find / ☠️ Davey Jones / Davey Jones / Sailing(\"DaveyJonesBonus\", 0, 0)": 16.799999999999997,
@@ -16,11 +16,11 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26)": 7.998674705139815,
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26) / GamingStatType(\"SuperBitType\", 26, 0)": 1,
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26) / Spelunk[6].length": 105,
-    "Artifact Find / ➕ Additive Pool": 87.19154315247525,
+    "Artifact Find / ➕ Additive Pool": 86.47043061955077,
     "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 32)": 302.970297029703,
     "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 32) / ArcadeBonus(32)": 302.970297029703,
-    "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 66)": 181.78217821782178,
-    "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 66) / ArcadeBonus(66)": 181.78217821782178,
+    "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 66)": 120.59701492537313,
+    "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 66) / ArcadeBonus(66)": 120.59701492537313,
     "Artifact Find / ➕ Additive Pool / Artifact Find Chance (Vault 63)": 955.2,
     "Artifact Find / ➕ Additive Pool / Artifact Find Chance (Vault 63) / Summoning(\"VaultUpgBonus\", 63, 0)": 955.2,
     "Artifact Find / ➕ Additive Pool / Artifact Pilfering (Bribe 34)": 20,
@@ -29,8 +29,8 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / ➕ Additive Pool / Boat Captain (Artifact Find Chance) / CaptBonusCalc(3, 15)": 2345,
     "Artifact Find / ➕ Additive Pool / Captains of type 6": 500,
     "Artifact Find / ➕ Additive Pool / Captains of type 6 / NONdummies.60": 20,
-    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2)": 1077.68934,
-    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2) / FarmingStuffs(\"StickerBonus\", 2, 99)": 1077.68934,
+    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2)": 1066.76325,
+    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2) / FarmingStuffs(\"StickerBonus\", 2, 99)": 1066.76325,
     "Artifact Find / ➕ Additive Pool / Fauxory Tusk (Artifact 3)": 2695,
     "Artifact Find / ➕ Additive Pool / Fauxory Tusk (Artifact 3) / Sailing(\"ArtifactBonus\", 3, 0)": 2695,
     "Artifact Find / ➕ Additive Pool / Higher Artifact Find Chance Shiny Pet (Breeding 21)": 180,
@@ -99,18 +99,18 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / 📜 Artifact Find (Lore Episode 3) / Artifact Find (Lore Episode 3) / Thingies(\"LoreEpiBon\", 3, 0) / DNSM.TomeQTYtot / Tome.dropRateMap": 4678130.025717856,
     "Artifact Find / 📜 Artifact Find (Lore Episode 3) / Artifact Find (Lore Episode 3) / Thingies(\"LoreEpiBon\", 3, 0) / DNSM.TomeQTYtot / Tome.totalPoints": 56424,
     "Artifact Find / 📜 Artifact Find (Lore Episode 3) / Artifact Find (Lore Episode 3) / Thingies(\"LoreEpiBon\", 3, 0) / DNSM.TomeQTYtot / TotalQuestsComplete": 317,
-    "Artifact Find / 🔘 Artifact Odds (Minehead Button 3)": 2.673797499999999,
-    "Artifact Find / 🔘 Artifact Odds (Minehead Button 3) / Artifact Odds (Minehead Button 3)": 167.37974999999994,
-    "Artifact Find / 🔘 Artifact Odds (Minehead Button 3) / Artifact Odds (Minehead Button 3) / Minehead(\"Button_Bonuses\", 3, 0)": 167.37974999999994,
+    "Artifact Find / 🔘 Artifact Odds (Minehead Button 3)": 2.686251249999999,
+    "Artifact Find / 🔘 Artifact Odds (Minehead Button 3) / Artifact Odds (Minehead Button 3)": 168.62512499999985,
+    "Artifact Find / 🔘 Artifact Odds (Minehead Button 3) / Artifact Odds (Minehead Button 3) / Minehead(\"Button_Bonuses\", 3, 0)": 168.62512499999985,
     "Artifact Find / 🔬 The Maw (Research Grid 106)": 2.8449999999999998,
     "Artifact Find / 🔬 The Maw (Research Grid 106) / The Maw (Research Grid 106)": 184.5,
     "Artifact Find / 🔬 The Maw (Research Grid 106) / The Maw (Research Grid 106) / ResearchStuff(\"Grid_Bonus\", 106, 0)": 184.5,
     "Artifact Find / 🗳️ Weekly Vote": 4.2462217821782176,
     "Artifact Find / 🗳️ Weekly Vote / Artifact Find (Weekly Vote 20)": 324.6221782178218,
     "Artifact Find / 🗳️ Weekly Vote / Artifact Find (Weekly Vote 20) / Summoning(\"VotingBonusz\", 20, 0)": 324.6221782178218,
-    "Artifact Find / 🗿 Justice Monument": 230.7,
-    "Artifact Find / 🗿 Justice Monument / Justice Monument: Artifact Find Chance": 22970,
-    "Artifact Find / 🗿 Justice Monument / Justice Monument: Artifact Find Chance / Holes(\"MonumentROGbonuses\", 1, 2)": 22970,
+    "Artifact Find / 🗿 Justice Monument": 233.961,
+    "Artifact Find / 🗿 Justice Monument / Justice Monument: Artifact Find Chance": 23296.100000000002,
+    "Artifact Find / 🗿 Justice Monument / Justice Monument: Artifact Find Chance / Holes(\"MonumentROGbonuses\", 1, 2)": 23296.100000000002,
     "Artifact Find / 🦈 Killroy Skull Shop (Artifact Find)": 1.9221183800623054,
     "Artifact Find / 🦈 Killroy Skull Shop (Artifact Find) / Artifact Find Chance (Killroy Skull Shop 11)": 1.9221183800623054,
     "Artifact Find / 🦈 Killroy Skull Shop (Artifact Find) / Artifact Find Chance (Killroy Skull Shop 11) / RandomEvent(\"KillroyBonuses\", 0, 0)": 1.9221183800623054,
