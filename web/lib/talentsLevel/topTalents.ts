@@ -13,13 +13,13 @@
 // default tree (they would all resolve to identical numbers anyway).
 // Auto-refreshed by scripts/update-top-talents.ts.
 //
-// Snapshot generated: 2026-12-13T18:57:09.899Z
-// Players scanned: 93
+// Snapshot generated: 2026-12-16T15:11:24.446Z
+// Players scanned: 96
 
 import type { ArkhNode } from "../dropRate/node";
 
-export const HYPO_TALENTS_GENERATED_AT = "2026-12-13T18:57:09.899Z";
-export const HYPO_TALENTS_PLAYERS_SCANNED = 93;
+export const HYPO_TALENTS_GENERATED_AT = "2026-12-16T15:11:24.446Z";
+export const HYPO_TALENTS_PLAYERS_SCANNED = 96;
 
 export const HYPO_DEFAULT_TREE: ArkhNode = {
   "name": "Effective Level",
@@ -31,13 +31,13 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
       "name": "Base Level",
       "val": 441,
       "fmt": "raw",
-      "note": "min(invested, cap) — owner: Morakki",
+      "note": "min(invested, cap) — owner: Dragami",
       "children": [
         {
           "name": "Points Invested",
           "val": 441,
           "fmt": "raw",
-          "note": "actual save — owner: Morakki"
+          "note": "actual save — owner: Dragami"
         },
         {
           "name": "Max Book Lv Cap",
@@ -264,13 +264,13 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
               "name": "Base Level",
               "val": 441,
               "fmt": "raw",
-              "note": "min(invested, cap) — owner: Morakki",
+              "note": "min(invested, cap) — owner: Dragami",
               "children": [
                 {
                   "name": "Points Invested",
                   "val": 441,
                   "fmt": "raw",
-                  "note": "actual save — owner: Morakki"
+                  "note": "actual save — owner: Dragami"
                 },
                 {
                   "name": "Max Book Lv Cap",
@@ -497,15 +497,15 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Best Mage Lv",
-              "val": 2030,
+              "val": 2008,
               "fmt": "raw",
               "note": "max across account — 1 mage char",
               "children": [
                 {
-                  "name": "Char 1 Lv",
-                  "val": 2007,
+                  "name": "Char 5 Lv",
+                  "val": 1988,
                   "fmt": "raw",
-                  "note": "Mirakki — elemental sorcerer (cls 34)"
+                  "note": "Dragamino — elemental sorcerer (cls 34)"
                 }
               ]
             },
@@ -781,7 +781,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
             },
             {
               "name": "Bubble Y2 Active",
-              "val": 1.4999763834384927,
+              "val": 1.4999154891488067,
               "fmt": "raw",
               "note": "0 unless BIG_P is equipped or Sheepie owned; Prisma included"
             },
@@ -966,13 +966,13 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
         "name": "Base Level",
         "val": 441,
         "fmt": "raw",
-        "note": "min(invested, cap) — owner: Morakki",
+        "note": "min(invested, cap) — owner: Dragami",
         "children": [
           {
             "name": "Points Invested",
             "val": 441,
             "fmt": "raw",
-            "note": "actual save — owner: Morakki"
+            "note": "actual save — owner: Dragami"
           },
           {
             "name": "Max Book Lv Cap",
@@ -1199,13 +1199,13 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
                 "name": "Base Level",
                 "val": 441,
                 "fmt": "raw",
-                "note": "min(invested, cap) — owner: Morakki",
+                "note": "min(invested, cap) — owner: Dragami",
                 "children": [
                   {
                     "name": "Points Invested",
                     "val": 441,
                     "fmt": "raw",
-                    "note": "actual save — owner: Morakki"
+                    "note": "actual save — owner: Dragami"
                   },
                   {
                     "name": "Max Book Lv Cap",
@@ -1432,15 +1432,15 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Best Mage Lv",
-                "val": 2030,
+                "val": 2008,
                 "fmt": "raw",
                 "note": "max across account — 1 mage char",
                 "children": [
                   {
-                    "name": "Char 1 Lv",
-                    "val": 2007,
+                    "name": "Char 5 Lv",
+                    "val": 1988,
                     "fmt": "raw",
-                    "note": "Mirakki — elemental sorcerer (cls 34) — ACTIVE char (gets Family Guy buff if it wins the slot)"
+                    "note": "Dragamino — elemental sorcerer (cls 34) — ACTIVE char (gets Family Guy buff if it wins the slot)"
                   }
                 ]
               },
@@ -1716,7 +1716,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
               },
               {
                 "name": "Bubble Y2 Active",
-                "val": 1.4999763834384927,
+                "val": 1.4999154891488067,
                 "fmt": "raw",
                 "note": "0 unless BIG_P is equipped or Sheepie owned; Prisma included"
               },
@@ -1930,13 +1930,13 @@ export const STAR_TALENT_CEILING: Readonly<Record<number, number>> = {
   "638": 100,
   "639": 100,
   "640": 101,
-  "641": 440,
+  "641": 441,
   "642": 441,
   "643": 441,
   "644": 441,
-  "645": 440,
+  "645": 441,
   "646": 441,
-  "647": 439,
+  "647": 440,
   "649": 200,
   "650": 200,
   "651": 100,
