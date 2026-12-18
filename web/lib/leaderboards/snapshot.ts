@@ -3,10 +3,10 @@ import type { LbMeta } from "./types";
 
 export type BoardCutoffs = { top10?: number; top100?: number; lowerIsBetter: boolean; firstSeen: string };
 export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<string, BoardCutoffs> } = {
- "generatedAt": "2026-12-17T11:59:31.862Z",
+ "generatedAt": "2026-12-18T11:39:22.122Z",
  "meta": {
-  "createdAt": 1797507061108,
-  "totalPlayers": 4454,
+  "createdAt": 1797593467064,
+  "totalPlayers": 4494,
   "tabs": [
    {
     "key": "account",
@@ -21,7 +21,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 2.2353943056750925e+64,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Totals"
        },
@@ -29,9 +29,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalLevels",
         "label": "Total Levels",
         "notation": "default",
-        "top": 22505,
+        "top": 22515,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Totals"
        },
@@ -39,9 +39,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalCards",
         "label": "Total Cards",
         "notation": "default",
-        "top": 10436858536338446000,
+        "top": 10436961072037673000,
         "topTies": 1,
-        "players": 4452,
+        "players": 4492,
         "maxed": false,
         "section": "Totals"
        },
@@ -49,9 +49,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalGreenStacks",
         "label": "Total Green Stacks",
         "notation": "default",
-        "top": 460,
-        "topTies": 1,
-        "players": 4265,
+        "top": 464,
+        "topTies": 2,
+        "players": 4295,
         "maxed": false,
         "section": "Totals"
        },
@@ -61,7 +61,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1940,
         "topTies": 1,
-        "players": 4453,
+        "players": 4493,
         "maxed": false,
         "section": "Totals"
        },
@@ -69,9 +69,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalTomePoints",
         "label": "Total Tome Points",
         "notation": "default",
-        "top": 56681,
+        "top": 56686,
         "topTies": 1,
-        "players": 4402,
+        "players": 4437,
         "maxed": false,
         "section": "Totals"
        },
@@ -81,7 +81,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1069684.9283333367,
         "topTies": 1,
-        "players": 4451,
+        "players": 4491,
         "maxed": false,
         "section": "Totals"
        },
@@ -91,7 +91,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 268,
         "topTies": 2,
-        "players": 2702,
+        "players": 2756,
         "maxed": false,
         "section": "Totals"
        },
@@ -101,7 +101,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 335,
         "topTies": 2,
-        "players": 2703,
+        "players": 2757,
         "maxed": false,
         "section": "Totals"
        },
@@ -111,7 +111,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 495,
         "topTies": 3,
-        "players": 2697,
+        "players": 2751,
         "maxed": false,
         "section": "Totals"
        },
@@ -119,9 +119,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalUpgradeVaultLevels",
         "label": "Total Upgrade Vault Levels",
         "notation": "default",
-        "top": 20251,
+        "top": 20259,
         "topTies": 1,
-        "players": 2702,
+        "players": 2755,
         "maxed": false,
         "section": "Totals"
        },
@@ -131,7 +131,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 68,
         "topTies": 1,
-        "players": 4319,
+        "players": 4350,
         "maxed": false,
         "section": "Totals"
        },
@@ -141,7 +141,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1803,
         "topTies": 1,
-        "players": 2694,
+        "players": 2748,
         "maxed": false,
         "section": "Totals"
        },
@@ -151,7 +151,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 280348.8822407009,
         "topTies": 1,
-        "players": 2679,
+        "players": 2733,
         "maxed": false,
         "section": "Totals"
        }
@@ -166,7 +166,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 794,
         "topTies": 1,
-        "players": 4436,
+        "players": 4474,
         "maxed": false,
         "section": "High Scores"
        },
@@ -176,7 +176,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 465,
         "topTies": 1,
-        "players": 4389,
+        "players": 4426,
         "maxed": false,
         "section": "High Scores"
        },
@@ -186,7 +186,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1236,
         "topTies": 1,
-        "players": 4383,
+        "players": 4417,
         "maxed": false,
         "section": "High Scores"
        },
@@ -196,7 +196,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 806,
         "topTies": 1,
-        "players": 4378,
+        "players": 4415,
         "maxed": false,
         "section": "High Scores"
        },
@@ -206,7 +206,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 258,
         "topTies": 1,
-        "players": 4291,
+        "players": 4324,
         "maxed": false,
         "section": "High Scores"
        },
@@ -216,7 +216,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 380,
         "topTies": 1,
-        "players": 4435,
+        "players": 4474,
         "maxed": false,
         "section": "High Scores"
        },
@@ -226,7 +226,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 2835,
         "topTies": 1,
-        "players": 4408,
+        "players": 4443,
         "maxed": false,
         "section": "High Scores"
        }
@@ -239,9 +239,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "highestMegafeather",
         "label": "Highest Megafeather",
         "notation": "default",
-        "top": 43,
-        "topTies": 5,
-        "players": 4409,
+        "top": 44,
+        "topTies": 1,
+        "players": 4445,
         "maxed": false,
         "section": "Clickers"
        },
@@ -250,8 +250,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Highest Mega Fish",
         "notation": "default",
         "top": 30,
-        "topTies": 1,
-        "players": 4368,
+        "topTies": 9,
+        "players": 4400,
         "maxed": false,
         "section": "Clickers"
        },
@@ -261,7 +261,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 23,
         "topTies": 15,
-        "players": 4375,
+        "players": 4408,
         "maxed": false,
         "section": "Clickers"
        }
@@ -282,7 +282,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 137894036,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Stats"
        },
@@ -292,7 +292,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 113931622,
         "topTies": 1,
-        "players": 4453,
+        "players": 4493,
         "maxed": false,
         "section": "Stats"
        },
@@ -300,9 +300,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "wisdom",
         "label": "Wisdom",
         "notation": "default",
-        "top": 114659680,
+        "top": 113351773,
         "topTies": 1,
-        "players": 4453,
+        "players": 4493,
         "maxed": false,
         "section": "Stats"
        },
@@ -312,7 +312,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 47854997,
         "topTies": 1,
-        "players": 4453,
+        "players": 4493,
         "maxed": false,
         "section": "Stats"
        },
@@ -322,7 +322,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 2109,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Stats"
        },
@@ -330,9 +330,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "dropRate",
         "label": "Drop Rate",
         "notation": "multiplier",
-        "top": 13444015.134933617,
+        "top": 11767744.461958408,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Stats"
        },
@@ -340,9 +340,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "cashMulti",
         "label": "Cash Multi",
         "notation": "default",
-        "top": 6.980359131025345e+39,
+        "top": 6.999043869801487e+39,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Stats"
        },
@@ -352,7 +352,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 4363419383575.7153,
         "topTies": 1,
-        "players": 4452,
+        "players": 4492,
         "maxed": false,
         "section": "Stats"
        },
@@ -362,7 +362,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1.3319393044216959e+41,
         "topTies": 1,
-        "players": 4404,
+        "players": 4444,
         "maxed": false,
         "section": "Stats"
        },
@@ -370,9 +370,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "hp",
         "label": "HP",
         "notation": "default",
-        "top": 7414559131960429,
+        "top": 5471637907436800,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Stats"
        },
@@ -382,7 +382,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 15326967540.717882,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Stats"
        }
@@ -397,7 +397,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 17123,
         "topTies": 1,
-        "players": 4157,
+        "players": 4185,
         "maxed": false,
         "section": "Death Bringer"
        },
@@ -407,7 +407,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 100814629629820550000,
         "topTies": 1,
-        "players": 4157,
+        "players": 4185,
         "maxed": false,
         "section": "Death Bringer"
        }
@@ -422,7 +422,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 51066,
         "topTies": 1,
-        "players": 4137,
+        "players": 4166,
         "maxed": false,
         "section": "Wind Walker"
        },
@@ -432,7 +432,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 8.436660511218131e+21,
         "topTies": 1,
-        "players": 4138,
+        "players": 4167,
         "maxed": false,
         "section": "Wind Walker"
        },
@@ -442,7 +442,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 131,
         "topTies": 15,
-        "players": 4020,
+        "players": 4049,
         "maxed": false,
         "section": "Wind Walker"
        }
@@ -457,7 +457,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 10738,
         "topTies": 1,
-        "players": 4064,
+        "players": 4092,
         "maxed": false,
         "section": "Arcane Cultist"
        },
@@ -467,7 +467,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 867629832316218200000,
         "topTies": 1,
-        "players": 4009,
+        "players": 4035,
         "maxed": false,
         "section": "Arcane Cultist"
        },
@@ -477,7 +477,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "multiplier",
         "top": 1.6641171813143312,
         "topTies": 1,
-        "players": 3141,
+        "players": 3171,
         "maxed": false,
         "section": "Arcane Cultist"
        }
@@ -490,9 +490,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalRoyalArmoryUpgrades",
         "label": "Total Royal Armory Upgrades",
         "notation": "default",
-        "top": 4910,
+        "top": 4911,
         "topTies": 1,
-        "players": 3806,
+        "players": 3836,
         "maxed": false,
         "section": "Royal Guardian"
        },
@@ -502,7 +502,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 6779,
         "topTies": 1,
-        "players": 3234,
+        "players": 3258,
         "maxed": false,
         "section": "Royal Guardian"
        },
@@ -512,7 +512,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 180,
         "topTies": 1,
-        "players": 3673,
+        "players": 3703,
         "maxed": false,
         "section": "Royal Guardian"
        },
@@ -522,7 +522,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 72,
         "topTies": 1,
-        "players": 3641,
+        "players": 3684,
         "maxed": false,
         "section": "Royal Guardian"
        },
@@ -530,9 +530,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "highestOutpostResourceRate",
         "label": "Highest Outpost Resource Rate",
         "notation": "default",
-        "top": 5.619247812096178e+22,
+        "top": 6.201397978853164e+22,
         "topTies": 1,
-        "players": 3641,
+        "players": 3684,
         "maxed": false,
         "section": "Royal Guardian"
        }
@@ -551,9 +551,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalSkillsLevels",
         "label": "Total Skills Levels",
         "notation": "default",
-        "top": 174051,
+        "top": 174467,
         "topTies": 1,
-        "players": 4452,
+        "players": 4492,
         "maxed": false,
         "section": "Skills"
        },
@@ -561,9 +561,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "mining",
         "label": "Mining",
         "notation": "default",
-        "top": 664,
+        "top": 673,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Skills"
        },
@@ -573,7 +573,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 292,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Skills"
        },
@@ -583,7 +583,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 358,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Skills"
        },
@@ -593,7 +593,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 351,
         "topTies": 1,
-        "players": 4443,
+        "players": 4482,
         "maxed": false,
         "section": "Skills"
        },
@@ -603,7 +603,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 302,
         "topTies": 1,
-        "players": 4443,
+        "players": 4482,
         "maxed": false,
         "section": "Skills"
        },
@@ -613,7 +613,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 372,
         "topTies": 1,
-        "players": 4443,
+        "players": 4482,
         "maxed": false,
         "section": "Skills"
        },
@@ -623,7 +623,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 254,
         "topTies": 1,
-        "players": 4404,
+        "players": 4441,
         "maxed": false,
         "section": "Skills"
        },
@@ -631,9 +631,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "construction",
         "label": "Construction",
         "notation": "default",
-        "top": 7972,
+        "top": 7974,
         "topTies": 1,
-        "players": 4404,
+        "players": 4441,
         "maxed": false,
         "section": "Skills"
        },
@@ -643,7 +643,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 288,
         "topTies": 1,
-        "players": 4404,
+        "players": 4441,
         "maxed": false,
         "section": "Skills"
        },
@@ -653,7 +653,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 312,
         "topTies": 1,
-        "players": 4365,
+        "players": 4398,
         "maxed": false,
         "section": "Skills"
        },
@@ -663,7 +663,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 250,
         "topTies": 1,
-        "players": 4368,
+        "players": 4400,
         "maxed": false,
         "section": "Skills"
        },
@@ -673,7 +673,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1167,
         "topTies": 1,
-        "players": 4365,
+        "players": 4398,
         "maxed": false,
         "section": "Skills"
        },
@@ -683,7 +683,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 387,
         "topTies": 1,
-        "players": 4288,
+        "players": 4315,
         "maxed": false,
         "section": "Skills"
        },
@@ -693,7 +693,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1109,
         "topTies": 1,
-        "players": 4288,
+        "players": 4315,
         "maxed": false,
         "section": "Skills"
        },
@@ -703,7 +703,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 616,
         "topTies": 2,
-        "players": 4288,
+        "players": 4315,
         "maxed": false,
         "section": "Skills"
        },
@@ -713,7 +713,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 730,
         "topTies": 1,
-        "players": 4235,
+        "players": 4261,
         "maxed": false,
         "section": "Skills"
        },
@@ -723,7 +723,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1646,
         "topTies": 1,
-        "players": 4235,
+        "players": 4261,
         "maxed": false,
         "section": "Skills"
        },
@@ -733,7 +733,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 342,
         "topTies": 1,
-        "players": 4235,
+        "players": 4261,
         "maxed": false,
         "section": "Skills"
        },
@@ -743,7 +743,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 832,
         "topTies": 1,
-        "players": 4043,
+        "players": 4071,
         "maxed": false,
         "section": "Skills"
        },
@@ -753,7 +753,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 111,
         "topTies": 1,
-        "players": 4261,
+        "players": 4287,
         "maxed": false,
         "section": "Skills"
        }
@@ -774,7 +774,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 2.3662204943534934e+48,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Damage & Kills"
        },
@@ -782,9 +782,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "monstersKilled",
         "label": "Monsters Killed",
         "notation": "default",
-        "top": 282584981622508060000,
+        "top": 288931670929739940000,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Damage & Kills"
        },
@@ -794,7 +794,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 277475619580012700000,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Damage & Kills"
        },
@@ -804,7 +804,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 500931,
         "topTies": 1,
-        "players": 4380,
+        "players": 4415,
         "maxed": false,
         "section": "Damage & Kills"
        },
@@ -814,7 +814,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 86,
         "topTies": 1,
-        "players": 4292,
+        "players": 4323,
         "maxed": false,
         "section": "Damage & Kills"
        },
@@ -824,7 +824,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 207,
         "topTies": 1,
-        "players": 3892,
+        "players": 3920,
         "maxed": false,
         "section": "Damage & Kills"
        },
@@ -834,7 +834,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1825,
         "topTies": 1,
-        "players": 2695,
+        "players": 2749,
         "maxed": false,
         "section": "Damage & Kills"
        },
@@ -843,8 +843,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Celestial Skulls",
         "notation": "default",
         "top": 80,
-        "topTies": 18,
-        "players": 618,
+        "topTies": 22,
+        "players": 694,
         "maxed": false,
         "section": "Damage & Kills"
        },
@@ -854,7 +854,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 10228517,
         "topTies": 1,
-        "players": 3751,
+        "players": 3776,
         "maxed": false,
         "section": "Damage & Kills"
        }
@@ -869,7 +869,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 362558067,
         "topTies": 1,
-        "players": 4321,
+        "players": 4352,
         "maxed": false,
         "section": "Class Kills"
        },
@@ -879,7 +879,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 862,
         "topTies": 1,
-        "players": 2424,
+        "players": 2456,
         "maxed": false,
         "section": "Class Kills"
        },
@@ -889,7 +889,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 5645441,
         "topTies": 1,
-        "players": 4292,
+        "players": 4322,
         "maxed": false,
         "section": "Class Kills"
        },
@@ -899,7 +899,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 61826619,
         "topTies": 1,
-        "players": 4315,
+        "players": 4345,
         "maxed": false,
         "section": "Class Kills"
        },
@@ -909,7 +909,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 118,
         "topTies": 5,
-        "players": 4146,
+        "players": 4172,
         "maxed": false,
         "section": "Class Kills"
        }
@@ -924,7 +924,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 573752.470666667,
         "topTies": 1,
-        "players": 4421,
+        "players": 4459,
         "maxed": false,
         "section": "Colosseum"
        },
@@ -934,7 +934,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1936478.09333333,
         "topTies": 1,
-        "players": 4377,
+        "players": 4411,
         "maxed": false,
         "section": "Colosseum"
        },
@@ -944,7 +944,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 13390520.38133333,
         "topTies": 1,
-        "players": 4316,
+        "players": 4348,
         "maxed": false,
         "section": "Colosseum"
        },
@@ -954,7 +954,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 203878698.16,
         "topTies": 1,
-        "players": 4253,
+        "players": 4282,
         "maxed": false,
         "section": "Colosseum"
        },
@@ -964,7 +964,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 38443977.63826667,
         "topTies": 1,
-        "players": 4169,
+        "players": 4197,
         "maxed": false,
         "section": "Colosseum"
        },
@@ -974,7 +974,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 354925517.9459544,
         "topTies": 1,
-        "players": 3983,
+        "players": 4006,
         "maxed": false,
         "section": "Colosseum"
        }
@@ -989,7 +989,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1109333440601,
         "topTies": 1,
-        "players": 4426,
+        "players": 4462,
         "maxed": false,
         "section": "Dungeons"
        },
@@ -999,7 +999,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 200169400123,
         "topTies": 1,
-        "players": 4422,
+        "players": 4458,
         "maxed": false,
         "section": "Dungeons"
        },
@@ -1009,7 +1009,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 82,
         "topTies": 1,
-        "players": 4429,
+        "players": 4465,
         "maxed": false,
         "section": "Dungeons"
        }
@@ -1030,7 +1030,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 25085,
         "topTies": 1,
-        "players": 4442,
+        "players": 4481,
         "maxed": false,
         "section": "World 1"
        },
@@ -1040,7 +1040,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 45077,
         "topTies": 1,
-        "players": 4448,
+        "players": 4488,
         "maxed": false,
         "section": "World 1"
        },
@@ -1050,7 +1050,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "multiplier",
         "top": 4.673021528913026,
         "topTies": 1,
-        "players": 2442,
+        "players": 2483,
         "maxed": false,
         "section": "World 1"
        },
@@ -1058,9 +1058,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalOreMuncherRanks",
         "label": "Total Ore Muncher Ranks",
         "notation": "default",
-        "top": 110,
-        "topTies": 1,
-        "players": 922,
+        "top": 123,
+        "topTies": 2,
+        "players": 1038,
         "maxed": false,
         "section": "World 1"
        },
@@ -1068,9 +1068,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalOreMuncherUpgrades",
         "label": "Total Ore Muncher Upgrades",
         "notation": "default",
-        "top": 1532,
+        "top": 1659,
         "topTies": 1,
-        "players": 971,
+        "players": 1086,
         "maxed": false,
         "section": "World 1"
        }
@@ -1085,7 +1085,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1107,
         "topTies": 1,
-        "players": 4416,
+        "players": 4455,
         "maxed": false,
         "section": "World 2"
        },
@@ -1095,7 +1095,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 190121,
         "topTies": 1,
-        "players": 3476,
+        "players": 3499,
         "maxed": false,
         "section": "World 2"
        },
@@ -1105,7 +1105,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 40402653,
         "topTies": 1,
-        "players": 4439,
+        "players": 4479,
         "maxed": false,
         "section": "World 2"
        },
@@ -1115,7 +1115,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 4885181,
         "topTies": 1,
-        "players": 4356,
+        "players": 4388,
         "maxed": false,
         "section": "World 2"
        },
@@ -1125,7 +1125,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 4881939,
         "topTies": 1,
-        "players": 4356,
+        "players": 4388,
         "maxed": false,
         "section": "World 2"
        },
@@ -1135,7 +1135,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 4880658,
         "topTies": 1,
-        "players": 4425,
+        "players": 4464,
         "maxed": false,
         "section": "World 2"
        },
@@ -1145,7 +1145,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1698790,
         "topTies": 1,
-        "players": 4078,
+        "players": 4106,
         "maxed": false,
         "section": "World 2"
        },
@@ -1155,7 +1155,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 7594,
         "topTies": 1,
-        "players": 2681,
+        "players": 2730,
         "maxed": false,
         "section": "World 2"
        },
@@ -1163,9 +1163,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalLiquidCauldronLevels",
         "label": "Total Liquid Cauldron Levels",
         "notation": "default",
-        "top": 91247,
+        "top": 91277,
         "topTies": 1,
-        "players": 2641,
+        "players": 2692,
         "maxed": false,
         "section": "World 2"
        },
@@ -1175,7 +1175,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "multiplier",
         "top": 4.128533154889259,
         "topTies": 1,
-        "players": 2412,
+        "players": 2452,
         "maxed": false,
         "section": "World 2"
        },
@@ -1184,8 +1184,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Meritocracy Multi",
         "notation": "multiplier",
         "top": 5.021990049751244,
-        "topTies": 346,
-        "players": 2346,
+        "topTies": 348,
+        "players": 2386,
         "maxed": true,
         "section": "World 2"
        }
@@ -1200,7 +1200,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 5734,
         "topTies": 1,
-        "players": 4403,
+        "players": 4440,
         "maxed": false,
         "section": "World 3"
        },
@@ -1210,7 +1210,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 360,
         "topTies": 1,
-        "players": 4391,
+        "players": 4426,
         "maxed": false,
         "section": "World 3"
        },
@@ -1220,7 +1220,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1841,
         "topTies": 1,
-        "players": 4383,
+        "players": 4416,
         "maxed": false,
         "section": "World 3"
        },
@@ -1228,9 +1228,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalEquinoxUpgrades",
         "label": "Total Equinox Upgrades",
         "notation": "default",
-        "top": 556,
+        "top": 558,
         "topTies": 1,
-        "players": 3984,
+        "players": 4017,
         "maxed": false,
         "section": "World 3"
        },
@@ -1240,7 +1240,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 409017455152586360000,
         "topTies": 1,
-        "players": 4127,
+        "players": 4159,
         "maxed": false,
         "section": "World 3"
        },
@@ -1250,7 +1250,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 3.272757514566107e+24,
         "topTies": 1,
-        "players": 4324,
+        "players": 4361,
         "maxed": false,
         "section": "World 3"
        },
@@ -1260,7 +1260,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 29790853709335970000,
         "topTies": 1,
-        "players": 4230,
+        "players": 4262,
         "maxed": false,
         "section": "World 3"
        },
@@ -1270,7 +1270,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 228993136739.2984,
         "topTies": 1,
-        "players": 4285,
+        "players": 4319,
         "maxed": false,
         "section": "World 3"
        },
@@ -1280,7 +1280,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 16532917416195332000,
         "topTies": 1,
-        "players": 4081,
+        "players": 4108,
         "maxed": false,
         "section": "World 3"
        },
@@ -1290,7 +1290,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1112764,
         "topTies": 1,
-        "players": 4378,
+        "players": 4412,
         "maxed": false,
         "section": "World 3"
        },
@@ -1300,7 +1300,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1104769,
         "topTies": 1,
-        "players": 4360,
+        "players": 4394,
         "maxed": false,
         "section": "World 3"
        },
@@ -1310,7 +1310,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 67506683809,
         "topTies": 1,
-        "players": 4395,
+        "players": 4432,
         "maxed": false,
         "section": "World 3"
        },
@@ -1318,9 +1318,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalMaterialPrinted",
         "label": "Total Material Printed",
         "notation": "default",
-        "top": 3.9364898520314355e+28,
+        "top": 4.027566958505112e+28,
         "topTies": 1,
-        "players": 4397,
+        "players": 4434,
         "maxed": false,
         "section": "World 3"
        },
@@ -1330,7 +1330,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 656,
         "topTies": 1,
-        "players": 4399,
+        "players": 4432,
         "maxed": false,
         "section": "World 3"
        },
@@ -1338,9 +1338,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "highestConstructExp/hr",
         "label": "Highest Construct Exp/hr",
         "notation": "default",
-        "top": 7.2220986969543e+24,
+        "top": 5.393866266182126e+24,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "World 3"
        },
@@ -1350,7 +1350,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 23971,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "World 3"
        },
@@ -1360,7 +1360,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 16436,
         "topTies": 1,
-        "players": 4385,
+        "players": 4420,
         "maxed": false,
         "section": "World 3"
        },
@@ -1370,7 +1370,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 12400,
         "topTies": 1,
-        "players": 4347,
+        "players": 4378,
         "maxed": false,
         "section": "World 3"
        },
@@ -1380,7 +1380,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 8575,
         "topTies": 1,
-        "players": 4277,
+        "players": 4307,
         "maxed": false,
         "section": "World 3"
        },
@@ -1390,7 +1390,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 7271,
         "topTies": 1,
-        "players": 4207,
+        "players": 4234,
         "maxed": false,
         "section": "World 3"
        },
@@ -1400,7 +1400,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 4801,
         "topTies": 1,
-        "players": 4151,
+        "players": 4178,
         "maxed": false,
         "section": "World 3"
        },
@@ -1408,9 +1408,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "crosslinkSaltRank",
         "label": "Crosslink Salt Rank",
         "notation": "default",
-        "top": 92,
+        "top": 93,
         "topTies": 1,
-        "players": 3510,
+        "players": 3534,
         "maxed": false,
         "section": "World 3"
        },
@@ -1418,9 +1418,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "propagatedSaltRank",
         "label": "Propagated Salt Rank",
         "notation": "default",
-        "top": 49,
+        "top": 50,
         "topTies": 1,
-        "players": 2367,
+        "players": 2389,
         "maxed": false,
         "section": "World 3"
        },
@@ -1429,8 +1429,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Anionic Salt Rank",
         "notation": "default",
         "top": 1,
-        "topTies": 772,
-        "players": 772,
+        "topTies": 778,
+        "players": 778,
         "maxed": true,
         "section": "World 3"
        },
@@ -1440,7 +1440,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1174,
         "topTies": 2,
-        "players": 2476,
+        "players": 2519,
         "maxed": false,
         "section": "World 3"
        },
@@ -1450,7 +1450,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "multiplier",
         "top": 2.2,
         "topTies": 2,
-        "players": 2693,
+        "players": 2747,
         "maxed": false,
         "section": "World 3"
        }
@@ -1463,9 +1463,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalMeals",
         "label": "Total Meals",
         "notation": "default",
-        "top": 11970,
+        "top": 11973,
         "topTies": 1,
-        "players": 4362,
+        "players": 4394,
         "maxed": false,
         "section": "World 4"
        },
@@ -1474,8 +1474,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Cooking Mastery Level",
         "notation": "default",
         "top": 34,
-        "topTies": 1,
-        "players": 4129,
+        "topTies": 3,
+        "players": 4171,
         "maxed": false,
         "section": "World 4"
        },
@@ -1484,8 +1484,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Total Shiny Levels",
         "notation": "default",
         "top": 2040,
-        "topTies": 61,
-        "players": 4454,
+        "topTies": 64,
+        "players": 4494,
         "maxed": false,
         "section": "World 4"
        },
@@ -1494,8 +1494,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Total Breedability Levels",
         "notation": "default",
         "top": 612,
-        "topTies": 133,
-        "players": 4454,
+        "topTies": 134,
+        "players": 4494,
         "maxed": false,
         "section": "World 4"
        },
@@ -1505,7 +1505,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 9405498.032147137,
         "topTies": 1,
-        "players": 4364,
+        "players": 4397,
         "maxed": false,
         "section": "World 4"
        },
@@ -1515,7 +1515,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 4292,
         "topTies": 1,
-        "players": 4345,
+        "players": 4376,
         "maxed": false,
         "section": "World 4"
        },
@@ -1525,7 +1525,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 3011,
         "topTies": 1,
-        "players": 2139,
+        "players": 2160,
         "maxed": false,
         "section": "World 4"
        },
@@ -1535,7 +1535,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 23753,
         "topTies": 1,
-        "players": 2635,
+        "players": 2681,
         "maxed": false,
         "section": "World 4"
        },
@@ -1545,7 +1545,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1502,
         "topTies": 1,
-        "players": 2503,
+        "players": 2544,
         "maxed": false,
         "section": "World 4"
        },
@@ -1555,7 +1555,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 624,
         "topTies": 1,
-        "players": 2634,
+        "players": 2680,
         "maxed": false,
         "section": "World 4"
        },
@@ -1565,7 +1565,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "seconds",
         "top": 300.56163284237385,
         "topTies": 1,
-        "players": 2634,
+        "players": 2680,
         "maxed": false,
         "section": "World 4"
        },
@@ -1574,8 +1574,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Total Pet Power",
         "notation": "default",
         "top": 15326,
-        "topTies": 1,
-        "players": 2693,
+        "topTies": 2,
+        "players": 2746,
         "maxed": false,
         "section": "World 4"
        },
@@ -1585,7 +1585,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "seconds",
         "top": 600,
         "topTies": 1,
-        "players": 3767,
+        "players": 3790,
         "maxed": false,
         "section": "World 4"
        }
@@ -1600,7 +1600,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 23005,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "World 5"
        },
@@ -1610,7 +1610,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 32,
         "topTies": 4,
-        "players": 3791,
+        "players": 3816,
         "maxed": false,
         "section": "World 5"
        },
@@ -1620,7 +1620,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 3585,
         "topTies": 1,
-        "players": 4263,
+        "players": 4291,
         "maxed": false,
         "section": "World 5"
        },
@@ -1630,7 +1630,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "bits",
         "top": 3.281768766999034e+123,
         "topTies": 1,
-        "players": 4288,
+        "players": 4316,
         "maxed": false,
         "section": "World 5"
        },
@@ -1639,8 +1639,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Log Book",
         "notation": "default",
         "top": 100,
-        "topTies": 1131,
-        "players": 4288,
+        "topTies": 1138,
+        "players": 4316,
         "maxed": true,
         "section": "World 5"
        },
@@ -1650,7 +1650,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 2909,
         "topTies": 1,
-        "players": 4452,
+        "players": 4492,
         "maxed": false,
         "section": "World 5"
        },
@@ -1660,7 +1660,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 142035576,
         "topTies": 1,
-        "players": 4288,
+        "players": 4316,
         "maxed": false,
         "section": "World 5"
        },
@@ -1670,7 +1670,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "seconds",
         "top": 94431932.6979816,
         "topTies": 1,
-        "players": 2750,
+        "players": 2803,
         "maxed": false,
         "section": "World 5"
        },
@@ -1680,7 +1680,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 9697931022353.457,
         "topTies": 1,
-        "players": 4224,
+        "players": 4251,
         "maxed": false,
         "section": "World 5"
        },
@@ -1689,8 +1689,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Total Gaming Crowns",
         "notation": "default",
         "top": 100,
-        "topTies": 44,
-        "players": 3514,
+        "topTies": 45,
+        "players": 3536,
         "maxed": false,
         "section": "World 5"
        },
@@ -1700,7 +1700,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 149,
         "topTies": 1,
-        "players": 2647,
+        "players": 2664,
         "maxed": false,
         "section": "World 5"
        },
@@ -1710,7 +1710,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1e+54,
         "topTies": 1,
-        "players": 3999,
+        "players": 4027,
         "maxed": false,
         "section": "World 5"
        }
@@ -1725,7 +1725,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 9331,
         "topTies": 1,
-        "players": 4114,
+        "players": 4143,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1733,9 +1733,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalOpals",
         "label": "Total Opals",
         "notation": "default",
-        "top": 795,
+        "top": 798,
         "topTies": 1,
-        "players": 4276,
+        "players": 4305,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1744,8 +1744,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Total Layers Destroyed",
         "notation": "default",
         "top": 190,
-        "topTies": 2,
-        "players": 4224,
+        "topTies": 3,
+        "players": 4253,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1755,7 +1755,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1397,
         "topTies": 1,
-        "players": 4216,
+        "players": 4244,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1765,7 +1765,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 14264311139.470566,
         "topTies": 1,
-        "players": 4252,
+        "players": 4280,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1775,7 +1775,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 7835384,
         "topTies": 1,
-        "players": 4168,
+        "players": 4195,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1785,7 +1785,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 12109574,
         "topTies": 1,
-        "players": 3848,
+        "players": 3877,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1795,7 +1795,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 595,
         "topTies": 1,
-        "players": 3856,
+        "players": 3884,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1803,9 +1803,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "bellRings",
         "label": "Bell Rings",
         "notation": "default",
-        "top": 870,
+        "top": 871,
         "topTies": 1,
-        "players": 4200,
+        "players": 4228,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1815,7 +1815,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 65,
         "topTies": 1,
-        "players": 4180,
+        "players": 4207,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1825,7 +1825,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1262,
         "topTies": 1,
-        "players": 4453,
+        "players": 4493,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1835,7 +1835,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 51576928,
         "topTies": 1,
-        "players": 3614,
+        "players": 3639,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1845,7 +1845,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 11542,
         "topTies": 1,
-        "players": 3592,
+        "players": 3614,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1855,7 +1855,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 12418.199999995279,
         "topTies": 1,
-        "players": 3560,
+        "players": 3585,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1865,7 +1865,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 3.2230112330593486e+22,
         "topTies": 1,
-        "players": 4276,
+        "players": 4305,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1875,7 +1875,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 3.247500739438985e+22,
         "topTies": 1,
-        "players": 4232,
+        "players": 4263,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1885,7 +1885,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 25,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1895,7 +1895,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 51,
         "topTies": 2,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1905,7 +1905,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 24219,
         "topTies": 1,
-        "players": 3345,
+        "players": 3369,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1915,7 +1915,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1125,
         "topTies": 1,
-        "players": 4283,
+        "players": 4312,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1925,7 +1925,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "multiplier",
         "top": 4785855735.693403,
         "topTies": 1,
-        "players": 1890,
+        "players": 1921,
         "maxed": false,
         "section": "Caverns"
        },
@@ -1935,7 +1935,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 11031.110174591195,
         "topTies": 1,
-        "players": 2390,
+        "players": 2432,
         "maxed": false,
         "section": "Caverns"
        }
@@ -1950,7 +1950,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 17179869184,
         "topTies": 2,
-        "players": 4453,
+        "players": 4493,
         "maxed": false,
         "section": "World 6"
        },
@@ -1960,7 +1960,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 12409,
         "topTies": 1,
-        "players": 3674,
+        "players": 3698,
         "maxed": false,
         "section": "World 6"
        },
@@ -1970,7 +1970,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 3520,
         "topTies": 2,
-        "players": 3611,
+        "players": 3642,
         "maxed": false,
         "section": "World 6"
        },
@@ -1980,7 +1980,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 2039,
         "topTies": 1,
-        "players": 3432,
+        "players": 3463,
         "maxed": false,
         "section": "World 6"
        },
@@ -1990,7 +1990,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1.2748878049294825e+117,
         "topTies": 1,
-        "players": 4236,
+        "players": 4263,
         "maxed": false,
         "section": "World 6"
        },
@@ -2000,7 +2000,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 2.0541200662063953e+43,
         "topTies": 1,
-        "players": 4235,
+        "players": 4262,
         "maxed": false,
         "section": "World 6"
        },
@@ -2010,7 +2010,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 43204,
         "topTies": 1,
-        "players": 4232,
+        "players": 4260,
         "maxed": false,
         "section": "World 6"
        },
@@ -2020,7 +2020,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 416,
         "topTies": 1,
-        "players": 3906,
+        "players": 3935,
         "maxed": false,
         "section": "World 6"
        },
@@ -2030,7 +2030,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 58767,
         "topTies": 1,
-        "players": 4226,
+        "players": 4255,
         "maxed": false,
         "section": "World 6"
        },
@@ -2040,7 +2040,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 597315,
         "topTies": 1,
-        "players": 3116,
+        "players": 3142,
         "maxed": false,
         "section": "World 6"
        },
@@ -2050,7 +2050,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 131,
         "topTies": 1,
-        "players": 3647,
+        "players": 3671,
         "maxed": false,
         "section": "World 6"
        },
@@ -2058,9 +2058,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "cropEvolutionMulti",
         "label": "Crop Evolution Multi",
         "notation": "multiplier",
-        "top": 1.979062500339639e+267,
+        "top": 2.109014608465296e+267,
         "topTies": 1,
-        "players": 2562,
+        "players": 2619,
         "maxed": false,
         "section": "World 6"
        }
@@ -2075,7 +2075,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 16998,
         "topTies": 1,
-        "players": 3738,
+        "players": 3762,
         "maxed": false,
         "section": "World 7"
        },
@@ -2085,7 +2085,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 866,
         "topTies": 1,
-        "players": 3424,
+        "players": 3447,
         "maxed": false,
         "section": "World 7"
        },
@@ -2095,7 +2095,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 1936,
         "topTies": 1,
-        "players": 3693,
+        "players": 3717,
         "maxed": false,
         "section": "World 7"
        },
@@ -2105,7 +2105,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 12706,
         "topTies": 1,
-        "players": 3677,
+        "players": 3702,
         "maxed": false,
         "section": "World 7"
        },
@@ -2115,7 +2115,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 2006,
         "topTies": 1,
-        "players": 3611,
+        "players": 3634,
         "maxed": false,
         "section": "World 7"
        },
@@ -2125,7 +2125,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 64,
         "topTies": 1,
-        "players": 3308,
+        "players": 3328,
         "maxed": false,
         "section": "World 7"
        },
@@ -2135,7 +2135,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 76055,
         "topTies": 1,
-        "players": 3258,
+        "players": 3280,
         "maxed": false,
         "section": "World 7"
        },
@@ -2145,7 +2145,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 403,
         "topTies": 1,
-        "players": 3078,
+        "players": 3094,
         "maxed": false,
         "section": "World 7"
        },
@@ -2155,7 +2155,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 3369,
         "topTies": 1,
-        "players": 3449,
+        "players": 3472,
         "maxed": false,
         "section": "World 7"
        },
@@ -2165,7 +2165,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 5397239277634.188,
         "topTies": 1,
-        "players": 3277,
+        "players": 3300,
         "maxed": false,
         "section": "World 7"
        },
@@ -2175,7 +2175,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 348,
         "topTies": 1,
-        "players": 3250,
+        "players": 3271,
         "maxed": false,
         "section": "World 7"
        },
@@ -2183,9 +2183,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "totalJellyUpgrades",
         "label": "Total Jelly Upgrades",
         "notation": "default",
-        "top": 1837,
+        "top": 1847,
         "topTies": 1,
-        "players": 3299,
+        "players": 3323,
         "maxed": false,
         "section": "World 7"
        },
@@ -2195,7 +2195,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 9.952008036872737e+51,
         "topTies": 1,
-        "players": 3889,
+        "players": 3917,
         "maxed": false,
         "section": "World 7"
        },
@@ -2203,9 +2203,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "highestSpelunkingPower",
         "label": "Highest Spelunking Power",
         "notation": "default",
-        "top": 4.573896862672477e+43,
+        "top": 5.427660070138028e+43,
         "topTies": 1,
-        "players": 4454,
+        "players": 4494,
         "maxed": false,
         "section": "World 7"
        },
@@ -2215,7 +2215,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 4548,
         "topTies": 1,
-        "players": 3889,
+        "players": 3917,
         "maxed": false,
         "section": "World 7"
        },
@@ -2225,7 +2225,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 4062,
         "topTies": 1,
-        "players": 3001,
+        "players": 3020,
         "maxed": false,
         "section": "World 7"
        },
@@ -2235,7 +2235,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 29,
         "topTies": 1,
-        "players": 3834,
+        "players": 3862,
         "maxed": false,
         "section": "World 7"
        },
@@ -2244,8 +2244,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "label": "Total Grand Discoveries",
         "notation": "default",
         "top": 100,
-        "topTies": 68,
-        "players": 3189,
+        "topTies": 70,
+        "players": 3207,
         "maxed": false,
         "section": "World 7"
        },
@@ -2253,9 +2253,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "glimboTotalTrades",
         "label": "Glimbo Total Trades",
         "notation": "default",
-        "top": 2703,
+        "top": 2711,
         "topTies": 1,
-        "players": 3545,
+        "players": 3569,
         "maxed": false,
         "section": "World 7"
        },
@@ -2265,7 +2265,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 39,
         "topTies": 1,
-        "players": 3135,
+        "players": 3167,
         "maxed": false,
         "section": "World 7"
        },
@@ -2275,7 +2275,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 371,
         "topTies": 1,
-        "players": 3117,
+        "players": 3147,
         "maxed": false,
         "section": "World 7"
        },
@@ -2285,7 +2285,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 58,
         "topTies": 22,
-        "players": 3797,
+        "players": 3822,
         "maxed": false,
         "section": "World 7"
        },
@@ -2295,7 +2295,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 13,
         "topTies": 7,
-        "players": 3658,
+        "players": 3682,
         "maxed": false,
         "section": "World 7"
        },
@@ -2305,7 +2305,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 70,
         "topTies": 1,
-        "players": 2765,
+        "players": 2783,
         "maxed": false,
         "section": "World 7"
        },
@@ -2315,7 +2315,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 43,
         "topTies": 4,
-        "players": 1571,
+        "players": 1587,
         "maxed": false,
         "section": "World 7"
        },
@@ -2325,7 +2325,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 36825634522,
         "topTies": 1,
-        "players": 2186,
+        "players": 2204,
         "maxed": false,
         "section": "World 7"
        },
@@ -2335,7 +2335,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 220890,
         "topTies": 1,
-        "players": 3842,
+        "players": 3869,
         "maxed": false,
         "section": "World 7"
        },
@@ -2345,7 +2345,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "multiplier",
         "top": 2.308874507597074,
         "topTies": 1,
-        "players": 2224,
+        "players": 2262,
         "maxed": false,
         "section": "World 7"
        },
@@ -2353,9 +2353,9 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "key": "legendNametags",
         "label": "Top 0.1% Nametags",
         "notation": "default",
-        "top": 15,
-        "topTies": 12,
-        "players": 3088,
+        "top": 16,
+        "topTies": 1,
+        "players": 3111,
         "maxed": false,
         "section": "World 7"
        },
@@ -2365,7 +2365,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
         "notation": "default",
         "top": 3777752.8497298416,
         "topTies": 1,
-        "players": 2344,
+        "players": 2384,
         "maxed": false,
         "section": "World 7"
        }
@@ -2378,43 +2378,43 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
  "boards": {
   "totalMoney": {
    "top10": 5.985822884839629e+63,
-   "top100": 2.568949121735538e+60,
+   "top100": 2.576223860178684e+60,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalLevels": {
-   "top10": 22182,
-   "top100": 21142,
+   "top10": 22190,
+   "top100": 21154,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalCards": {
-   "top10": 177673406219218340,
-   "top100": 29753459836228000,
+   "top10": 177673406400151100,
+   "top100": 29978516996029750,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalGreenStacks": {
-   "top10": 449,
-   "top100": 430,
+   "top10": 452,
+   "top100": 431,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "slab": {
    "top10": 1904,
-   "top100": 1881,
+   "top100": 1882,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalTomePoints": {
-   "top10": 56299,
-   "top100": 55294,
+   "top10": 56308,
+   "top100": 55303,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "afkTime": {
    "top10": 721623.7758333385,
-   "top100": 561729.4697222244,
+   "top100": 562043.1450000008,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2438,7 +2438,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalUpgradeVaultLevels": {
    "top10": 19805,
-   "top100": 18805,
+   "top100": 18818,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -2449,14 +2449,14 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-11-13"
   },
   "totalCardLevels": {
-   "top10": 1781,
-   "top100": 1717,
+   "top10": 1782,
+   "top100": 1721,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
   "goldenFoodBonus": {
    "top10": 268637.8481618048,
-   "top100": 225922.3042604406,
+   "top100": 226895.21892987814,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -2491,7 +2491,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "hoopsMinigame": {
-   "top10": 72,
+   "top10": 77,
    "top100": 41,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
@@ -2503,14 +2503,14 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "highestMegafeather": {
-   "top10": 42,
+   "top10": 43,
    "top100": 41,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "highestMegaFish": {
    "top10": 29,
-   "top100": 27,
+   "top100": 28,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2534,55 +2534,55 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "wisdom": {
    "top10": 101231062,
-   "top100": 64041601,
+   "top100": 64490522,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "luck": {
-   "top10": 42064980,
-   "top100": 25675487,
+   "top10": 42324923,
+   "top100": 25661977,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "level": {
-   "top10": 2051,
-   "top100": 2000,
+   "top10": 2054,
+   "top100": 2001,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "dropRate": {
-   "top10": 6319477.489070516,
-   "top100": 2174274.929564867,
+   "top10": 6463463.41916026,
+   "top100": 2347192.1333881845,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "cashMulti": {
    "top10": 1.2622074613939382e+38,
-   "top100": 1.8926132678558197e+36,
+   "top100": 1.8825081609491352e+36,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "defence": {
-   "top10": 525900189955.4784,
-   "top100": 86050200868.24214,
+   "top10": 517741649869.22473,
+   "top100": 85248430061.56877,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "accuracy": {
    "top10": 8.3420809388722e+38,
-   "top100": 5.630760164523614e+35,
+   "top100": 5.4479013763843666e+35,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "hp": {
-   "top10": 2057499454237558,
-   "top100": 478507424927362.75,
+   "top10": 2201580193992786.2,
+   "top100": 478586224901526.7,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "mp": {
    "top10": 10797499763.31224,
-   "top100": 5361845546.6125,
+   "top100": 5377014651.1125,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2599,7 +2599,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "totalCompassUpgrades": {
-   "top10": 48716,
+   "top10": 48728,
    "top100": 44659,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
@@ -2624,7 +2624,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalTachyonsCollected": {
    "top10": 389307523028101960000,
-   "top100": 57527125659522105000,
+   "top100": 57529332931133990000,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2635,20 +2635,20 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "totalRoyalArmoryUpgrades": {
-   "top10": 4759,
-   "top100": 4520,
+   "top10": 4782,
+   "top100": 4544,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalRoyalResourceGrades": {
-   "top10": 6473,
-   "top100": 6078,
+   "top10": 6544,
+   "top100": 6114,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalRoyalStatueLevels": {
    "top10": 111,
-   "top100": 58,
+   "top100": 59,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2659,20 +2659,20 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "highestOutpostResourceRate": {
-   "top10": 2.9811119356915923e+22,
-   "top100": 4.488033590515379e+21,
+   "top10": 3.5942353538456513e+22,
+   "top100": 4.962040367117838e+21,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalSkillsLevels": {
-   "top10": 168454,
-   "top100": 152911,
+   "top10": 168567,
+   "top100": 153061,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "mining": {
-   "top10": 639,
-   "top100": 568,
+   "top10": 649,
+   "top100": 584,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2695,8 +2695,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "alchemy": {
-   "top10": 285,
-   "top100": 267,
+   "top10": 286,
+   "top100": 268,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2713,8 +2713,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "construction": {
-   "top10": 7447,
-   "top100": 6925,
+   "top10": 7460,
+   "top100": 6927,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2762,7 +2762,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "farming": {
    "top10": 722,
-   "top100": 698,
+   "top100": 699,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2797,13 +2797,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "monstersKilled": {
-   "top10": 31603279734328865000,
-   "top100": 3047143076540910000,
+   "top10": 32688352695572250000,
+   "top100": 3135397041469812700,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "greenMushroomKills": {
-   "top10": 25663856232486085000,
+   "top10": 25664749695119460000,
    "top100": 2198157425530227500,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
@@ -2828,13 +2828,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalDeathNoteDigits": {
    "top10": 1717,
-   "top100": 1582,
+   "top100": 1588,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
   "celestialSkulls": {
    "top10": 80,
-   "top100": 52,
+   "top100": 53,
    "lowerIsBetter": false,
    "firstSeen": "2026-12-17"
   },
@@ -2846,19 +2846,19 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "dkOrbKills": {
    "top10": 220838737,
-   "top100": 155410367,
+   "top100": 155835445,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "orbOfRemembranceLevel": {
    "top10": 858,
-   "top100": 839,
+   "top100": 838,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
   "sbPlunderousKills": {
    "top10": 1675125,
-   "top100": 1127799,
+   "top100": 1128846,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2876,13 +2876,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "w1Colo": {
    "top10": 540790.5666666664,
-   "top100": 527151.493333333,
+   "top100": 527154.176,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "w2Colo": {
    "top10": 1889471.232,
-   "top100": 1601921.49,
+   "top100": 1602423.03333333,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2912,13 +2912,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "dungeonCredits": {
    "top10": 20286164470,
-   "top100": 1685188961,
+   "top100": 1703050110,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "dungeonFlurbos": {
    "top10": 5260313226,
-   "top100": 324455224,
+   "top100": 324462134,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2930,13 +2930,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalStatues": {
    "top10": 24218,
-   "top100": 22056,
+   "top100": 22063,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalStamps": {
-   "top10": 41633,
-   "top100": 36005,
+   "top10": 41704,
+   "top100": 36096,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -2947,14 +2947,14 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-11-13"
   },
   "totalOreMuncherRanks": {
-   "top10": 101,
-   "top100": 75,
+   "top10": 114,
+   "top100": 91,
    "lowerIsBetter": false,
    "firstSeen": "2026-12-17"
   },
   "totalOreMuncherUpgrades": {
-   "top10": 1281,
-   "top100": 941,
+   "top10": 1386,
+   "top100": 1076,
    "lowerIsBetter": false,
    "firstSeen": "2026-12-17"
   },
@@ -2972,31 +2972,31 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalBubbles": {
    "top10": 26460076,
-   "top100": 14382648,
+   "top100": 14424070,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "highestCallMeBob": {
-   "top10": 2846186,
-   "top100": 1588720,
+   "top10": 2849406,
+   "top100": 1604194,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "highestCallMeAsh": {
-   "top10": 2844174,
-   "top100": 1582417,
+   "top10": 2846455,
+   "top100": 1590364,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "highestHammerHammer": {
-   "top10": 2842552,
-   "top100": 1591980,
+   "top10": 2847200,
+   "top100": 1592044,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "highestBigP": {
    "top10": 1111112,
-   "top100": 69423,
+   "top100": 71168,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3008,7 +3008,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalLiquidCauldronLevels": {
    "top10": 61150,
-   "top100": 31475,
+   "top100": 32280,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -3026,7 +3026,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalBuildings": {
    "top10": 5642,
-   "top100": 5462,
+   "top100": 5468,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3043,8 +3043,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "totalEquinoxUpgrades": {
-   "top10": 536,
-   "top100": 494,
+   "top10": 537,
+   "top100": 496,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3055,8 +3055,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "copperSample": {
-   "top10": 1.0035588462181478e+24,
-   "top100": 3.7196902800510346e+21,
+   "top10": 1.0057809773337665e+24,
+   "top100": 5.365076579097813e+21,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3080,7 +3080,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "trashedCogs": {
    "top10": 283466,
-   "top100": 48884,
+   "top100": 49185,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3091,26 +3091,26 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "refinedSalts": {
-   "top10": 34306818091,
+   "top10": 34488818091,
    "top100": 13077954255,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalMaterialPrinted": {
-   "top10": 6.166755334207962e+26,
-   "top100": 2.333826481006678e+25,
+   "top10": 9.479652547298746e+26,
+   "top100": 2.7295994328799037e+25,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "highestCogExp": {
    "top10": 613,
-   "top100": 566,
+   "top100": 567,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "highestConstructExp/hr": {
-   "top10": 1.1317323521850932e+24,
-   "top100": 9.434354058424127e+22,
+   "top10": 1.1587662596999128e+24,
+   "top100": 9.960513233692164e+22,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3122,7 +3122,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "explosiveSaltRank": {
    "top10": 8383,
-   "top100": 2969,
+   "top100": 3008,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3134,30 +3134,30 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "dioxideSaltRank": {
    "top10": 4055,
-   "top100": 1553,
+   "top100": 1556,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "purpleSaltRank": {
-   "top10": 3527,
+   "top10": 3577,
    "top100": 1183,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "nulloSaltRank": {
-   "top10": 2567,
-   "top100": 763,
+   "top10": 2569,
+   "top100": 776,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "crosslinkSaltRank": {
    "top10": 60,
-   "top100": 35,
+   "top100": 36,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "propagatedSaltRank": {
-   "top10": 33,
+   "top10": 34,
    "top100": 23,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
@@ -3169,8 +3169,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "totalAtomLevels": {
-   "top10": 1163,
-   "top100": 1139,
+   "top10": 1164,
+   "top100": 1140,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -3182,7 +3182,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalMeals": {
    "top10": 11837,
-   "top100": 11537,
+   "top100": 11539,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3194,7 +3194,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalShinyLevels": {
    "top10": 2040,
-   "top100": 1909,
+   "top100": 1925,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3217,8 +3217,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "bestCrucibleRound": {
-   "top10": 2891,
-   "top100": 2025,
+   "top10": 2903,
+   "top100": 2030,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3242,12 +3242,12 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "fastestEggTime": {
    "top10": 139.7959756078614,
-   "top100": 90.98807140661248,
+   "top100": 91.08947428420691,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
   "totalPetPower": {
-   "top10": 14846,
+   "top10": 14856,
    "top100": 14556,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
@@ -3260,7 +3260,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalBoats": {
    "top10": 22045,
-   "top100": 20101,
+   "top100": 20104,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3290,7 +3290,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalPaletteLevels": {
    "top10": 2770,
-   "top100": 2581,
+   "top100": 2584,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3302,7 +3302,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "sproutSpeed": {
    "top10": 18443089.62368228,
-   "top100": 4858333.206340896,
+   "top100": 4860547.550633646,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -3337,7 +3337,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "totalOpals": {
-   "top10": 750,
+   "top10": 751,
    "top100": 678,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
@@ -3362,13 +3362,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalBraveryLevels": {
    "top10": 6787057,
-   "top100": 4137384,
+   "top100": 4151453,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalJusticeLevels": {
    "top10": 7010742,
-   "top100": 3371765,
+   "top100": 3391551,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3398,7 +3398,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "brokenJars": {
    "top10": 34150229,
-   "top100": 19770547,
+   "top100": 19884266,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3421,8 +3421,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "totalVillagerExp/hr": {
-   "top10": 2.0141088574933246e+21,
-   "top100": 130938405442397670000,
+   "top10": 2.0187720047409588e+21,
+   "top100": 133994078873850360000,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3439,8 +3439,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "totalFountainUpgrades": {
-   "top10": 22722,
-   "top100": 20682,
+   "top10": 22741,
+   "top100": 20699,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3452,13 +3452,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "crystalGlunkoCoveDropRate": {
    "top10": 3206331217.7845793,
-   "top100": 1491212582.967744,
+   "top100": 1492736870.5475318,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
   "monumentAfkGain": {
-   "top10": 9084.348695238094,
-   "top100": 7190.097181203007,
+   "top10": 9084.729158263306,
+   "top100": 7204.450966478438,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -3469,37 +3469,37 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "totalPlotRanks": {
-   "top10": 12238,
-   "top100": 11369,
+   "top10": 12257,
+   "top100": 11385,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalDayMarketLevels": {
-   "top10": 2067,
+   "top10": 2070,
    "top100": 1930,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalNightMarketLevels": {
    "top10": 1890,
-   "top100": 1669,
+   "top100": 1674,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "jadeCoins": {
-   "top10": 3.7237350027551714e+112,
-   "top100": 1.0784353543249408e+106,
+   "top10": 1.79039830928642e+112,
+   "top100": 1.5149257694346332e+106,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "whiteEssence": {
-   "top10": 1.3273129046601802e+42,
-   "top100": 2.977891447585055e+40,
+   "top10": 1.642356174347955e+42,
+   "top100": 3.293261623129998e+40,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalSummoningUpgrades": {
-   "top10": 41508,
+   "top10": 41567,
    "top100": 39052,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
@@ -3512,13 +3512,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalFamiliars": {
    "top10": 51180,
-   "top100": 42563,
+   "top100": 42611,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
   "totalExoticMarketLevels": {
-   "top10": 511486,
-   "top100": 359191,
+   "top10": 520144,
+   "top100": 367047,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -3530,37 +3530,37 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "cropEvolutionMulti": {
    "top10": 1.2012648466447504e+261,
-   "top100": 4.654922852088565e+248,
+   "top100": 5.655900024395449e+248,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
   "totalSpelunkingUpgrades": {
    "top10": 16526,
-   "top100": 15286,
+   "top100": 15358,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalZenithMarketUpgrades": {
-   "top10": 848,
-   "top100": 807,
+   "top10": 849,
+   "top100": 808,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalCoralKidUpgrades": {
    "top10": 1858,
-   "top100": 1728,
+   "top100": 1729,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalSushiStationUpgrades": {
-   "top10": 12450,
-   "top100": 11794,
+   "top10": 12455,
+   "top100": 11795,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalSushiKnowledgeLevels": {
    "top10": 1607,
-   "top100": 1344,
+   "top100": 1347,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3572,7 +3572,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "bestSushiCombo": {
    "top10": 55397,
-   "top100": 41137,
+   "top100": 41181,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3584,25 +3584,25 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalAdviceFishUpgrades": {
    "top10": 3202,
-   "top100": 2667,
+   "top100": 2670,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "bestJellyDps": {
-   "top10": 2964186377377.27,
-   "top100": 757667719010.4004,
+   "top10": 3018788750499.9272,
+   "top100": 831141002533.3007,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalJellyCellLevels": {
    "top10": 332,
-   "top100": 310,
+   "top100": 311,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalJellyUpgrades": {
-   "top10": 1743,
-   "top100": 1597,
+   "top10": 1765,
+   "top100": 1611,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3613,20 +3613,20 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-01-01"
   },
   "highestSpelunkingPower": {
-   "top10": 2.86632809151898e+42,
-   "top100": 8.124135644104961e+39,
+   "top10": 7.524797564335257e+42,
+   "top100": 2.5148129301811504e+40,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalSpelunkingDepths": {
-   "top10": 4304,
-   "top100": 3869,
+   "top10": 4316,
+   "top100": 3870,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "totalManicSpelunkingDepths": {
    "top10": 3724,
-   "top100": 3019,
+   "top100": 3020,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3638,13 +3638,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalGrandDiscoveries": {
    "top10": 100,
-   "top100": 94,
+   "top100": 95,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
   "glimboTotalTrades": {
    "top10": 2523,
-   "top100": 2252,
+   "top100": 2253,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3656,7 +3656,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalMenagerieBoostLevels": {
    "top10": 361,
-   "top100": 318,
+   "top100": 319,
    "lowerIsBetter": false,
    "firstSeen": "2026-01-01"
   },
@@ -3668,7 +3668,7 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "clamworkLevel": {
    "top10": 12,
-   "top100": 11,
+   "top100": 12,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -3686,13 +3686,13 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
   },
   "totalBlueJellyLadles": {
    "top10": 17656555580,
-   "top100": 3743109693,
+   "top100": 3892646894,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
   "totalSpelunkingLoreLevels": {
-   "top10": 156616,
-   "top100": 83886,
+   "top10": 157888,
+   "top100": 84572,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   },
@@ -3709,8 +3709,8 @@ export const LB_SNAPSHOT: { generatedAt: string; meta: LbMeta; boards: Record<st
    "firstSeen": "2026-11-13"
   },
   "lumiPerHour": {
-   "top10": 2278972.5090744058,
-   "top100": 1696353.8099821978,
+   "top10": 2414650.3780602072,
+   "top100": 1703891.9475584945,
    "lowerIsBetter": false,
    "firstSeen": "2026-11-13"
   }
