@@ -134,6 +134,8 @@ export function multikillTree(ctx: Ctx): StatResult {
   const hp = monsterHPTotal(plain);
   const E = overkillExponent(plain);
   const T = tierCall.value;
+  // the cap first: the loop tests it before each read of the damage (the Mining Expansion, 2026-12-13)
+  const cap = tierRow("Tier cap", "49 + the Celestial Skulls (OptionsListAccount[670])", "RunCodeOfTypeXforThingY", "MaxOverkillTierz", "0");
   const maxDamage = tierRow("Max Damage", undefined, "DamageDealed", "Max"); // the first of the loop's reads; the others are memo hits of it
   let hpRows: Node[];
   if (findCall(tierCall, "Thingies", ["Clamz_HP", 0, 0])) hpRows = [tierRow("Clamworks HP", "1e16 × 30^OLA[464]", "Thingies", "Clamz_HP", 0, 0)];
@@ -149,7 +151,7 @@ export function multikillTree(ctx: Ctx): StatResult {
     val: T,
     fmt: "raw",
     note: `Map ${plain.map} · ${target}`,
-    children: [maxDamage, raw("Target HP", hp, undefined, hpRows), raw("Exponent", E), raw("Tier reached at", 1 == T ? hp : hp * E * Math.pow(E, T - 1)), raw("Next tier at", hp * E * Math.pow(E, T))],
+    children: [maxDamage, raw("Target HP", hp, undefined, hpRows), raw("Exponent", E), raw("Tier reached at", 1 == T ? hp : hp * E * Math.pow(E, T - 1)), raw("Next tier at", hp * E * Math.pow(E, T)), cap],
   };
 
   // ── the status row: the accuracy and the defence first, so OverkillStuffs("3") finds them read and their notes sit under their rows ──

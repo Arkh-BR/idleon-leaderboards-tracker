@@ -171,10 +171,10 @@ describe("the map rules: the Shiny Medallion gate (GenINFO[17]) reads MapAFKtarg
     expect(total({ Compass: [[], [], [], ["frogG", "w6a1"]] }, MED, { map: 1 })).toBe(1);
   });
   it("a map with no monster (Z, Nothing) or a town never opens it and never throws, even with every medallion", () => {
-    expect(target(33)).toBe("Z");
+    expect(target(46)).toBe("Z");
     expect(target(150)).toBe("Nothing");
     const all = { Compass: [[], [], [], ["mushG", "frogG", "w6a1"]] };
-    expect(total(all, MED, { map: 33 })).toBe(1);
+    expect(total(all, MED, { map: 46 })).toBe(1);
     expect(total(all, MED, { map: 150 })).toBe(1);
     // a map past the data (no MapAFKtarget entry) is the same: nothing to hold a medallion of
     expect(total(all, MED, { map: 99999 })).toBe(1);

@@ -1,4 +1,4 @@
-// ArbitraryCode("MonsterCash") (N.js @4047005 raw) on every real save and character, on map 33: its target has no monster definition, so N.js
+// ArbitraryCode("MonsterCash") (N.js @4047005 raw) on every real save and character, on map 46: its target has no monster definition, so N.js
 // itself throws there and the block refuses instead of answering. A describe body never reads a save.
 import { afterAll, describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";
@@ -10,7 +10,7 @@ import { buildGameState, type GameEnvelope } from "@/lib/game/state";
 import { ArbitraryCode } from "@/lib/game/njs/ArbitraryCode";
 const HOURZERO: string[] = []; // HourZero is out of the default corpus (PARITY_EXCLUDED, support/saves.ts): nothing is refused
 const cash = (c: Ctx) => ArbitraryCode(c, "MonsterCash");
-const NO_MONSTER = 'AFKtarget: expected a MonsterDefinitions key, got string "Z"'; // MapAFKtarget[33]
+const NO_MONSTER = 'AFKtarget: expected a MonsterDefinitions key, got string "Z"'; // MapAFKtarget[46]
 
 const states = new Map<string, ReturnType<typeof buildGameState>>();
 afterAll(() => states.clear());
@@ -22,7 +22,7 @@ const stateOf = (path: string) => {
 
 describe.skipIf(GOLDEN_SAVES.length === 0)('ArbitraryCode("MonsterCash") on every real save and character', () => {
 
-  it("map 33: no monster on its target, so every character is refused and none gets a value", () => {
+  it("map 46: no monster on its target, so every character is refused and none gets a value", () => {
     const invalid = new Set<string>();
     const refused = new Set<string>();
     let threw = 0;
@@ -31,7 +31,7 @@ describe.skipIf(GOLDEN_SAVES.length === 0)('ArbitraryCode("MonsterCash") on ever
       const state = stateOf(path);
       for (let ci = 0; ci < state.charNames.length; ci++) {
         try {
-          answered.push(`${basename(path)}#${ci}: ${cash(makeCtx(state, { player: ci, map: 33 }))}`);
+          answered.push(`${basename(path)}#${ci}: ${cash(makeCtx(state, { player: ci, map: 46 }))}`);
         } catch (e) {
           if (e instanceof InvalidSaveValue) {
             threw++;
@@ -41,9 +41,9 @@ describe.skipIf(GOLDEN_SAVES.length === 0)('ArbitraryCode("MonsterCash") on ever
         }
       }
     }
-    console.info(`[coinMulti @33] ${threw} refused (InvalidSaveValue) ${JSON.stringify([...invalid])}, ${refused.size} refused for other reasons, ${answered.length} answered`);
+    console.info(`[coinMulti @46] ${threw} refused (InvalidSaveValue) ${JSON.stringify([...invalid])}, ${refused.size} refused for other reasons, ${answered.length} answered`);
     expect(answered.slice(0, 20)).toEqual([]);
-    expect([...invalid], "the cause: map 33's AFK target, not any other bad value").toEqual([NO_MONSTER]);
+    expect([...invalid], "the cause: map 46's AFK target, not any other bad value").toEqual([NO_MONSTER]);
     expect(threw).toBe(1153);
     expect([...refused].sort()).toEqual(HOURZERO);
   }, 1_800_000);

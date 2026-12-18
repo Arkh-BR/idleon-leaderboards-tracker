@@ -43,6 +43,9 @@ export const RunCodeOfTypeXforThingY: (ctx: Ctx, d: string, b: string) => number
       return allTalentLV(ctx, d, b, () => DNSM_FamBonusQTYs(ctx, "68"));
     case "OverkillStuffs":
       return overkillStuffs(ctx, b);
+    // @4147407 (2026-12-13): the multikill tier cap, 49 plus the Celestial Skulls (OptionsListAccount[670])
+    case "MaxOverkillTierz":
+      return Math.round(49 + asNum(ctx, "OptionsListAccount", 670));
     default:
       throw new NotPorted("RunCodeOfTypeXforThingY", d);
   }
@@ -84,21 +87,22 @@ export function monsterDefence(ctx: Ctx): number {
 export const overkillExponent = (ctx: Ctx): number => (300 <= ctx.map ? 5 : 2);
 
 /**
- * `OverkillStuffs` @4095676 for b == "2", the multikill tier on the AFK target: 1, and f + 2 for every step f < 50 the Max damage reaches (HP x E^(f + 2), in
- * N.js's order HP x E x E^(f + 1)), stopping at the first it does not, so at most 51. E (DNSM.OverkillEXPONENT) is 5 from map 300 on, else 2. There is no
- * check of the kind of map: a town or a dungeon whose target the table has counts like any other. For b == "3" (@4097281), whether the multikill applies at all: the Max damage
+ * `OverkillStuffs` @4147407 for b == "2", the multikill tier on the AFK target (S, DNSM.S2Nz4), as the Mining Expansion (2026-12-13) has it: from S = 1, while
+ * S < MaxOverkillTierz and the Max damage reaches HP x E x E^S, S goes up by 10 when it also reaches HP x E x E^(S + 9), else by 1; the answer is
+ * min(MaxOverkillTierz, S) (the jump of 10 can pass the cap). E (DNSM.OverkillEXPONENT) is 5 from map 300 on, else 2. There is no
+ * check of the kind of map: a town or a dungeon whose target the table has counts like any other. For b == "3", whether the multikill applies at all: the Max damage
  * reaches HP x E, the Death Note is built (TowerInfo[2] > .5) and PlayerAccTot beats 1.5 x the target's Defence.
  */
 function overkillStuffs(ctx: Ctx, b: string): number {
   const exponent = overkillExponent(ctx);
   if ("3" == b) return DamageDealed(ctx, "Max") >= monsterHPTotal(ctx) * exponent && 0.5 < asNum(ctx, "TowerInfo", 2) && PlayerAccTot(ctx) > 1.5 * monsterDefence(ctx) ? 1 : 0;
   if ("2" != b) throw new NotPorted("RunCodeOfTypeXforThingY", `OverkillStuffs:b=${b}`); // N.js: `2 == c.asNumber(b)`; every caller passes a literal string
+  const cap = RunCodeOfTypeXforThingY(ctx, "MaxOverkillTierz", "0");
   let tier = 1; // DNSM.S2Nz4
-  for (let f = 0; 50 > f; f++) {
-    if (DamageDealed(ctx, "Max") >= monsterHPTotal(ctx) * exponent * Math.pow(exponent, f + 1)) tier = f + 2;
-    else break;
+  while (tier < Math.round(cap) && DamageDealed(ctx, "Max") >= monsterHPTotal(ctx) * exponent * Math.pow(exponent, tier)) {
+    tier = DamageDealed(ctx, "Max") >= monsterHPTotal(ctx) * exponent * Math.pow(exponent, tier + 9) ? Math.round(tier + 10) : Math.round(tier + 1);
   }
-  return tier;
+  return Math.min(cap, tier);
 }
 
 /**
@@ -190,4 +194,4 @@ export function allTalentLV(ctx: Ctx, d: string, b: string, fam68: () => number)
 }
 
 /** What this module covers (lib/game/ported.ts). */
-export const PORTED: Ported = { CardLv: true, TalentBannedforAllLV: true, AllTalentLV: true, AllTalentLVz: true, OverkillStuffs: ["2", "3"] };
+export const PORTED: Ported = { CardLv: true, TalentBannedforAllLV: true, AllTalentLV: true, AllTalentLVz: true, OverkillStuffs: ["2", "3"], MaxOverkillTierz: true };

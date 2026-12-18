@@ -124,8 +124,8 @@ describe("the tree on a synthetic envelope (runs in CI)", () => {
 
   // Ruling DD: the game's AFK Info panel prints a literal 0% for such a target and never calls AFKgainrates, so the tree is the A9 leaf alone
   // under the type node (as Damage's arena-only tree), the total 0, and no source rows.
-  it("a target of type Nothing (map 0) and a target with no definition (map 33) give 0: the A9 leaf alone, AFKgainrates is not called", () => {
-    for (const [map, why] of [[0, "the AFK target Nothing has nothing to fight"], [33, "has no monster to fight"]] as const) {
+  it("a target of type Nothing (map 0) and a target with no definition (map 46) give 0: the A9 leaf alone, AFKgainrates is not called", () => {
+    for (const [map, why] of [[0, "the AFK target Nothing has nothing to fight"], [46, "has no monster to fight"]] as const) {
       const c = synth({}, { seeds: SET, map, trace: true });
       const { tree: t, total } = afkTree(c);
       expect(total, `map ${map}`).toBe(0);

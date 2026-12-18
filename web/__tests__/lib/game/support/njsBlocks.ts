@@ -2,7 +2,7 @@
 //
 // `njsBlock` cuts one statement out of the bundle by its head (`if(395>a.engine.getGameAttribute("DoOnceREAL")){`, …): the tests pin
 // what each ported migration does by its text, found by its gate, never by its offset. `runFill` reads the lists a fill block builds:
-// those blocks are long runs of one grammar (`DummyList2 = []`, `DummyList2.push(<literal>)`, `<X>.push(DummyList2)`,
+// those blocks are long runs of one grammar (`DummyList2 = []`, `DummyList2.push(<literal>)`, `<X>.push(DummyList2)`, `<X>[i].push(<literal>)`,
 // `<X>[i] = DummyList2`, `<X>[i][j] = <literal>`, `for (e = 0; N > e;) e++, …`, `a, b` lists), so they are interpreted here, statement by
 // statement, and anything else in them throws: the test then fails instead of reading a block it does not understand.
 
@@ -108,6 +108,11 @@ export function runFill(body: string, attrs: Record<string, unknown[]>): Record<
       const arg = m[2].match(GA)?.[1] === "DummyList2" ? dummy : literal(m[2]);
       if (target === "DummyList2") dummy!.push(arg);
       else attr(target).push(arg);
+    } else if ((m = stmt.match(/^(a\.engine\.getGameAttribute\("\w+"\))((?:\[\d+\])+)\.push\((.*)\)$/s))) {
+      // `<X>[i].push(<literal>)` (the ResFund fill, 2026-12-13)
+      let target = attr(m[1].match(GA)![1]) as unknown[];
+      for (const x of m[2].matchAll(/\[(\d+)\]/g)) target = target[Number(x[1])] as unknown[];
+      target.push(literal(m[3]));
     } else if ((m = stmt.match(/^(a\.engine\.getGameAttribute\("\w+"\))((?:\[\d+\])+)=(.*)$/s))) {
       const path = [...m[2].matchAll(/\[(\d+)\]/g)].map((x) => Number(x[1]));
       let target = attr(m[1].match(GA)![1]) as unknown[];

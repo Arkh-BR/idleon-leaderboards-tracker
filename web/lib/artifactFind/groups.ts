@@ -44,6 +44,7 @@ export const ARTI_GROUPS: readonly StatGroup[] = [
   { key: "m19", name: "🐾 Magni Pufferfin (Companion 56)", kind: "mult", max1: true, sources: ["comp56"] },
   { key: "m20", name: "🗿 Justice Monument", kind: "pct", sources: ["monument1_2"] },
   { key: "m21", name: "🌿 5 Leaf Clover (Exotic Market 45)", kind: "pct", sources: ["exotic45"] },
+  { key: "oreMunch02", name: "⛏️ Sparkie Roast with Gravy (Ore Muncher)", kind: "pct", sources: ["oreMunch02"] },
   { key: "m22", name: "🎨 Bright Cyan (Palette 5)", kind: "pct", sources: ["palette5"] },
   { key: "m23", name: "⛏️ Artifacto Discoveries (Super Bit 26)", kind: "mult", max1: true, sources: ["spelunkBit26"] },
 ];

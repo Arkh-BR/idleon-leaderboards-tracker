@@ -199,8 +199,9 @@ describe.skipIf(!existsSync(NJS))("the closure of DamageDealed(\"Max\") in the l
     r = njsClosure(loadNjs(), "DamageDealed", ["Max"]);
   }, 180_000);
 
-  it("has fewer whole-body rows than before the numeric narrowing (230)", () => {
-    expect(r.calls.filter((c) => c.flag === "whole body").length).toBeLessThan(230);
+  // 230 before the numeric narrowing; the Mining Expansion (2026-12-13) grew the closure (CritDamage, the Resource Fund) to 243
+  it("has no more whole-body rows than after the Mining Expansion (243)", () => {
+    expect(r.calls.filter((c) => c.flag === "whole body").length).toBeLessThanOrEqual(243);
   });
 
   it("slices GetTalentNumber(1,95) to its 1==d branch, and keeps a generic function (ArcadeBonus has no branch for 46) whole", () => {

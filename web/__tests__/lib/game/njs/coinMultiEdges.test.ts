@@ -182,7 +182,7 @@ describe("the guild term: GuildBonuses(8) x (1 + floor(ctx.map / 50)), in the po
 });
 
 describe("TalentCalc(643) in the pool: talent 643 x the multikill tier on ctx.map's target (E = 2 under map 300, 5 from it)", () => {
-  const TIER = ["TalentCalc[643]", 'DNSM.CalcTalentMAP["643"]', 'RunCodeOfTypeXforThingY["OverkillStuffs"'];
+  const TIER = ["TalentCalc[643]", 'DNSM.CalcTalentMAP["643"]', 'RunCodeOfTypeXforThingY["OverkillStuffs"', 'RunCodeOfTypeXforThingY["MaxOverkillTierz"'];
   const tgt = "mushG";
   const hp = Number((MONSTERS as unknown as Record<string, { MonsterHPTotal: unknown }>)[tgt].MonsterHPTotal);
   const at = (map: number, max: number) => cash({ CurrentMap_0: map, AFKtarget_0: tgt }, { "GetTalentNumber[1,643]": 3, 'DamageDealed["Max"]': max }, { map, real: TIER });
@@ -194,11 +194,11 @@ describe("TalentCalc(643) in the pool: talent 643 x the multikill tier on ctx.ma
     close(at(300, hp * 4), 1.03);
     close(at(300, hp * 25), 1.06);
   });
-  it("the tier stops at 51", () => {
-    close(at(299, Number.MAX_VALUE), 1 + (3 * 51) / 100);
+  it("the tier stops at the cap, 49 with no Celestial Skulls", () => {
+    close(at(299, Number.MAX_VALUE), 1 + (3 * 49) / 100);
   });
   it("on a map whose target has no monster the game throws, so the block refuses", () => {
-    expect(() => cash({}, { 'DamageDealed["Max"]': 1e9, "GetTalentNumber[1,643]": 3 }, { map: 33, real: TIER })).toThrow('AFKtarget: expected a MonsterDefinitions key, got string "Z"');
+    expect(() => cash({}, { 'DamageDealed["Max"]': 1e9, "GetTalentNumber[1,643]": 3 }, { map: 46, real: TIER })).toThrow('AFKtarget: expected a MonsterDefinitions key, got string "Z"');
   });
 });
 

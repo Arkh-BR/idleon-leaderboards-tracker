@@ -17,6 +17,7 @@ import { GamingStatType } from "@/lib/game/njs/GamingStatType";
 import { Holes2 } from "@/lib/game/njs/Holes2";
 import { JellyOperation } from "@/lib/game/njs/JellyOperation";
 import { MenagerieStuff } from "@/lib/game/njs/MenagerieStuff";
+import { OreMunch } from "@/lib/game/njs/OreMunch";
 import { ResearchStuff } from "@/lib/game/njs/ResearchStuff";
 import { SaltLick } from "@/lib/game/njs/SaltLick";
 import { Summoning } from "@/lib/game/njs/Summoning";
@@ -133,6 +134,7 @@ export type ExternalBreakdown = {
   saltLick10: number; // SaltLick(10), %
   fountainCookMaxxing: number; // Holes2("Fountain_BonTOT", 2, 17), %
   menagerieBoost21: number; // MenagerieStuff("BoostQTY", 21), %
+  oreMunch23: number; // OreMunch("UpgBonus", 2, 3), % (the Mining Expansion, 2026-12-13)
 };
 
 /** The ExpRateCook factors that do not depend on the Purple allocation (@10934618). */
@@ -145,14 +147,16 @@ export function externalExpMulti(ctx: Ctx): ExternalBreakdown {
   const saltLick10 = SaltLick(ctx, 10);
   const fountainCookMaxxing = Holes2(ctx, "Fountain_BonTOT", 2, 17);
   const menagerieBoost21 = MenagerieStuff(ctx, "BoostQTY", 21, 0);
+  const oreMunch23 = OreMunch(ctx, "UpgBonus", 2, 3);
   const val =
     (1 + menagerieBoost21 / 100) *
     (1 + researchGrid190 / 100) *
     (1 + (40 * superBit68) / 100) *
     (1 + 2 * comp87) *
     (1 + fountainCookMaxxing / 100) *
+    (1 + oreMunch23 / 100) *
     (1 + (vial7cm + (arcade69 + saltLick10)) / 100);
-  return { val, researchGrid190, superBit68, comp87, vial7cm, arcade69, saltLick10, fountainCookMaxxing, menagerieBoost21 };
+  return { val, researchGrid190, superBit68, comp87, vial7cm, arcade69, saltLick10, fountainCookMaxxing, menagerieBoost21, oreMunch23 };
 }
 
 /** The optimizer's inputs, read from the save through the game's blocks. */

@@ -15,6 +15,7 @@ import { Holes } from "./Holes";
 import { Holes2 } from "./Holes2";
 import { JellyOperation } from "./JellyOperation";
 import { MenagerieStuff } from "./MenagerieStuff";
+import { OreMunch } from "./OreMunch";
 import { ResearchStuff } from "./ResearchStuff";
 import { SaltLick } from "./SaltLick";
 import { SushiStuff } from "./SushiStuff";
@@ -73,6 +74,7 @@ function expRateCook(ctx: Ctx): number {
     (1 + Summoning2(ctx, "BonusAmountcook", 5, 99) / 100) *
     (1 + 2 * Companions(ctx, 87)) *
     (1 + Holes2(ctx, "Fountain_BonTOT", 2, 17) / 100) *
+    (1 + OreMunch(ctx, "UpgBonus", 2, 3) / 100) * // the Mining Expansion (2026-12-13)
     (1 + (DNSM_AlchVials(ctx, "7cookmastery") + (ArcadeBonus(ctx, 69) + SaltLick(ctx, 10))) / 100)
   );
 }

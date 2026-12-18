@@ -1,7 +1,7 @@
 // Task 3 (Damage plan): the character stats STR/AGI/WIS/LUK, HP, MP and Accuracy, the shared base Damage and the later trackers read,
 // against the game's own text on the 4 Damage readings, in the Player Info display format; and the move speed (PlayerSpeedBonus) gate of
 // PlayerAccTot.
-import { afterAll, describe, it, expect } from "vitest";
+import { afterAll, describe, it, expect, vi } from "vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { GOLDEN_SAVES } from "../support/saves";
@@ -15,6 +15,11 @@ import { PlayerSpeedBonus } from "@/lib/game/njs/PlayerSpeedBonus";
 import { formatGameValue } from "@/lib/readings/format";
 import { READINGS_DIR, loadReadings, readingSave } from "@/lib/readings/registry";
 import type { StatKey } from "@/lib/readings/types";
+import { hatAsOnTheReadings, mechanicsAsOnTheReadings } from "../support/readingEra";
+
+hatAsOnTheReadings(); // the readings predate the 2026-12-13 hat change
+vi.mock("@/lib/game/njs/CritDamage", async (orig) => (await import("../support/readingEra")).critMock(orig as never));
+vi.mock("@/lib/game/njs/Gallery", async (orig) => (await import("../support/readingEra")).galleryMock(orig as never));
 
 /** The lib/game value of each stat, as the Player Info panel shows it (before its display format); `speed` is the move speed Damage reads. */
 const STATS: Partial<Record<StatKey | "speed", (c: Ctx) => number>> = {
@@ -61,6 +66,7 @@ describe.skipIf(GOLDEN_SAVES.length === 0)("PlayerAccTot's talent 641 (x (1 + ta
 });
 
 describe("lib/game character stats against the game's own text (the Damage readings)", () => {
+  mechanicsAsOnTheReadings(); // the readings predate the 2026-12-13 crit factor and Cape Vine fix
   const rows = loadReadings()
     .filter((r) => r.stat === "damage")
     .flatMap((r) => Object.entries(r.extra ?? {}).filter(([k]) => k in STATS).map(([stat, game]) => ({ r, stat: stat as StatKey, game })));

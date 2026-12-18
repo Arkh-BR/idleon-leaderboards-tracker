@@ -109,6 +109,10 @@ export function expRateTree(ctx: Ctx): ArkhNode {
         ? `+${ext.fountainCookMaxxing.toFixed(0)}%`
         : "not owned",
     }),
+    node("Extra-Rare Vampirium Steak Platter (Ore Muncher)", 1 + ext.oreMunch23 / 100, null, {
+      fmt: "x",
+      note: ext.oreMunch23 ? `+${ext.oreMunch23.toFixed(0)}%` : "not upgraded",
+    }),
     node("Menagerie Boost: Cooking Mastery EXP (#21)", 1 + ext.menagerieBoost21 / 100, null, {
       fmt: "x",
       note: ext.menagerieBoost21 ? `+${ext.menagerieBoost21}%` : "not upgraded",

@@ -32,6 +32,7 @@ import { JellyOperation } from "./JellyOperation";
 import { Labb } from "./Labb";
 import { MealBonus } from "./MealBonus";
 import { MenagerieStuff } from "./MenagerieStuff";
+import { Stuff2 } from "./Stuff2";
 import { Minehead } from "./Minehead";
 import { prayersReal } from "./prayersReal";
 import { ResearchStuff } from "./ResearchStuff";
@@ -120,6 +121,7 @@ export const ExpMulti: (ctx: Ctx, d: number) => number = block("ExpMulti", (ctx,
         (1 + Companions(c, 32)) *
         (1 + 0.2 * Breeding(c, "PetArenaCrucBonus", "0", 15, 0)) *
         (1 + MenagerieStuff(c, "BoostQTY", 23, 0) / 100) *
+        Stuff2(c, "CelestialSkullBonus", 0, 0) * // the Celestial Skulls (2026-12-13)
         (1 + 0.4 * Companions(c, 168)) *
         (1 + Companions(c, 34)) *
         (1 + Companions(c, 145)) *

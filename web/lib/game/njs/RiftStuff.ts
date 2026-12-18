@@ -14,10 +14,16 @@ export const RiftStuff = block("RiftStuff", (ctx, d: string, b: number) => {
   // when the account's rank in skill f (skillLvRanks) is above b
   if (0 == d.indexOf("RiftSkillBonus")) return 15 > rift(ctx) ? 0 : skillLvRanks(ctx)[asNumber(d.split(",")[1]) | 0] > b ? 1 : 0;
   switch (d) {
-    // @10790146: the Rift monster's HP at the account's Rift level r: 5e6 x (1.11 + .02 min(1, r / 10) + .08 min(1, max(0, r - 10) / 20) + .18 min(1, max(0, r - 20) / 23))^r
+    // @10872417: the Rift monster's HP at the account's Rift level r: 5e6 x (1.11 + .02 min(1, r / 10) + .08 min(1, max(0, r - 10) / 20) + .18 min(1, max(0, r - 20) / 23))^r,
+    // and since the Mining Expansion (2026-12-13) x 1000 from Rift 65 and x 4.5 per level past 64
     case "mobHP": {
       const r = rift(ctx);
-      return 5e6 * Math.pow(1.11 + 0.02 * Math.min(1, r / 10) + (0.08 * Math.min(1, Math.max(0, r - 10) / 20) + 0.18 * Math.min(1, Math.max(0, r - 20) / 23)), r);
+      return (
+        5e6 *
+        Math.pow(10, 3 * Math.max(0, Math.min(1, r - 64))) *
+        Math.pow(1.11 + 0.02 * Math.min(1, r / 10) + (0.08 * Math.min(1, Math.max(0, r - 10) / 20) + 0.18 * Math.min(1, Math.max(0, r - 20) / 23)), r) *
+        Math.pow(4.5, Math.max(0, r - 64))
+      );
     }
     // @10791380: how many star signs the Rift lets the account run without wearing them: none below Rift 10, else 5 + the Breeding's
     // Shiny bonus 3

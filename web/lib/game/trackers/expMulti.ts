@@ -71,6 +71,7 @@ const SOURCES: Record<string, Source> = {
   comp32: { name: "Whale (Companion 32)", of: ({ t }) => 1 + t("Companions", 32) },
   arenaCruc15: { name: "1.20x Class EXP (Pet Arena Crucible 15)", note: "×1.2 once the Crucible's 16th wave is cleared (RANDOlist[115][15])", of: ({ t }) => 1 + 0.2 * t("Breeding", "PetArenaCrucBonus", "0", 15, 0) },
   menagerie23: { name: "Menagerie Boost: Class EXP gain (Boost 23)", of: ({ t }) => 1 + t("MenagerieStuff", "BoostQTY", 23, 0) / 100 },
+  celestial0: { name: "Celestial Skulls: Class EXP", note: "×max(1, 1 + 5 × skulls / 100), the skulls being OptionsListAccount[670]", of: ({ t }) => t("Stuff2", "CelestialSkullBonus", 0, 0) },
   comp168: { name: "Crystal Glunko (Companion 168)", of: ({ t }) => 1 + 0.4 * t("Companions", 168) },
   comp34: { name: "Bunny (Companion 34)", of: ({ t }) => 1 + t("Companions", 34) },
   comp145: { name: "Eggroll (Companion 145)", of: ({ t }) => 1 + t("Companions", 145) },

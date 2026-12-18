@@ -3,7 +3,7 @@
 // - the display config in lib/coinMulti/layers (Ruling B); the tracker registry;
 // - on a synthetic envelope (CI): the tree's shape, the sources' values (the map-dependent guild term, the sources that read the save), the `assumed:` leaves kept
 //   on the page, the recombination guard (TreeTotalMismatch), the page's Biggest Gains model giving the total back;
-// - on every real save, character and map (301, 251, 150, 40 and 33: the maps of njs/coinMulti.test.ts): the total is the one ArbitraryCode("MonsterCash") call,
+// - on every real save, character and map (301, 251, 150, 40 and 46: the maps of njs/coinMulti.test.ts): the total is the one ArbitraryCode("MonsterCash") call,
 //   one tree node per group, the page's Biggest Gains model giving the total back from the flat tree, and every runtime: / assumed: note of the full trace kept;
 // - the Coin Multi readings in the game's display format (skipped until fixtures/readings.json has a coinMulti entry, Ruling MM).
 // A describe body never reads a save: states load lazily inside `it`.
@@ -178,7 +178,7 @@ describe("the tree on a synthetic envelope (runs in CI)", () => {
 });
 
 // ── every real save, character and map ──────────────────────────────────────────────────────────
-/** The maps of njs/coinMulti.test.ts: the Observed Max reference, plain, a town, a dungeon (Ruling Y). Map 33 has no monster on its target: refused, below. */
+/** The maps of njs/coinMulti.test.ts: the Observed Max reference, plain, a town, a dungeon (Ruling Y). Map 46 has no monster on its target: refused, below. */
 const MAPS = [301, 251, 150, 40];
 const HOURZERO: string[] = []; // HourZero is out of the default corpus (PARITY_EXCLUDED, support/saves.ts): nothing is refused
 
@@ -245,7 +245,7 @@ describe.skipIf(noSaves)("computeGameCoinMulti on every real save, character and
     }, 3_600_000);
   }
 
-  it("map 33: no monster on its target, so the tracker refuses every character as the block does", () => {
+  it("map 46: no monster on its target, so the tracker refuses every character as the block does", () => {
     const invalid = new Set<string>();
     const refused = new Set<string>();
     const answered: string[] = [];
@@ -254,7 +254,7 @@ describe.skipIf(noSaves)("computeGameCoinMulti on every real save, character and
       const state = stateOf(path);
       for (let ci = 0; ci < state.charNames.length; ci++) {
         try {
-          answered.push(`${basename(path)}#${ci}: ${coinTree(makeCtx(state, { player: ci, map: 33, trace: true })).total}`);
+          answered.push(`${basename(path)}#${ci}: ${coinTree(makeCtx(state, { player: ci, map: 46, trace: true })).total}`);
         } catch (e) {
           if (e instanceof InvalidSaveValue) {
             threw++;
@@ -264,9 +264,9 @@ describe.skipIf(noSaves)("computeGameCoinMulti on every real save, character and
         }
       }
     }
-    console.info(`[coin adapter @33] ${threw} refused (InvalidSaveValue) ${JSON.stringify([...invalid])}, ${refused.size} refused for other reasons, ${answered.length} answered`);
+    console.info(`[coin adapter @46] ${threw} refused (InvalidSaveValue) ${JSON.stringify([...invalid])}, ${refused.size} refused for other reasons, ${answered.length} answered`);
     expect(answered.slice(0, 20)).toEqual([]);
-    expect([...invalid], "the cause: map 33's AFK target, not any other bad value").toEqual(['AFKtarget: expected a MonsterDefinitions key, got string "Z"']); // MapAFKtarget[33]
+    expect([...invalid], "the cause: map 46's AFK target, not any other bad value").toEqual(['AFKtarget: expected a MonsterDefinitions key, got string "Z"']); // MapAFKtarget[46]
     expect(threw).toBe(1153);
     expect([...refused].sort()).toEqual(HOURZERO);
   }, 1_800_000);

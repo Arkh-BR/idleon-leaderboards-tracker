@@ -91,6 +91,7 @@ const SOURCES: Record<string, Source> = {
   card4: { name: "Base Damage Cards (Card Type 4)", fmt: "+", of: ({ t }) => t("CardBonusREAL", 4) },
   sigil4: { name: "Sigil 4", fmt: "+", of: ({ t }) => t("Labb", "SigilBonus", "Blank", 4, 0) },
   cardFallEvent2: { name: "Card fallEvent2 level", fmt: "+", note: 'CardLv("fallEvent2")', of: ({ t }) => t("RunCodeOfTypeXforThingY", "CardLv", "fallEvent2") },
+  resFund40: { name: "Resource Fund: Base Damage", fmt: "+", note: 'Stuff2("ResFund_BonTOT", 4, 0): the Class Grants bought', of: ({ t }) => t("Stuff2", "ResFund_BonTOT", 4, 0) },
   // the foods' FoodBonuses calls (one per food that has the effect) and their sum, as DamageDealed adds it after the cap
   foodBaseDmg: { name: "Base Damage Food", fmt: "+", note: "Σ Amount × food effect bonus", of: ({ all, c }) => (all("FoodBonuses", "BaseDmgBoostsEffectBonus"), baseDamageFoods(c)) },
   // ── Damage % ──
@@ -140,6 +141,7 @@ const SOURCES: Record<string, Source> = {
   talent658: { name: "Quest Kapow! (Talent 658)", fmt: "+", note: "min(quests, talent)", of: ({ t }) => Math.min(t("ArbitraryCode", "TotalQuestsComplete"), gtn(t, 1, 658)) },
   // GetPlayersUsernames.indexOf(UserInfo[0]): the current character
   divMinor7: { name: "Divinity Minor Link 7", fmt: "+", note: 'Divinity("Bonus_Minor", this character, 7)', of: ({ t, c }) => t("Divinity", "Bonus_Minor", c.player, 7) },
+  resFund41: { name: "Resource Fund: Total Damage", fmt: "+", note: 'Stuff2("ResFund_BonTOT", 4, 1): the Class Endowments bought', of: ({ t }) => t("Stuff2", "ResFund_BonTOT", 4, 1) },
   goldFoodDmg: { name: "Golden Food (Damage)", fmt: "x", note: "1 + x/100", of: ({ t }) => t("GoldFoodBonuses", "Damage") },
   // ── Damage Multipliers ──
   workbench: { name: "Workbench (Extra Damage)", fmt: "x", note: 'WorkbenchStuff("AdditionExtraDMG")', of: ({ t }) => t("WorkbenchStuff", "AdditionExtraDMG", 0, 0) },
@@ -241,6 +243,7 @@ const SOURCES: Record<string, Source> = {
   etc104: { name: "Damage (Equipment 104)", fmt: "x", note: "EtcBonuses(104)", of: ({ t }) => pct(t("EtcBonuses", "104")) },
   voting1: { name: "Voting Bonus 1", fmt: "x", note: "1 + x/100", of: ({ t }) => pct(t("Summoning", "VotingBonusz", 1, 0)) },
   fountain16: { name: "Fountain 16", fmt: "x", note: "1 + Fountain_BonTOT(1,16)/100", of: ({ t }) => pct(t("Holes2", "Fountain_BonTOT", 1, 16)) },
+  critDamage: { name: "Crit Damage", fmt: "x", note: "max(1, CritDamage() / 5): counts once the Crit Damage passes 500%", of: ({ t }) => Math.max(1, t("CritDamage") / 5) },
   sushi49: { name: "Sushi RoG 49", fmt: "x", note: "1 + x/100", of: ({ t }) => pct(t("SushiStuff", "RoG_BonusQTY", 49, 0)) },
   superBit64: { name: "Super Bit 64", fmt: "x", note: "1 + 0.1 × bit", of: ({ t }) => 1 + 0.1 * t("GamingStatType", "SuperBitType", 64, 0) },
   ola232: {

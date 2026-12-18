@@ -110,11 +110,11 @@ describe("afkFightRate: 0 when the map's AFK target has nothing to fight (synthe
     expect(afkFightRate(synth({}, { seeds, map: fightMap }))).toBeCloseTo(1, 12);
   });
 
-  it("a target of type Nothing (map 0) and a target with no definition (map 33, 'Z') give 0, and never throw", () => {
+  it("a target of type Nothing (map 0) and a target with no definition (map 46, 'Z') give 0, and never throw", () => {
     expect(target(0)).toBe("Nothing");
-    expect(target(33)).toBe("Z");
+    expect(target(46)).toBe("Z");
     expect(afkFightRate(synth({}, { seeds, map: 0 }))).toBe(0);
-    expect(afkFightRate(synth({}, { seeds, map: 33 }))).toBe(0);
+    expect(afkFightRate(synth({}, { seeds, map: 46 }))).toBe(0);
   });
 
   it("a skill target (map 6, mining) shows the Fighting rate, as lib/arkh's page did", () => {
@@ -139,7 +139,7 @@ describe("afkFightRate: 0 when the map's AFK target has nothing to fight (synthe
     let r = at(0);
     expect(r.rate).toBe(0);
     expect(leaves(r.c)).toEqual([[0, "assumed: the AFK target Nothing has nothing to fight: this page shows 0"]]);
-    r = at(33);
+    r = at(46);
     expect(leaves(r.c)).toEqual([[0, "assumed: Z has no monster to fight: this page shows 0"]]);
     r = at(6);
     expect(r.rate).toBeCloseTo(1, 12);

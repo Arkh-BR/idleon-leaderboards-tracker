@@ -132,6 +132,7 @@ export const SOURCES: Record<string, Source> = {
   arcane: { name: "Arcane Map Bonus: Drop Rate", note: "MapBon slot 0 on the selected map (ArcaneMapMulti_bon)", of: ({ t }) => t("ArcaneType", "ArcaneMapMulti_bon", 0, 0) },
   statue1: { name: "Royal Statue: Drop Rate", note: "royal statue 1", of: ({ t }) => t("RoyalG", "StatueBon", 1, 0) },
   menagerie24: { name: "Menagerie Boost: Drop Rate (Boost 24)", note: "menagerie boost 24", of: ({ t }) => t("MenagerieStuff", "BoostQTY", 24, 0) },
+  celestial1: { name: "Celestial Skulls: Drop Rate", note: "×max(1, 1 + (skulls − 19) / 100), the skulls being OptionsListAccount[670]", of: ({ t }) => t("Stuff2", "CelestialSkullBonus", 1, 0) },
   card101: { name: "Drop Rate Multi Cards (Card Type 101)", of: ({ t }) => t("CardBonusREAL", 101) },
   family32: { name: "Royal Guardian Family Bonus", note: "family bonus 16 (FamBonusQTYs[\"32\"])", of: ({ t }) => t("DNSM.FamBonusQTYs", "32") },
   comp168x: { name: "Crystal Glunko (Companion 168)", of: ({ t }) => 1 + 0.3 * t("Companions", 168) },

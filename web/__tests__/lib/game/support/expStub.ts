@@ -8,7 +8,13 @@ import { buildGameState, type GameEnvelope } from "@/lib/game/state";
 export type Data = Record<string, unknown>;
 export type Seeds = Record<string, number>;
 
-/** A Ctx cache that answers 0 for any block not seeded, and leaves `ExpMulti` and the `real` blocks (key prefixes) to their code. */
+/**
+ * The sub-cases that only read OptionsListAccount[670] (the Celestial Skulls, 2026-12-13) compute: their neutral value is not 0 (the factors are 1, the
+ * multikill tier cap 49), and the synthetic save's 0 skulls give it.
+ */
+const SAVE_READS = ['Stuff2["CelestialSkullBonus"', 'RunCodeOfTypeXforThingY["MaxOverkillTierz"'];
+
+/** A Ctx cache that answers 0 for any block not seeded, and leaves `ExpMulti`, SAVE_READS and the `real` blocks (key prefixes) to their code. */
 class ZeroCache extends Map<string, number> {
   constructor(private real: readonly string[]) {
     super();
@@ -16,7 +22,7 @@ class ZeroCache extends Map<string, number> {
   override get(key: string): number | undefined {
     if (super.has(key)) return super.get(key);
     const name = key.slice(key.indexOf("|", key.indexOf("|") + 1) + 1);
-    if (name.startsWith("ExpMulti[") || this.real.some((r) => name.startsWith(r))) return undefined;
+    if (name.startsWith("ExpMulti[") || [...SAVE_READS, ...this.real].some((r) => name.startsWith(r))) return undefined;
     return 0;
   }
 }
