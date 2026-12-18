@@ -168,7 +168,7 @@ describe("the Crystal Glunko Cove: map 216 in cavern 17 replaces each sum", () =
 });
 
 describe('the tier: OverkillStuffs("2") on ctx.map\'s target (E = 2 under map 300, 5 from it)', () => {
-  const OVERKILL = ['RunCodeOfTypeXforThingY["OverkillStuffs"'];
+  const OVERKILL = ['RunCodeOfTypeXforThingY["OverkillStuffs"', 'RunCodeOfTypeXforThingY["MaxOverkillTierz"'];
   const tgt = "mushG";
   const hp = Number((MONSTERS as unknown as Record<string, { MonsterHPTotal: unknown }>)[tgt].MonsterHPTotal);
   const at = (map: number, max: number) => total({ CurrentMap_0: map, AFKtarget_0: tgt }, { "ArcadeBonus[8]": 1, 'DamageDealed["Max"]': max }, { map, real: OVERKILL });
@@ -180,9 +180,21 @@ describe('the tier: OverkillStuffs("2") on ctx.map\'s target (E = 2 under map 30
     expect(at(300, hp * 4)).toBe(1);
     expect(at(300, hp * 25)).toBe(2);
   });
-  it("the tier stops at 51", () => expect(at(299, Number.MAX_VALUE)).toBe(51));
+  // the Mining Expansion (2026-12-13): steps of 10 while the damage also reaches E^9 more, capped at MaxOverkillTierz = 49 + the Celestial Skulls (OLA[670])
+  it("the tier stops at the cap, 49 plus the Celestial Skulls, even when a step of 10 passes it", () => {
+    expect(at(299, Number.MAX_VALUE)).toBe(49); // 1, 11, 21, 31, 41, 51: the cap
+    const skulls = (n: number, max: number) =>
+      total({ CurrentMap_0: 299, AFKtarget_0: tgt, ...ola({ 670: n }) }, { "ArcadeBonus[8]": 1, 'DamageDealed["Max"]': max }, { map: 299, real: OVERKILL });
+    expect(skulls(10, Number.MAX_VALUE)).toBe(59); // ... 51, 61: the cap
+    expect(skulls(20, Number.MAX_VALUE)).toBe(69); // ... 61, 71: the cap
+  });
+  it("a step is 10 when the damage reaches HP x E x E^(S + 9), else 1", () => {
+    expect(at(299, hp * Math.pow(2, 10))).toBe(10); // 1 to 9 one by one (2^11 is never reached), then 10: 2^10 = E x E^9
+    expect(at(299, hp * Math.pow(2, 11))).toBe(11); // from 1 the step is 10: E x E^10 = 2^11
+    expect(at(299, hp * Math.pow(2, 12))).toBe(12); // 11, then one
+  });
   it("on a map whose target has no monster the game throws, so the block refuses", () => {
-    expect(() => total({}, { 'DamageDealed["Max"]': 1e9 }, { map: 33, real: OVERKILL })).toThrow('AFKtarget: expected a MonsterDefinitions key, got string "Z"');
+    expect(() => total({}, { 'DamageDealed["Max"]': 1e9 }, { map: 46, real: OVERKILL })).toThrow('AFKtarget: expected a MonsterDefinitions key, got string "Z"');
   });
 });
 

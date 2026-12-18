@@ -24,9 +24,10 @@ const SAVES: Record<string, Pins> = {
     },
   },
   // CSver 30.05, migrated by lib/game. Against the old engine's 40755: Highest Drop Rate Multi is the live Drop Rate on map 251 (283.99,
-  // 463 pts; the old engine's 251.24 gave 458) +5; Deathnote digits -8; the Royal Guardian rows count +10.
+  // 463 pts; the old engine's 251.24 gave 458) +5; Deathnote digits -8; the Royal Guardian rows count +10. The Mining Expansion's
+  // DoOnceREAL 401 (2026-12-13) takes RANDOlist[103]'s items out of the found list (Cards[1]): Items Found -7.
   "0celot8.json": {
-    total: 40762,
+    total: 40755,
     tasks: {
       0: [14602, 1007],
       2: [1195, 890],
@@ -38,7 +39,7 @@ const SAVES: Record<string, Pins> = {
     },
   },
   "21ucky4u.json": {
-    total: 53007,
+    total: 52997, // Items Found -10 since DoOnceREAL 401 (2026-12-13), as 0celot8
     tasks: {
       0: [26711, 1161],
       2: [1601, 1000],

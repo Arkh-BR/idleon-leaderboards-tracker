@@ -17,17 +17,16 @@ describe("the Damage map picker", () => {
   it("is wired into the page config", () => {
     expect(DAMAGE_PAGE.loadMapFilter).toBe(loadMonsterMapFilter);
   });
-  it("drops exactly JungleZ (3), 33, Miningg1 (34) and Miningg2 (35): the maps whose MapAFKtarget is not a monster", async () => {
+  // until 2026-12-13 it dropped JungleZ (3), 33, Miningg1 (34) and Miningg2 (35); the Mining Expansion made them mining maps, whose ores are monsters
+  it("drops no listed map today: every named map's MapAFKtarget is a monster definition", async () => {
     const all = buildStatMapOptions({ data: {} });
     const shown = await offered({ data: {} });
-    const dropped = all.filter((m) => !shown.some((s) => s.index === m.index)).map((m) => m.index);
-    expect(dropped).toEqual([3, 33, 34, 35]);
-    expect(shown).toHaveLength(all.length - 4);
+    expect(all.filter((m) => !shown.some((s) => s.index === m.index)).map((m) => m.index)).toEqual([]);
   });
-  it("a character saved on a dropped map starts on the first offered map; on an offered one, on its own", async () => {
-    const shown = await offered({ data: { CurrentMap_0: 33, CurrentMap_1: 14 } });
-    expect(shown.some((m) => m.index === 33)).toBe(false); // even a character's own map is filtered
-    expect(defaultMapIndex(shown, 33)).toBe(shown[0].index);
+  it("a character saved on a dropped map (46, target Z) starts on the first offered map; on an offered one, on its own", async () => {
+    const shown = await offered({ data: { CurrentMap_0: 46, CurrentMap_1: 14 } });
+    expect(shown.some((m) => m.index === 46)).toBe(false); // even a character's own map is filtered
+    expect(defaultMapIndex(shown, 46)).toBe(shown[0].index);
     expect(defaultMapIndex(shown, 14)).toBe(14);
   });
 });
@@ -48,6 +47,6 @@ describe.skipIf(!REAL || !existsSync(REAL))("every map the Damage picker offers 
       }
     }
     expect(bad).toEqual([]);
-    for (const dropped of [3, 33, 34, 35]) expect(() => computeGameDamage(save, 0, dropped), `map ${dropped}`).toThrow(); // the negative control
+    for (const dropped of [46]) expect(() => computeGameDamage(save, 0, dropped), `map ${dropped}`).toThrow(); // the negative control
   }, 300_000);
 });

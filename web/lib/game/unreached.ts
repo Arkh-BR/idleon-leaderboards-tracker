@@ -80,6 +80,12 @@ const BASE: readonly Unreached[] = [
   { row: 'ArcaneType("ArcaneUpgTotal",0,0)', roots: [DAMAGE, ACC], why: FORM(TESSERACT, "within the Damage closure by Arcane_DMG and Arcane_ACC (@11089334, @11090277)") + "; ArcaneUpgUNLOCKED, Arcane_DEF and Arcane_AttackSpdPCT also call it, outside the closure" },
   ...[0, 6, 15, 36, 50, 12, 4, 24, 31, 42, 53].map((b) => ({ row: `ArcaneType("ArcaneUpgBonus",${b},0)`, roots: [DAMAGE], why: FORM(TESSERACT, "by Arcane_DMG (@11088565)") })),
   ...[1, 9, 19, 38, 52, 22, 44, 55, 27].map((b) => ({ row: `ArcaneType("ArcaneUpgBonus",${b},0)`, roots: [DAMAGE, ACC], why: FORM(TESSERACT, "within the Damage closure by Arcane_ACC (@11089938)") })),
+  // the Mining Expansion (2026-12-13): DamageDealed("Max") multiplies by max(1, CritDamage() / 5), and CritDamage (@4156192) has the same dungeon and form branches
+  { row: 'DungeonStat("CRITDMG")', roots: [DAMAGE], why: DUNGEON("by CritDamage (@4156192)") },
+  { row: 'Summoning("Grimoire_CRITDMG",0,0)', roots: [DAMAGE], why: WRAITH("by CritDamage (@4156192)") },
+  { row: 'Windwalker("Compass_CRITDMG",0,0)', roots: [DAMAGE], why: FORM(TEMPEST, "by CritDamage (@4156192)") },
+  { row: 'ArcaneType("Arcane_CRITDMG",0,0)', roots: [DAMAGE], why: FORM(TESSERACT, "by CritDamage (@4156192)") },
+  { row: 'ArcaneType("ArcaneUpgBonus",14,0)', roots: [DAMAGE], why: FORM(TESSERACT, "within the Damage closure by Arcane_CRITDMG") },
 ];
 
 // An entry is per root (inventory.test.ts): each Damage entry is repeated for Multikill's root, its reason as true there as for Damage

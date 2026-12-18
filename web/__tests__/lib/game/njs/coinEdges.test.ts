@@ -205,7 +205,7 @@ describe("TalentCalc 643 and 644, OverkillStuffs \"2\" (synthetic, runs in CI)",
   const tgt = "mushG";
   /** A character on map `map` AFK on `target` with Max damage `max` and curses (prayers 0, 7, 8). */
   const at = (map: number, target: string, max: number, curses: [number, number, number] = [0, 0, 0], data: Data = {}) => {
-    const c = synth({ CurrentMap_0: map, AFKtarget_0: target, ...data }, { map });
+    const c = synth({ CurrentMap_0: map, AFKtarget_0: target, OptLacc: ola({}), ...data }, { map }); // OLA[670]: the tier cap's Celestial Skulls
     seed(c, "DamageDealed", ["Max"], max);
     seed(c, "prayersReal", [0, 1], curses[0]);
     seed(c, "prayersReal", [7, 1], curses[1]);
@@ -224,8 +224,9 @@ describe("TalentCalc 643 and 644, OverkillStuffs \"2\" (synthetic, runs in CI)",
     expect(at(300, tgt, h * 25)).toBe(2);
     expect(at(300, tgt, h * 8)).toBe(1);
   });
-  it("the ceiling is 51", () => {
-    expect(at(299, tgt, Number.MAX_VALUE)).toBe(51);
+  it("the ceiling is MaxOverkillTierz: 49 plus the Celestial Skulls (OLA[670]), since the Mining Expansion (2026-12-13)", () => {
+    expect(at(299, tgt, Number.MAX_VALUE)).toBe(49);
+    expect(at(299, tgt, Number.MAX_VALUE, [0, 0, 0], { OptLacc: ola({ 670: 7 }) })).toBe(56);
   });
   it("the curses of prayers 0, 7 and 8 raise the HP, on a real monster; never on the clam (w7a6), whose HP is Clamz_HP", () => {
     const h = hp(tgt);
@@ -238,7 +239,7 @@ describe("TalentCalc 643 and 644, OverkillStuffs \"2\" (synthetic, runs in CI)",
   });
   it("uses the AFK target of the map (Ruling V): the saved target on the character's map, the map's on another", () => {
     const other = (MapAFKtarget as unknown as readonly string[])[251];
-    const c = synth({ CurrentMap_0: 1, AFKtarget_0: tgt }, { map: 251 });
+    const c = synth({ CurrentMap_0: 1, AFKtarget_0: tgt, OptLacc: ola({}) }, { map: 251 });
     seed(c, "DamageDealed", ["Max"], hp(other) * 4);
     seed(c, "prayersReal", [0, 1], 0);
     seed(c, "prayersReal", [7, 1], 0);
@@ -246,9 +247,9 @@ describe("TalentCalc 643 and 644, OverkillStuffs \"2\" (synthetic, runs in CI)",
     expect(RunCodeOfTypeXforThingY(c, "OverkillStuffs", "2")).toBe(2);
   });
   it("the Rift's monster (map 166) has the HP of the account's Rift level, cursed like the others, not the data table's", () => {
-    const at65 = { Rift: [65] }; // base 1.11 + .02 + .08 + .18 = 1.39, HP 5e6 x 1.39^65, about 9.87e15, so Max 1e20 is 10132 x HP: 13.3 doublings
-    expect(at(166, "riftAll", 1e20, [0, 0, 0], at65)).toBe(13);
-    expect(at(166, "riftAll", 1e20, [50, 30, 20], at65)).toBe(12); // HP x 2
+    const at64 = { Rift: [64] }; // base 1.11 + .02 + .08 + .18 = 1.39, HP 5e6 x 1.39^64, about 7.1e15, so Max 1e20 is 14075 x HP: 13.8 doublings
+    expect(at(166, "riftAll", 1e20, [0, 0, 0], at64)).toBe(13);
+    expect(at(166, "riftAll", 1e20, [50, 30, 20], at64)).toBe(12); // HP x 2
     expect(hp("riftAll")).toBe(1000); // the data table's value, which would give the ceiling
   });
   it("RiftStuff mobHP is 5e6 x base^level, each term of the base capped on its own", () => {
@@ -257,7 +258,10 @@ describe("TalentCalc 643 and 644, OverkillStuffs \"2\" (synthetic, runs in CI)",
     expect(mob(5) / (5e6 * Math.pow(1.12, 5))).toBeCloseTo(1, 9); // 1.11 + .02 x 5 / 10
     expect(mob(15) / (5e6 * Math.pow(1.15, 15))).toBeCloseTo(1, 9); // 1.11 + .02 + .08 x 5 / 20
     expect(mob(43) / (5e6 * Math.pow(1.39, 43))).toBeCloseTo(1, 9); // every term at its cap from 43 on
-    expect(mob(65) / (5e6 * Math.pow(1.39, 65))).toBeCloseTo(1, 9);
+    expect(mob(64) / (5e6 * Math.pow(1.39, 64))).toBeCloseTo(1, 9);
+    // since the Mining Expansion (2026-12-13): x 1000 from Rift 65, and x 4.5 per level past 64
+    expect(mob(65) / (5e6 * 1e3 * Math.pow(1.39, 65) * 4.5)).toBeCloseTo(1, 9);
+    expect(mob(66) / (5e6 * 1e3 * Math.pow(1.39, 66) * Math.pow(4.5, 2))).toBeCloseTo(1, 9);
   });
   it("there is no check of the kind of map: a target of a town counts like any other", () => {
     const h = hp("Nothing");

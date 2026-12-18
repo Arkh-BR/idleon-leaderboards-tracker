@@ -7010,7 +7010,35 @@
       "_",
       "_",
       "Not_Available_Yet...",
-      "Not_Available_Yet..."
+      "Not_Available_Yet...",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_",
+      "_"
     ]
   ],
   "ArcadeRewardPossibilities": [
@@ -7917,31 +7945,31 @@
       "49"
     ],
     [
-      "+{%_who_knows",
-      "5",
+      "}x_Mining_EXP_Gain",
+      "50",
       "100",
       "decay",
       "%",
-      "+{%_who_knows",
-      "42"
+      "}x_Mining_EXP",
+      "21"
     ],
     [
-      "+{%_who_knows",
-      "5",
+      "}x_Mining_Efficiency",
+      "100",
       "100",
       "decay",
       "%",
-      "+{%_who_knows",
-      "42"
+      "}x_Mining_Eff",
+      "20"
     ],
     [
-      "+{%_who_knows",
-      "5",
+      "}x_Ore_Muncher_EXP",
+      "25",
       "100",
       "decay",
       "%",
-      "+{%_who_knows",
-      "42"
+      "}x_Muncher_XP",
+      "39"
     ],
     [
       "+{%_who_knows",
@@ -13881,6 +13909,11 @@
       "CardSet10.png"
     ],
     [
+      "{%_Skill_Exp_(Multi)",
+      "25",
+      "CardSet11.png"
+    ],
+    [
       "{%_more_Dungeon_Credits",
       "5",
       "CardSet7.png"
@@ -13894,11 +13927,6 @@
       "{%_Drop_Rate",
       "7",
       "CardSet25.png"
-    ],
-    [
-      "_",
-      "7",
-      "Blank.png"
     ],
     [
       "_",
@@ -15492,6 +15520,120 @@
         "A0",
         "10",
         "+{%_Base_HP",
+        "3"
+      ]
+    ],
+    [
+      [
+        "Ore1",
+        "K1",
+        "10000",
+        "+{%_Mining_Effncy_Multi_(Passive)",
+        "25"
+      ],
+      [
+        "Ore2",
+        "K2",
+        "20000",
+        "+{%_Mining_EXP_Multi_(Passive)",
+        "80"
+      ],
+      [
+        "Ore3",
+        "K3",
+        "50000",
+        "+{%_Mining_Effncy_Multi_(Passive)",
+        "50"
+      ],
+      [
+        "Ore4",
+        "K4",
+        "100000",
+        "+{%_Multi_Ore_Drop_(Passive)",
+        "5"
+      ],
+      [
+        "Ore5",
+        "K5",
+        "200000",
+        "+{%_Mining_EXP_Multi_(Passive)",
+        "150"
+      ],
+      [
+        "Ore6",
+        "K6",
+        "350000",
+        "+{%_Mining_Effncy_Multi_(Passive)",
+        "75"
+      ],
+      [
+        "Ore7",
+        "K7",
+        "500000",
+        "+{%_Mining_Effncy_Multi_(Passive)",
+        "100"
+      ],
+      [
+        "Ore8",
+        "K8",
+        "1000000",
+        "+{%_Mining_EXP_Multi_(Passive)",
+        "250"
+      ],
+      [
+        "Ore9",
+        "K9",
+        "2000000",
+        "+{%_Multi_Ore_Drop_(Passive)",
+        "7"
+      ],
+      [
+        "Ore10",
+        "K10",
+        "2500000",
+        "+{%_Mining_EXP_Multi_(Passive)",
+        "300"
+      ],
+      [
+        "Ore11",
+        "K11",
+        "5000000",
+        "+{%_Mining_Effncy_Multi_(Passive)",
+        "150"
+      ],
+      [
+        "Ore12",
+        "K12",
+        "10000000",
+        "+{%_Mining_EXP_Multi_(Passive)",
+        "500"
+      ],
+      [
+        "Ore13",
+        "K13",
+        "20000000",
+        "+{%_Mining_Effncy_Multi_(Passive)",
+        "200"
+      ],
+      [
+        "Ore14",
+        "K14",
+        "35000000",
+        "+{%_Multi_Ore_Drop_(Passive)",
+        "18"
+      ],
+      [
+        "Blank",
+        "A0",
+        "10",
+        "+{%",
+        "3"
+      ],
+      [
+        "Blank",
+        "A0",
+        "10",
+        "+{%",
         "3"
       ]
     ],
@@ -22605,6 +22747,20 @@
       "650",
       "Bonus_still_unknown..._for_now...",
       "1"
+    ],
+    [
+      "OM1",
+      "2x_all_Ore_Muncher_EXP_Gain",
+      "100",
+      "-40",
+      "0",
+      "-25",
+      "1",
+      "210",
+      "3900",
+      "300",
+      "3.5x_all_Ore_Muncher_EXP_Gain",
+      "250"
     ]
   ],
   "CompanionDefLANG": [
@@ -22770,7 +22926,7 @@
       "0,10,0,1,3,6,10,11|12,23,12,14,17,20,23,12|37,48,37,39,42,45,48,12"
     ],
     [
-      "24,25,26,27,28,29,30,31,32,33,34,35,36,49,50,51,52,53,54,55,56,57,105,109,116,126,128,132,143,154,155,156,99,157,111,145,158,159,141,147,148,149,162,87,88,153,163,135,167,168,170,171,172",
+      "24,25,26,27,28,29,30,31,32,33,34,35,36,49,50,51,52,53,54,55,56,57,105,109,116,126,128,132,143,154,155,156,99,157,111,145,158,159,141,147,148,149,162,87,88,153,163,135,167,168,170,171,172,179",
       "11,58,150,151,152,160,161,164,165,166,169,173,174,175,176,177,178"
     ],
     []
@@ -29849,6 +30005,135 @@
     "Other",
     "Neither",
     "Stick-Figure"
+  ],
+  "GiftCodes": [
+    [
+      "DOGGIEFTW",
+      "10_Event_PTS_&_5_Arcade_Cosmic_Balls_&_2_Arcade_Omega_Balls"
+    ],
+    [
+      "DIGDUGWOW",
+      "5_Mining_Gifts"
+    ],
+    [
+      "IREADGOOD",
+      "5_Mining_Gifts"
+    ],
+    [
+      "GRIFFYBIT",
+      "5_Mining_Gifts_&_300_Gems_&_10_Event_PTS"
+    ],
+    [
+      "QPZRYUIOG",
+      "Hey_code_digger_lets_keep_these_codes_between_us_aight_homie"
+    ]
+  ],
+  "GiftsPlushies": [
+    [
+      "0",
+      "Mushie",
+      "3",
+      "f",
+      "f",
+      "+{_$,0,200",
+      "+{_$,0,500",
+      "+{_$_(Daily),0,100",
+      "_",
+      "_",
+      "_"
+    ],
+    [
+      "0",
+      "Shroom",
+      "2",
+      "f",
+      "f",
+      "+{_$,1,100",
+      "+{_$_(Daily),1,25",
+      "+{_$,1,500",
+      "_",
+      "_",
+      "_"
+    ],
+    [
+      "0",
+      "Coco",
+      "2",
+      "f",
+      "f",
+      "+{_$,2,100",
+      "+{_$,2,1000",
+      "+{_$,2,3000",
+      "_",
+      "_",
+      "_"
+    ],
+    [
+      "0",
+      "Mashed",
+      "1",
+      "f",
+      "f",
+      "+{_$,3,25",
+      "+{_$,3,100",
+      "+{_$_(Daily),3,10",
+      "_",
+      "_",
+      "_"
+    ],
+    [
+      "0",
+      "Moonmoon",
+      "0",
+      "f",
+      "f",
+      "+{_$,1,300",
+      "+{_$,0,5000",
+      "All_Mining_Plushies_give_2x_Daily_Bonus_",
+      "_",
+      "_",
+      "_"
+    ]
+  ],
+  "GiftsSets": [
+    [
+      "Plushie4",
+      "EquipmentNametag45",
+      "EquipmentCape24",
+      "EquipmentHats152",
+      "Plushie3",
+      "Plushie2",
+      "Plushie1",
+      "Plushie0",
+      "Misc",
+      "Mining_Efficiency|pct",
+      "Mining_EXP_Gain|multi",
+      "Ore_Carry_Cap|base",
+      "Mining_AFK_Rate|pct",
+      "1000",
+      "500",
+      "100",
+      "25"
+    ],
+    [
+      "Plushie4",
+      "EquipmentNametag16",
+      "EquipmentCape14",
+      "EquipmentHats147",
+      "Plushie3",
+      "Plushie2",
+      "Plushie1",
+      "Plushie0",
+      "Misc",
+      "Choppin_Efficiency|pct",
+      "Choppin_EXP_Gain|multi",
+      "Log_Carry_Capacity|base",
+      "AFK_Gains_Rate|pct",
+      "1000",
+      "500",
+      "100",
+      "10"
+    ]
   ],
   "GodsInfo": [
     [
@@ -48700,6 +48985,274 @@
           "SpiB2b",
           "50"
         ]
+      ],
+      [
+        [
+          "EquipmentHats119",
+          "1"
+        ],
+        [
+          "PrehistriumBar",
+          "150000"
+        ]
+      ],
+      [
+        [
+          "EquipmentShirts39",
+          "1"
+        ],
+        [
+          "Bug15",
+          "2000000"
+        ],
+        [
+          "PrehistriumBar",
+          "100000"
+        ]
+      ],
+      [
+        [
+          "EquipmentPants31",
+          "1"
+        ],
+        [
+          "Tree14",
+          "5000000"
+        ],
+        [
+          "PrehistriumBar",
+          "100000"
+        ]
+      ],
+      [
+        [
+          "EquipmentShoes40",
+          "1"
+        ],
+        [
+          "Spelunking0",
+          "100000"
+        ],
+        [
+          "PrehistriumBar",
+          "100000"
+        ]
+      ],
+      [
+        [
+          "EquipmentPunching11",
+          "1"
+        ],
+        [
+          "w7A12",
+          "500000000"
+        ]
+      ],
+      [
+        [
+          "EquipmentSword9",
+          "1"
+        ],
+        [
+          "Soul8",
+          "2000"
+        ],
+        [
+          "w7A3",
+          "100000"
+        ]
+      ],
+      [
+        [
+          "EquipmentBows14",
+          "1"
+        ],
+        [
+          "Soul8",
+          "2000"
+        ],
+        [
+          "w7A4",
+          "100000"
+        ]
+      ],
+      [
+        [
+          "EquipmentWands13",
+          "1"
+        ],
+        [
+          "Soul8",
+          "2000"
+        ],
+        [
+          "w7A5",
+          "100000"
+        ]
+      ],
+      [
+        [
+          "EquipmentTools15",
+          "1"
+        ],
+        [
+          "PrehistriumBar",
+          "50000"
+        ]
+      ],
+      [
+        [
+          "Prehistrium",
+          "50000000"
+        ]
+      ],
+      [
+        [
+          "EquipmentToolsHatchet10",
+          "1"
+        ],
+        [
+          "Tree14",
+          "3000000"
+        ]
+      ],
+      [
+        [
+          "Tree14",
+          "50000000"
+        ]
+      ],
+      [
+        [
+          "FishingRod12",
+          "1"
+        ],
+        [
+          "Fish12",
+          "100000000"
+        ]
+      ],
+      [
+        [
+          "Fish11",
+          "50000000"
+        ]
+      ],
+      [
+        [
+          "CatchingNet12",
+          "1"
+        ],
+        [
+          "Bug15",
+          "20000000"
+        ]
+      ],
+      [
+        [
+          "Bug15",
+          "50000000"
+        ]
+      ],
+      [
+        [
+          "TrapBoxSet10",
+          "1"
+        ],
+        [
+          "Critter10A",
+          "1000"
+        ],
+        [
+          "Refinery5",
+          "10000"
+        ]
+      ],
+      [
+        [
+          "Critter11",
+          "1500000"
+        ],
+        [
+          "Refinery5",
+          "10000"
+        ]
+      ],
+      [
+        [
+          "WorshipSkull11",
+          "1"
+        ],
+        [
+          "Soul8",
+          "50000"
+        ],
+        [
+          "Refinery6",
+          "5000"
+        ]
+      ],
+      [
+        [
+          "Soul8",
+          "100000"
+        ],
+        [
+          "Refinery6",
+          "5000"
+        ]
+      ],
+      [
+        [
+          "FoodHealth19",
+          "2000000"
+        ],
+        [
+          "FoodG14",
+          "5000"
+        ]
+      ],
+      [
+        [
+          "w7A11",
+          "1000000"
+        ],
+        [
+          "w7A9",
+          "200000"
+        ],
+        [
+          "w7A6",
+          "1000"
+        ]
+      ],
+      [
+        [
+          "EquipmentRings18",
+          "1"
+        ],
+        [
+          "SpiD3",
+          "10000000"
+        ]
+      ],
+      [
+        [
+          "EquipmentPendant23",
+          "1"
+        ],
+        [
+          "EquipmentKeychain29",
+          "1"
+        ],
+        [
+          "SpiD2",
+          "10000000"
+        ],
+        [
+          "SpiB2b",
+          "50"
+        ]
       ]
     ]
   ],
@@ -50792,7 +51345,31 @@
       "MaxCapBagF12",
       "MaxCapBagM13",
       "EquipmentRings36",
-      "EquipmentPendant35"
+      "EquipmentPendant35",
+      "EquipmentHats151",
+      "EquipmentShirts42",
+      "EquipmentPants33",
+      "EquipmentShoes42",
+      "EquipmentPunching13",
+      "EquipmentSword11",
+      "EquipmentBows16",
+      "EquipmentWands15",
+      "EquipmentTools17",
+      "MaxCapBagMi13",
+      "EquipmentToolsHatchet14",
+      "MaxCapBagT13",
+      "FishingRod14",
+      "MaxCapBagFi13",
+      "CatchingNet14",
+      "MaxCapBagB13",
+      "TrapBoxSet12",
+      "MaxCapBagTr12",
+      "WorshipSkull13",
+      "MaxCapBagS12",
+      "MaxCapBagF13",
+      "MaxCapBagM14",
+      "EquipmentRings36",
+      "EquipmentSmithingTabs8"
     ]
   ],
   "JadeUpg": [
@@ -55390,7 +55967,7 @@
     "Nothing",
     "mushG",
     "frogG",
-    "JungleZ",
+    "Ore1",
     "Nothing",
     "Nothing",
     "Copper",
@@ -55412,7 +55989,7 @@
     "Nothing",
     "Nothing",
     "carrotO",
-    "Nothing",
+    "Ore3",
     "goblinG",
     "plank",
     "frogBIG",
@@ -55420,9 +55997,9 @@
     "acorn",
     "mushW",
     "Godshard",
-    "Z",
-    "Z",
-    "Z",
+    "Ore5",
+    "Ore7",
+    "Ore9",
     "frogG",
     "Nothing",
     "poopD",
@@ -55431,8 +56008,8 @@
     "Nothing",
     "Nothing",
     "Nothing",
-    "Z",
-    "Z",
+    "Ore11",
+    "Ore13",
     "Z",
     "Z",
     "Z",
@@ -55726,7 +56303,7 @@
       "_"
     ],
     [
-      "_"
+      "Ore2"
     ],
     [
       "_"
@@ -55792,7 +56369,7 @@
       "JungleTree"
     ],
     [
-      "_"
+      "Ore4"
     ],
     [
       "_"
@@ -55816,13 +56393,13 @@
       "_"
     ],
     [
-      "map33"
+      "Ore6"
     ],
     [
-      "map34"
+      "Ore8"
     ],
     [
-      "map35"
+      "Ore10"
     ],
     [
       "_"
@@ -55849,10 +56426,10 @@
       "Z"
     ],
     [
-      "Z"
+      "Ore12"
     ],
     [
-      "Z"
+      "Ore14"
     ],
     [
       "Z"
@@ -56747,7 +57324,7 @@
     ],
     [
       [
-        150,
+        100,
         10
       ],
       [
@@ -56756,8 +57333,8 @@
         300
       ],
       [
-        9999,
-        9999,
+        381,
+        244,
         0
       ]
     ],
@@ -57084,16 +57661,16 @@
     ],
     [
       [
-        0
+        200
       ],
       [
-        0,
+        19,
         300,
         300
       ],
       [
-        9999,
-        9999,
+        354,
+        258,
         0
       ]
     ],
@@ -57205,7 +57782,7 @@
     ],
     [
       [
-        0
+        350
       ],
       [
         0,
@@ -57213,14 +57790,14 @@
         999
       ],
       [
-        9999,
-        9999,
+        342,
+        278,
         0
       ]
     ],
     [
       [
-        0
+        500
       ],
       [
         0,
@@ -57228,14 +57805,14 @@
         999
       ],
       [
-        9999,
-        9999,
+        307,
+        290,
         0
       ]
     ],
     [
       [
-        0
+        750
       ],
       [
         0,
@@ -57243,8 +57820,8 @@
         999
       ],
       [
-        9999,
-        9999,
+        305,
+        254,
         0
       ]
     ],
@@ -57370,7 +57947,7 @@
     ],
     [
       [
-        0
+        1000
       ],
       [
         0,
@@ -57378,14 +57955,14 @@
         999
       ],
       [
-        9999,
-        9999,
+        264,
+        261,
         0
       ]
     ],
     [
       [
-        0
+        1500
       ],
       [
         0,
@@ -57393,8 +57970,8 @@
         999
       ],
       [
-        9999,
-        9999,
+        225,
+        279,
         0
       ]
     ],
@@ -61633,12 +62210,12 @@
     "Blunder_Hills",
     "Spore_Meadows",
     "Froggy_Fields",
-    "JungleZ",
+    "Firespark_Gulch",
     "PlayerSelect",
     "PlayerSelect",
     "Tunnels_Entrance",
     "Freefall_Caverns",
-    "Poopy_Sewers",
+    "Ploppy_Sewers",
     "The_Office",
     "The_Ol'_Straightaway",
     "Echoing_Egress",
@@ -61655,7 +62232,7 @@
     "TutorialC",
     "TutorialD",
     "Vegetable_Patch",
-    "JungleX",
+    "Astronomer_Passageway",
     "Forest_Outskirts",
     "Encroaching_Forest_Villas",
     "Tucked_Away",
@@ -61663,9 +62240,9 @@
     "The_Roots",
     "Where_the_Branches_End",
     "Motherlode_Pit",
-    "How_Did_u_get_here",
-    "Miningg1",
-    "Miningg2",
+    "Dwarven_Upper_Village",
+    "Dwarven_Lower_Village",
+    "Crimsondrop_Cave",
     "Dewdrop_Colosseum",
     "Spike_Surprise",
     "Meel's_Crypt",
@@ -61674,8 +62251,8 @@
     "Pet_Park",
     "Grand_Owl_Perch",
     "The_Royal_Castle",
-    "Z",
-    "Z",
+    "Glistening_Gallows",
+    "Blunder_Mountain_Core",
     "Z",
     "Z",
     "Z",
@@ -62291,7 +62868,7 @@
     "GrasslandaTown",
     "GrasslandsA",
     "GrasslandsB",
-    "JungleZ",
+    "Miningz1",
     "PlayerSelect",
     "PlayerSelect",
     "MininggA",
@@ -62313,7 +62890,7 @@
     "TutorialC",
     "TutorialD",
     "JungleC",
-    "JungleX",
+    "Miningz2",
     "ForestA",
     "ForestB",
     "ForestC",
@@ -62321,9 +62898,9 @@
     "TreeInteriorD",
     "TreeInteriorC",
     "MininggF",
-    "NOTHINGLOL",
-    "Miningg1",
-    "Miningg2",
+    "Miningz3",
+    "Miningz4",
+    "Miningz5",
     "ColosseumA",
     "JungleGAME",
     "SewerD",
@@ -62332,8 +62909,8 @@
     "GrasslandsF",
     "GrasslandsG",
     "GrasslandsH",
-    "Z",
-    "Z",
+    "Miningz6",
+    "Miningz7",
     "Z",
     "Z",
     "Z",
@@ -69317,6 +69894,267 @@
       "+{%_Parchment_of_Enchantment_Drop_Rate_from_Verminous_Rats"
     ]
   ],
+  "OreMunch": [
+    [
+      [
+        "Sparkie_Bites",
+        "100",
+        "1.15",
+        "5",
+        "Multiplies_your_Mining_EXP_Gain_by_}x"
+      ],
+      [
+        "Sizzling_Sparkie_Skewers",
+        "500",
+        "1.15",
+        "1",
+        "All_Ore_Munchers_gain_$_EXP_per_AFK_Hour_claimed!"
+      ],
+      [
+        "Sparkie_Roast_with_Gravy",
+        "2500",
+        "1.17",
+        "5",
+        "Boosts_your_Artifact_Find_Chance_in_Sailing_by_}x"
+      ],
+      [
+        "Smoked_Flintil_Rib_Platter",
+        "1000",
+        "1.10",
+        "3",
+        "Increases_your_Equinox_Bar_Fill_Rate_in_World_3_by_+{%"
+      ],
+      [
+        "Flintil_Brisket_with_Gravy",
+        "5000",
+        "1.12",
+        "10",
+        "Multiplies_your_Bit_Gain_in_Gaming_by_}x"
+      ]
+    ],
+    [
+      [
+        "Lunarite_Cheese_Chunks",
+        "100",
+        "1.15",
+        "10",
+        "Boosts_your_total_Mining_Efficiency_by_}x"
+      ],
+      [
+        "Toasted_Lunarite_Dumplings",
+        "500",
+        "41.2",
+        "1",
+        "Each_Ore_Muncher_Rank_reduces_their_Feed_Cost_by_+$%"
+      ],
+      [
+        "Lunarite_Pizza_with_Extra_Zs",
+        "2500",
+        "1.12",
+        "10",
+        "Boosts_your_total_Spelunking_POW_by_}x"
+      ],
+      [
+        "Buttery_Celestium_Croissants",
+        "1000",
+        "1.18",
+        "5",
+        "Boosts_your_Research_EXP_Gain_by_+{%"
+      ],
+      [
+        "Celestium_Breakfast_Buffet",
+        "5000",
+        "1.14",
+        "20",
+        "Boosts_currency_gain_for_DB,_WW,_and_AC_Masterclasses_by_}x"
+      ]
+    ],
+    [
+      [
+        "Faberge_Eggwhites",
+        "100",
+        "1.15",
+        "10",
+        "Multiplies_your_Mining_EXP_Gain_by_}x"
+      ],
+      [
+        "Deviled_Faberge_Eggs",
+        "500",
+        "1.15",
+        "2",
+        "Boosts_the_EXP_Gain_for_all_Ore_Munchers_by_+{%"
+      ],
+      [
+        "Faberge_Omelet_with_Hash_Greys",
+        "2500",
+        "1.13",
+        "25",
+        "Boosts_Ninja_Stealth_in_Sneaking_by_}x"
+      ],
+      [
+        "Extra-Rare_Vampirium_Steak_Platter",
+        "1000",
+        "1.18",
+        "10",
+        "Boosts_Cooking_Mastery_EXP_Gain_in_Cooking_by_}x"
+      ],
+      [
+        "Vampirium_Prime_Rib_with_Blood_Sauce_on_the_Side",
+        "5000",
+        "1.16",
+        "5",
+        "Boosts_Minehead_Currency_Gain_in_Research_by_}x"
+      ]
+    ],
+    [
+      [
+        "Glausse_Cookie_Clusters",
+        "100",
+        "1.15",
+        "15",
+        "Boosts_your_total_Mining_Efficiency_by_}x"
+      ],
+      [
+        "Glazed_Glausse_Donuts",
+        "500",
+        "1.20",
+        "2",
+        "Reduces_the_Feed_Cost_of_all_Ore_Munchers_by_}x"
+      ],
+      [
+        "Glausse_Pancakes_with_Maple_Syrup",
+        "2500",
+        "1.16",
+        "5",
+        "Boosts_Sushi_Bucks_Gain_in_Research_by_}x"
+      ],
+      [
+        "Garf-Style_Evermere_Lasagna",
+        "1000",
+        "1.13",
+        "10",
+        "Boosts_all_Essence_Gain_in_Summoning_by_}x"
+      ],
+      [
+        "Evermere_Pasta_Buffet_with_Garlic_Bread",
+        "5000",
+        "1.50",
+        "1",
+        "Boosts_Hour_Lumi_Gains_in_the_Menagerie_by_}x"
+      ]
+    ],
+    [
+      [
+        "Molt_Nuggets",
+        "100",
+        "1.15",
+        "20",
+        "Multiplies_your_Mining_EXP_Gain_by_}x"
+      ],
+      [
+        "Extra_Spicy_Molt_Wings",
+        "500",
+        "1.15",
+        "5",
+        "Boosts_the_EXP_Gain_for_all_Ore_Munchers_by_+{%"
+      ],
+      [
+        "Molt_Melt_with_Grilled_Onions",
+        "2500",
+        "1.08",
+        "15",
+        "Boosts_Orion,_Poppy,_and_Bubba_currency_gains_by_}x"
+      ],
+      [
+        "Triple_Layer_Bauble_Cake",
+        "1000",
+        "1.14",
+        "5",
+        "Boosts_Jelly_Operator_Bloodcell_gain_in_Research_by_}x"
+      ],
+      [
+        "Bauble_Brownie_Sundae_with_Sprinkles",
+        "5000",
+        "1.15",
+        "0",
+        "Munch_munch_munch..._hmmm?"
+      ]
+    ],
+    [
+      [
+        "Gemerald_Gummies",
+        "100",
+        "1.15",
+        "25",
+        "Boosts_your_total_Mining_Efficiency_by_}x"
+      ],
+      [
+        "Crispy_Gemerald_Spring_Rolls",
+        "500",
+        "1.20",
+        "5",
+        "Reduces_the_Feed_Cost_of_all_Ore_Munchers_by_}x"
+      ],
+      [
+        "Gemerald_Pesto_Pasta_with_Chicken",
+        "2500",
+        "1.15",
+        "0",
+        "Munch_munch_munch..._hmmm?"
+      ],
+      [
+        "Honey_Glazed_Topazium_Ham",
+        "1000",
+        "1.15",
+        "0",
+        "Munch_munch_munch..._hmmm?"
+      ],
+      [
+        "Topazium_Roast_with_24_Carat_Gold_Shavings",
+        "5000",
+        "1.15",
+        "0",
+        "Munch_munch_munch..._hmmm?"
+      ]
+    ],
+    [
+      [
+        "Quartz_Crackers",
+        "100",
+        "1.15",
+        "30",
+        "Boosts_your_total_Mining_Efficiency_by_}x"
+      ],
+      [
+        "Sugar_Coated_Quartz_Pretzels",
+        "500",
+        "1.15",
+        "10",
+        "Boosts_the_EXP_Gain_for_all_Ore_Munchers_by_+{%"
+      ],
+      [
+        "Quartz_Quiche_with_Triple_Bypass_Bacon",
+        "2500",
+        "1.15",
+        "0",
+        "Munch_munch_munch..._hmmm?"
+      ],
+      [
+        "Double_Stacked_Behemoure_Burgers",
+        "1000",
+        "1.15",
+        "0",
+        "Munch_munch_munch..._hmmm?"
+      ],
+      [
+        "Behemoure_Barbecue_Buffet",
+        "5000",
+        "1.15",
+        "0",
+        "Munch_munch_munch..._hmmm?"
+      ]
+    ]
+  ],
   "Owlz": [
     [
       "Feather|Generation",
@@ -74276,7 +75114,30 @@
       "IceMountains2",
       "InvBag9",
       "Quest31",
-      "GemP25"
+      "GemP25",
+      "Ht",
+      "EquipmentPendant6",
+      "GfoodcouponS",
+      "ArcBallOmega",
+      "EquipmentRingsChat12",
+      "EquipmentRingsChat13",
+      "EquipmentRingsChat14",
+      "EquipmentRingsChat15",
+      "EquipmentHats136",
+      "EquipmentHats137",
+      "EquipmentHats138",
+      "EquipmentHats142",
+      "EquipmentHats143",
+      "EquipmentHats144",
+      "EquipmentHats148",
+      "EquipmentHats149",
+      "EquipmentHats150",
+      "StonePremAGI",
+      "StonePremSTR",
+      "StonePremWIS",
+      "StonePremLUK",
+      "StonePremStatswap",
+      "StonePremRestore"
     ],
     [
       "50",
@@ -75608,11 +76469,12 @@
       "180",
       "182",
       "183",
-      "186"
+      "186",
+      "187"
     ],
     [
-      "The_Cape_Vine_v1.25",
-      "薪_@_*The Cape Vine and its custodian Catherine have arrived in World 4!_@_*You can deposit your capes here to make their bonuses account wide! Because capes no longer give stats when equipped, you can wear whatever cape looks nicest!_@_*You can take out as many capes as you want, whenever you want. This means you can equip the same cape on all characters!_@_*Capes only give 20% of their full bonuses, unless you put them in a Golden Vine slot where they give their full bonuses. You get one of these instantly, and can unlock more by Asking Catherine for help using the Ask Cathie button in the topleft of The Cape Vine!_@_*Research Skill Mastery added to the Rift! Earn 7 unique research related bonuses as you level up your account's Research LV to 1000! Since Research LV is shared across all characters, you basically just need to get to Lv 91 given you have 11 characters._@__@__@_蔓_@_*Improved Cavern 10 display, increasing the max visual display of Temple Torches you own by one billion times._@_*The new Cape Vine in World 4 is itself huge quality, removing the need to micromanage your capes and letting you style up your characters to the max!_@__@_蓬_@_*Adjusted the 'Expanded Barracks' upgrade within Royal Guardian Outposts, so that it gives a new unit up to Lv 6 instead of 5. This also retroactively fixes a bug regarding this, that way nobody ends up ahead._@__@_蔬_@_*Royal Guardian's Pit O' Pages talent, which boosts Spelunking Efficiency and Speed for finding more pages, has been fixed and now correctly applies to all characters._@_*Fixed the Legend Talent 'Yet Another Printer Multi' which wasn't giving its full bonus._@_*Added the 2hr Funny Feather and Funny Slice items to The Slab. Previously, only Poppy's Funny Fish was there._@_*Fixed Killroy's masterclass drops bonus, which wasn't giving its full bonus._@_*Fixed the Clamworks display for Worker's Comp for real this time._@_*Fixed several Farming Land Rank EXP bonuses that were not giving their full bonuses, namely some from the Exotic Market._@_*Fixed an issue where each Eclectic Sigil wasn't giving the proper Damage bonus based on Research Grid H6.",
+      "Mining_Expansion_v1.26",
+      "薪_@_*MINING EXPANSION! This is the first of over a DOZEN expansion updates I have planned, with each one bringing new interactions and gameplay to old content. _@_*7 new Mining Maps in World 1, it's been a while so don't forget you need to level up your Mining skill to unlock them!_@_*New mining mechanic: ORE MUNCHERS! There is a unique muncher on each new mining map, with each one givin you 5 unique multiplier bonuses to the rest of IdleOn, meaning there's 35 unique bonuses from Artifact Find Chance all the way to Minehead Currency!_@_*New feature: RESOURCE FUND! Talk to Mr Pigibank to trade in your resources for skill improvements and class bonuses. Mining and Class tabs are up and running with over 310 upgrades to invest in, with Choppin Fishing and Catching tabs coming with their respective expansion updates!_@_*14 new cards to collect from the new mining ores, each one giving a unique multiplier bonus to your mining stats!_@_*New Card Set: EXTREME RESOURCES! This set will grow with each coming skill expansion, and includes all the new skilling resources that come along with these expansions!_@_*28 new items to add to your Slab and Greenstack, those being 14 ores and their respective 14 bars!_@_*New Feature: DAILY GIFTS! An all new system to reward the most dedicated players, and give everyone something to look forward to every day! Go claim your giftbox and open it for rare items, plushies, and gems! Better do it today to start your Daily Streak, the more days in a row you claim, the more gifts you get! There's only Mining Boxes, but each Expansion Update will bring new sets! _@_*New Feature: DEV CODES! Found in the top-right of Daily Gifts, try punching in DIGDUGWOW for some free giftboxes, and be on the lookout for other secret codes!_@_*New Feature: CELESTIAL SKULLS! Unlocked in the rift after reaching Rift 66, these are the new final form of Deathnote kills._@_*1 new mission added to Luminous Menagerie_@_*The final 6 dungeon weapons for each class are now available! Unlock them from the Dungeon Credit shop, and find them in any party dungeon! You'll want to do this, because these 24 new weapons are ALL in the Slab!_@_*More mining upgrades and boosts are coming to Research and other features in the very near future, keep that in mind!_@__@_蔓_@_*Made Mining an actual viable useful skill for the first time since 2020_@__@_蓬_@_*Crit Damage is now visually capped at 5x, all excess crit damage is converted straight into damage. Trust me, this is super simple. Lets say you had a DMG Range of 10B to 50B, and 20x Crit DMG. After this change, you'd have a DMG Range of 40B to 200B, and 5x Crit DMG. I didn't like the disconnect between your Damage Range and the actual Damage you dealt to mobs once Crit DMG reached 100x and more. In addition, the extra additive bonus from Mega Crit will render the max crit hit to 6x._@__@_蔬_@_*Removed several items that were counting toward slab but not actually a part of the slab. In other words, your slab number will be lower, but you did not lose any real slab items.",
       "*Le Monde 6 est arrivé, avec tout ce que vous pourriez souhaiter ! De nouveaux monstres, de nouvelles compétences, de nouvelles cartes, de nouveaux tampons, de nouvelles bulles, de nouvelles fioles, de nouvelles statues, de nouveaux équipements, tellement de nouveautés ! @ *Vous pouvez découvrir le Monde 6 vous-même, à la place, ces notes de mise à jour concernent tous les changements de cette mise à jour non liés au Monde 6. @ *Nouvel affichage des pièces ajouté ! Collectez 100 pièces Godshard pour voir ce que je veux dire ! @ *Le succès Trial by Time peut désormais être complété à n'importe quelle vitesse de déplacement. @ *Mise à l'échelle du bonus ajustée sur la 6ème bulle de chaque couleur. C'est un buff pour toute personne en dessous du niveau de bulle 300, sinon c'est un nerf. @ * Correction du problème où les archers glissaient lorsqu'ils essayaient de combattre des foules protégées. @ *Les attaques au canon de Siege Breaker apparaissent désormais derrière lui.",
       "*Welt 6 ist da, mit allem, was Sie sich nur wünschen können! Neue Monster, neue Fähigkeiten, neue Karten, neue Stempel, neue Blasen, neue Fläschchen, neue Statuen, neue Ausrüstung, so viel neues Zeug! @ *Sie können Welt 6 selbst entdecken. Stattdessen gelten diese Patchnotizen für alle Änderungen in diesem Update, die nicht mit Welt 6 zusammenhängen. @ *Neue Münzanzeige hinzugefügt! Sammle 100 Godshard-Münzen, um zu sehen, was ich meine! @ *Die Errungenschaft „Prüfung durch Zeit“ kann jetzt bei jeder Bewegungsgeschwindigkeit abgeschlossen werden. @ *Bonusskalierung für die 6. Blase jeder Farbe angepasst. Es ist ein Buff für alle unter Bubble Lv 300, andernfalls ist es ein Nerf. @ *Das Problem wurde behoben, bei dem Bogenschützen herumrutschten, wenn sie versuchten, gegen abgeschirmte Mobs zu kämpfen. @ *Die Kanonenangriffe von Belagerungsbrecher erscheinen jetzt hinter ihm.",
       "*원하는 모든 것을 갖춘 월드 6이 도착했습니다! 새로운 몬스터, 새로운 기술, 새로운 지도, 새로운 우표, 새로운 거품, 새로운 약병, 새로운 조각상, 새로운 장비, 너무나 많은 새로운 것들! @ *월드 6를 직접 발견하실 수 있습니다. 대신 이 패치 노트는 월드 6과 관련되지 않은 이번 업데이트의 모든 변경 사항에 대한 것입니다. @ *새로운 코인 표시가 추가되었습니다! 100개의 갓샤드 동전을 모아 무슨 뜻인지 알아보세요! @ *이제 모든 이동 속도에서 시간별 시험 업적을 완료할 수 있습니다. @ *각 색상의 6번째 버블에 대한 보너스 스케일링을 조정했습니다. 버블 Lv 300 미만인 사람에게는 버프이고, 그렇지 않으면 너프입니다. @ *방어막이 있는 몹과 싸울 때 궁수가 미끄러지는 문제를 수정했습니다. @ *Siege Breaker의 대포 공격이 이제 그의 뒤에서 생성됩니다.",
@@ -75974,6 +76836,20 @@
       "Starfire",
       "Dreadlo",
       "Godshard",
+      "Ore1",
+      "Ore2",
+      "Ore3",
+      "Ore4",
+      "Ore5",
+      "Ore6",
+      "Ore7",
+      "Ore8",
+      "Ore9",
+      "Ore10",
+      "Ore11",
+      "Ore12",
+      "Ore13",
+      "Ore14",
       "FishSmall",
       "FishMed",
       "Bug2",
@@ -76546,7 +77422,30 @@
       "GemP35",
       "EquipmentHats43",
       "Quest31",
-      "EquipmentHats36"
+      "EquipmentHats36",
+      "Ht",
+      "EquipmentPendant6",
+      "GfoodcouponS",
+      "ArcBallOmega",
+      "EquipmentRingsChat12",
+      "EquipmentRingsChat13",
+      "EquipmentRingsChat14",
+      "EquipmentRingsChat15",
+      "EquipmentHats136",
+      "EquipmentHats137",
+      "EquipmentHats138",
+      "EquipmentHats142",
+      "EquipmentHats143",
+      "EquipmentHats144",
+      "EquipmentHats148",
+      "EquipmentHats149",
+      "EquipmentHats150",
+      "StonePremAGI",
+      "StonePremSTR",
+      "StonePremWIS",
+      "StonePremLUK",
+      "StonePremStatswap",
+      "StonePremRestore"
     ],
     [
       "mushG",
@@ -76612,7 +77511,6 @@
       "w5b6",
       "w5c1",
       "w5c2",
-      "w5b6",
       "w6a1",
       "w6a2",
       "w6a3",
@@ -84610,7 +85508,8 @@
       "Defeat_{_Summoning_Bosses",
       "Achieve_{_Deathnote_PTS_for_the_Bosses_Page",
       "Achieve_a_total_Sigil_LV_of_{",
-      "Achieve_{_total_Killroy_Prime_kills"
+      "Achieve_{_total_Killroy_Prime_kills",
+      "Claim_{_Celestial_Skulls_from_the_Rift"
     ],
     [
       "2000",
@@ -84645,7 +85544,8 @@
       "5",
       "15",
       "10",
-      "50000"
+      "50000",
+      "15"
     ],
     [
       "4000",
@@ -84680,7 +85580,8 @@
       "25",
       "25",
       "80",
-      "150000"
+      "150000",
+      "10"
     ],
     [
       "Account_LV",
@@ -84951,6 +85852,2864 @@
       "86",
       "87",
       "88"
+    ],
+    [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  ],
+  "ResourceFund": [
+    [
+      [
+        "Starting_Copper_Investment",
+        "Copper",
+        "0",
+        "0",
+        "10",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Copper",
+        "Copper",
+        "1",
+        "0",
+        "15",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Copper",
+        "Copper",
+        "2",
+        "0",
+        "20",
+        "_"
+      ],
+      [
+        "Starting_Iron_Investment",
+        "Iron",
+        "0",
+        "1",
+        "10",
+        "_"
+      ],
+      [
+        "Grand_Copper_Deposit",
+        "Copper",
+        "3",
+        "0",
+        "25",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Iron",
+        "Iron",
+        "1",
+        "0",
+        "50",
+        "_"
+      ],
+      [
+        "Starting_Gold_Investment",
+        "Gold",
+        "0",
+        "1",
+        "15",
+        "_"
+      ],
+      [
+        "Equitable_Copper_Stake",
+        "Copper",
+        "4",
+        "0",
+        "60",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Iron",
+        "Iron",
+        "2",
+        "2",
+        "5",
+        "_"
+      ],
+      [
+        "Big_Copper_Business",
+        "Copper",
+        "5",
+        "0",
+        "75",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Gold",
+        "Gold",
+        "1",
+        "0",
+        "100",
+        "_"
+      ],
+      [
+        "Grand_Iron_Deposit",
+        "Iron",
+        "3",
+        "6",
+        "10",
+        "_"
+      ],
+      [
+        "Starting_Plat_Investment",
+        "Plat",
+        "0",
+        "0",
+        "125",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Gold",
+        "Gold",
+        "2",
+        "1",
+        "25",
+        "_"
+      ],
+      [
+        "True_Copper_Capitalism",
+        "Copper",
+        "6",
+        "3",
+        "20",
+        "_"
+      ],
+      [
+        "Equitable_Iron_Stake",
+        "Iron",
+        "4",
+        "1",
+        "35",
+        "_"
+      ],
+      [
+        "Mega_Copper_Magnate",
+        "Copper",
+        "7",
+        "0",
+        "150",
+        "_"
+      ],
+      [
+        "Big_Iron_Business",
+        "Iron",
+        "5",
+        "1",
+        "40",
+        "_"
+      ],
+      [
+        "Ultimate_Copper_Empire",
+        "Copper",
+        "8",
+        "3",
+        "40",
+        "_"
+      ],
+      [
+        "Grand_Gold_Deposit",
+        "Gold",
+        "3",
+        "0",
+        "250",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Plat",
+        "Plat",
+        "1",
+        "6",
+        "20",
+        "_"
+      ],
+      [
+        "Equitable_Gold_Stake",
+        "Gold",
+        "4",
+        "1",
+        "50",
+        "_"
+      ],
+      [
+        "True_Iron_Capitalism",
+        "Iron",
+        "6",
+        "0",
+        "520",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Plat",
+        "Plat",
+        "2",
+        "4",
+        "30",
+        "_"
+      ],
+      [
+        "Mega_Iron_Magnate",
+        "Iron",
+        "7",
+        "0",
+        "700",
+        "_"
+      ],
+      [
+        "Starting_Dementia_Investment",
+        "Dementia",
+        "0",
+        "1",
+        "55",
+        "_"
+      ],
+      [
+        "Ultimate_Iron_Empire",
+        "Iron",
+        "8",
+        "0",
+        "920",
+        "_"
+      ],
+      [
+        "Big_Gold_Business",
+        "Gold",
+        "5",
+        "2",
+        "15",
+        "_"
+      ],
+      [
+        "Grand_Plat_Deposit",
+        "Plat",
+        "3",
+        "6",
+        "30",
+        "_"
+      ],
+      [
+        "Unstoppable_Copper_Billionaire",
+        "Copper",
+        "9",
+        "0",
+        "380",
+        "_"
+      ],
+      [
+        "True_Gold_Capitalism",
+        "Gold",
+        "6",
+        "5",
+        "30",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Dementia",
+        "Dementia",
+        "1",
+        "0",
+        "1200",
+        "_"
+      ],
+      [
+        "Equitable_Plat_Stake",
+        "Plat",
+        "4",
+        "6",
+        "40",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Dementia",
+        "Dementia",
+        "2",
+        "1",
+        "60",
+        "_"
+      ],
+      [
+        "Big_Plat_Business",
+        "Plat",
+        "5",
+        "3",
+        "50",
+        "_"
+      ],
+      [
+        "Mega_Gold_Magnate",
+        "Gold",
+        "7",
+        "6",
+        "55",
+        "_"
+      ],
+      [
+        "Starting_Void_Investment",
+        "Void",
+        "0",
+        "7",
+        "2",
+        "_"
+      ],
+      [
+        "Unstoppable_Iron_Billionaire",
+        "Iron",
+        "9",
+        "0",
+        "1600",
+        "_"
+      ],
+      [
+        "Ultimate_Gold_Empire",
+        "Gold",
+        "8",
+        "2",
+        "20",
+        "_"
+      ],
+      [
+        "True_Plat_Capitalism",
+        "Plat",
+        "6",
+        "0",
+        "2000",
+        "_"
+      ],
+      [
+        "Grand_Dementia_Deposit",
+        "Dementia",
+        "3",
+        "4",
+        "35",
+        "_"
+      ],
+      [
+        "Equitable_Dementia_Stake",
+        "Dementia",
+        "4",
+        "3",
+        "70",
+        "_"
+      ],
+      [
+        "Mega_Plat_Magnate",
+        "Plat",
+        "7",
+        "1",
+        "70",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Void",
+        "Void",
+        "1",
+        "0",
+        "3300",
+        "_"
+      ],
+      [
+        "Starting_Lustre_Investment",
+        "Lustre",
+        "0",
+        "1",
+        "75",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Void",
+        "Void",
+        "2",
+        "0",
+        "4200",
+        "_"
+      ],
+      [
+        "Big_Dementia_Business",
+        "Dementia",
+        "5",
+        "1",
+        "85",
+        "_"
+      ],
+      [
+        "Unstoppable_Gold_Billionaire",
+        "Gold",
+        "9",
+        "0",
+        "2600",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Lustre",
+        "Lustre",
+        "1",
+        "5",
+        "70",
+        "_"
+      ],
+      [
+        "Ultimate_Plat_Empire",
+        "Plat",
+        "8",
+        "0",
+        "5300",
+        "_"
+      ],
+      [
+        "Grand_Void_Deposit",
+        "Void",
+        "3",
+        "6",
+        "70",
+        "_"
+      ],
+      [
+        "True_Dementia_Capitalism",
+        "Dementia",
+        "6",
+        "1",
+        "95",
+        "_"
+      ],
+      [
+        "Starting_Starfire_Investment",
+        "Starfire",
+        "0",
+        "2",
+        "25",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Lustre",
+        "Lustre",
+        "2",
+        "3",
+        "90",
+        "_"
+      ],
+      [
+        "Equitable_Void_Stake",
+        "Void",
+        "4",
+        "0",
+        "8400",
+        "_"
+      ],
+      [
+        "Mega_Dementia_Magnate",
+        "Dementia",
+        "7",
+        "1",
+        "105",
+        "_"
+      ],
+      [
+        "Unstoppable_Plat_Billionaire",
+        "Plat",
+        "9",
+        "0",
+        "6700",
+        "_"
+      ],
+      [
+        "Big_Void_Business",
+        "Void",
+        "5",
+        "7",
+        "3",
+        "_"
+      ],
+      [
+        "Ultimate_Dementia_Empire",
+        "Dementia",
+        "8",
+        "0",
+        "11000",
+        "_"
+      ],
+      [
+        "Grand_Lustre_Deposit",
+        "Lustre",
+        "3",
+        "6",
+        "90",
+        "_"
+      ],
+      [
+        "True_Void_Capitalism",
+        "Void",
+        "6",
+        "0",
+        "13000",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Starfire",
+        "Starfire",
+        "1",
+        "4",
+        "35",
+        "_"
+      ],
+      [
+        "Mega_Void_Magnate",
+        "Void",
+        "7",
+        "0",
+        "16000",
+        "_"
+      ],
+      [
+        "Equitable_Lustre_Stake",
+        "Lustre",
+        "4",
+        "3",
+        "120",
+        "_"
+      ],
+      [
+        "Starting_Dreadlo_Investment",
+        "Dreadlo",
+        "0",
+        "1",
+        "125",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Starfire",
+        "Starfire",
+        "2",
+        "3",
+        "140",
+        "_"
+      ],
+      [
+        "Unstoppable_Dementia_Billionaire",
+        "Dementia",
+        "9",
+        "1",
+        "115",
+        "_"
+      ],
+      [
+        "Big_Lustre_Business",
+        "Lustre",
+        "5",
+        "6",
+        "110",
+        "_"
+      ],
+      [
+        "Grand_Starfire_Deposit",
+        "Starfire",
+        "3",
+        "1",
+        "135",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Dreadlo",
+        "Dreadlo",
+        "1",
+        "0",
+        "20000",
+        "_"
+      ],
+      [
+        "True_Lustre_Capitalism",
+        "Lustre",
+        "6",
+        "4",
+        "40",
+        "_"
+      ],
+      [
+        "Ultimate_Void_Empire",
+        "Void",
+        "8",
+        "0",
+        "25000",
+        "_"
+      ],
+      [
+        "Equitable_Starfire_Stake",
+        "Starfire",
+        "4",
+        "6",
+        "130",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Dreadlo",
+        "Dreadlo",
+        "2",
+        "4",
+        "45",
+        "_"
+      ],
+      [
+        "Big_Starfire_Business",
+        "Starfire",
+        "5",
+        "6",
+        "155",
+        "_"
+      ],
+      [
+        "Mega_Lustre_Magnate",
+        "Lustre",
+        "7",
+        "1",
+        "160",
+        "_"
+      ],
+      [
+        "True_Starfire_Capitalism",
+        "Starfire",
+        "6",
+        "6",
+        "180",
+        "_"
+      ],
+      [
+        "Unstoppable_Void_Billionaire",
+        "Void",
+        "9",
+        "1",
+        "150",
+        "_"
+      ],
+      [
+        "Starting_Godshard_Investment",
+        "Godshard",
+        "0",
+        "0",
+        "32000",
+        "_"
+      ],
+      [
+        "Ultimate_Lustre_Empire",
+        "Lustre",
+        "8",
+        "3",
+        "170",
+        "_"
+      ],
+      [
+        "Starting_Sparkie_Investment",
+        "Ore1",
+        "0",
+        "0",
+        "39000",
+        "_"
+      ],
+      [
+        "Grand_Dreadlo_Deposit",
+        "Dreadlo",
+        "3",
+        "1",
+        "175",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Godshard",
+        "Godshard",
+        "1",
+        "0",
+        "48000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Godshard",
+        "Godshard",
+        "2",
+        "4",
+        "50",
+        "_"
+      ],
+      [
+        "Equitable_Dreadlo_Stake",
+        "Dreadlo",
+        "4",
+        "0",
+        "60000",
+        "_"
+      ],
+      [
+        "Unstoppable_Lustre_Billionaire",
+        "Lustre",
+        "9",
+        "3",
+        "210",
+        "_"
+      ],
+      [
+        "Mega_Starfire_Magnate",
+        "Starfire",
+        "7",
+        "5",
+        "140",
+        "_"
+      ],
+      [
+        "Grand_Godshard_Deposit",
+        "Godshard",
+        "3",
+        "1",
+        "190",
+        "_"
+      ],
+      [
+        "Big_Dreadlo_Business",
+        "Dreadlo",
+        "5",
+        "0",
+        "73000",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Sparkie",
+        "Ore1",
+        "1",
+        "7",
+        "4",
+        "_"
+      ],
+      [
+        "True_Dreadlo_Capitalism",
+        "Dreadlo",
+        "6",
+        "0",
+        "90000",
+        "_"
+      ],
+      [
+        "Ultimate_Starfire_Empire",
+        "Starfire",
+        "8",
+        "2",
+        "30",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Sparkie",
+        "Ore1",
+        "2",
+        "1",
+        "205",
+        "_"
+      ],
+      [
+        "Equitable_Godshard_Stake",
+        "Godshard",
+        "4",
+        "0",
+        "110000",
+        "_"
+      ],
+      [
+        "Unstoppable_Starfire_Billionaire",
+        "Starfire",
+        "9",
+        "2",
+        "40",
+        "_"
+      ],
+      [
+        "Big_Godshard_Business",
+        "Godshard",
+        "5",
+        "0",
+        "140000",
+        "_"
+      ],
+      [
+        "Mega_Dreadlo_Magnate",
+        "Dreadlo",
+        "7",
+        "6",
+        "210",
+        "_"
+      ],
+      [
+        "Grand_Sparkie_Deposit",
+        "Ore1",
+        "3",
+        "5",
+        "230",
+        "_"
+      ],
+      [
+        "Starting_Flintil_Investment",
+        "Ore2",
+        "0",
+        "0",
+        "170000",
+        "_"
+      ],
+      [
+        "True_Godshard_Capitalism",
+        "Godshard",
+        "6",
+        "3",
+        "240",
+        "_"
+      ],
+      [
+        "Ultimate_Dreadlo_Empire",
+        "Dreadlo",
+        "8",
+        "0",
+        "200000",
+        "_"
+      ],
+      [
+        "Mega_Godshard_Magnate",
+        "Godshard",
+        "7",
+        "6",
+        "240",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Flintil",
+        "Ore2",
+        "1",
+        "0",
+        "250000",
+        "_"
+      ],
+      [
+        "Equitable_Sparkie_Stake",
+        "Ore1",
+        "4",
+        "1",
+        "220",
+        "_"
+      ],
+      [
+        "Unstoppable_Dreadlo_Billionaire",
+        "Dreadlo",
+        "9",
+        "0",
+        "310000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Flintil",
+        "Ore2",
+        "2",
+        "1",
+        "240",
+        "_"
+      ],
+      [
+        "Starting_Lunarite_Investment",
+        "Ore3",
+        "0",
+        "7",
+        "5",
+        "_"
+      ],
+      [
+        "Big_Sparkie_Business",
+        "Ore1",
+        "5",
+        "3",
+        "280",
+        "_"
+      ],
+      [
+        "Grand_Flintil_Deposit",
+        "Ore2",
+        "3",
+        "4",
+        "55",
+        "_"
+      ],
+      [
+        "Ultimate_Godshard_Empire",
+        "Godshard",
+        "8",
+        "1",
+        "255",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Lunarite",
+        "Ore3",
+        "1",
+        "6",
+        "275",
+        "_"
+      ],
+      [
+        "True_Sparkie_Capitalism",
+        "Ore1",
+        "6",
+        "0",
+        "370000",
+        "_"
+      ],
+      [
+        "Equitable_Flintil_Stake",
+        "Ore2",
+        "4",
+        "3",
+        "320",
+        "_"
+      ],
+      [
+        "Unstoppable_Godshard_Billionaire",
+        "Godshard",
+        "9",
+        "1",
+        "275",
+        "_"
+      ],
+      [
+        "Starting_Celestium_Investment",
+        "Ore4",
+        "0",
+        "0",
+        "450000",
+        "_"
+      ],
+      [
+        "Mega_Sparkie_Magnate",
+        "Ore1",
+        "7",
+        "4",
+        "60",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Lunarite",
+        "Ore3",
+        "2",
+        "0",
+        "550000",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Celestium",
+        "Ore4",
+        "1",
+        "2",
+        "45",
+        "_"
+      ],
+      [
+        "Big_Flintil_Business",
+        "Ore2",
+        "5",
+        "0",
+        "670000",
+        "_"
+      ],
+      [
+        "Grand_Lunarite_Deposit",
+        "Ore3",
+        "3",
+        "1",
+        "295",
+        "_"
+      ],
+      [
+        "Ultimate_Sparkie_Empire",
+        "Ore1",
+        "8",
+        "4",
+        "60",
+        "_"
+      ],
+      [
+        "Equitable_Lunarite_Stake",
+        "Ore3",
+        "4",
+        "1",
+        "315",
+        "_"
+      ],
+      [
+        "Unstoppable_Sparkie_Billionaire",
+        "Ore1",
+        "9",
+        "4",
+        "65",
+        "_"
+      ],
+      [
+        "True_Flintil_Capitalism",
+        "Ore2",
+        "6",
+        "0",
+        "820000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Celestium",
+        "Ore4",
+        "2",
+        "1",
+        "335",
+        "_"
+      ],
+      [
+        "Mega_Flintil_Magnate",
+        "Ore2",
+        "7",
+        "2",
+        "50",
+        "_"
+      ],
+      [
+        "Grand_Celestium_Deposit",
+        "Ore4",
+        "3",
+        "7",
+        "6",
+        "_"
+      ],
+      [
+        "Big_Lunarite_Business",
+        "Ore3",
+        "5",
+        "1",
+        "355",
+        "_"
+      ],
+      [
+        "Ultimate_Flintil_Empire",
+        "Ore2",
+        "8",
+        "0",
+        "990000",
+        "_"
+      ],
+      [
+        "Starting_Faberge_Investment",
+        "Ore5",
+        "0",
+        "3",
+        "360",
+        "_"
+      ],
+      [
+        "Unstoppable_Flintil_Billionaire",
+        "Ore2",
+        "9",
+        "1",
+        "375",
+        "_"
+      ],
+      [
+        "True_Lunarite_Capitalism",
+        "Ore3",
+        "6",
+        "2",
+        "55",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Faberge",
+        "Ore5",
+        "1",
+        "6",
+        "305",
+        "_"
+      ],
+      [
+        "Starting_Vampirium_Investment",
+        "Ore6",
+        "0",
+        "0",
+        "1200000",
+        "_"
+      ],
+      [
+        "Equitable_Celestium_Stake",
+        "Ore4",
+        "4",
+        "1",
+        "400",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Faberge",
+        "Ore5",
+        "2",
+        "0",
+        "1500000",
+        "_"
+      ],
+      [
+        "Mega_Lunarite_Magnate",
+        "Ore3",
+        "7",
+        "3",
+        "410",
+        "_"
+      ],
+      [
+        "Grand_Faberge_Deposit",
+        "Ore5",
+        "3",
+        "0",
+        "1800000",
+        "_"
+      ],
+      [
+        "Big_Celestium_Business",
+        "Ore4",
+        "5",
+        "6",
+        "345",
+        "_"
+      ],
+      [
+        "Ultimate_Lunarite_Empire",
+        "Ore3",
+        "8",
+        "0",
+        "2100000",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Vampirium",
+        "Ore6",
+        "1",
+        "6",
+        "380",
+        "_"
+      ],
+      [
+        "Equitable_Faberge_Stake",
+        "Ore5",
+        "4",
+        "0",
+        "2600000",
+        "_"
+      ],
+      [
+        "True_Celestium_Capitalism",
+        "Ore4",
+        "6",
+        "5",
+        "340",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Vampirium",
+        "Ore6",
+        "2",
+        "0",
+        "3100000",
+        "_"
+      ],
+      [
+        "Unstoppable_Lunarite_Billionaire",
+        "Ore3",
+        "9",
+        "1",
+        "420",
+        "_"
+      ],
+      [
+        "Big_Faberge_Business",
+        "Ore5",
+        "5",
+        "3",
+        "450",
+        "_"
+      ],
+      [
+        "Mega_Celestium_Magnate",
+        "Ore4",
+        "7",
+        "4",
+        "70",
+        "_"
+      ],
+      [
+        "Grand_Vampirium_Deposit",
+        "Ore6",
+        "3",
+        "0",
+        "3800000",
+        "_"
+      ],
+      [
+        "Ultimate_Celestium_Empire",
+        "Ore4",
+        "8",
+        "1",
+        "445",
+        "_"
+      ],
+      [
+        "Starting_Glausse_Investment",
+        "Ore7",
+        "0",
+        "0",
+        "4600000",
+        "_"
+      ],
+      [
+        "True_Faberge_Capitalism",
+        "Ore5",
+        "6",
+        "1",
+        "470",
+        "_"
+      ],
+      [
+        "Equitable_Vampirium_Stake",
+        "Ore6",
+        "4",
+        "0",
+        "5500000",
+        "_"
+      ],
+      [
+        "Mega_Faberge_Magnate",
+        "Ore5",
+        "7",
+        "5",
+        "470",
+        "_"
+      ],
+      [
+        "Big_Vampirium_Business",
+        "Ore6",
+        "5",
+        "1",
+        "495",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Glausse",
+        "Ore7",
+        "1",
+        "7",
+        "7",
+        "_"
+      ],
+      [
+        "Unstoppable_Celestium_Billionaire",
+        "Ore4",
+        "9",
+        "0",
+        "6600000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Glausse",
+        "Ore7",
+        "2",
+        "4",
+        "75",
+        "_"
+      ],
+      [
+        "Starting_Evermere_Investment",
+        "Ore8",
+        "0",
+        "1",
+        "520",
+        "_"
+      ],
+      [
+        "Grand_Glausse_Deposit",
+        "Ore7",
+        "3",
+        "0",
+        "8000000",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Evermere",
+        "Ore8",
+        "1",
+        "6",
+        "420",
+        "_"
+      ],
+      [
+        "Ultimate_Faberge_Empire",
+        "Ore5",
+        "8",
+        "2",
+        "65",
+        "_"
+      ],
+      [
+        "True_Vampirium_Capitalism",
+        "Ore6",
+        "6",
+        "6",
+        "465",
+        "_"
+      ],
+      [
+        "Unstoppable_Faberge_Billionaire",
+        "Ore5",
+        "9",
+        "3",
+        "500",
+        "_"
+      ],
+      [
+        "Equitable_Glausse_Stake",
+        "Ore7",
+        "4",
+        "0",
+        "9600000",
+        "_"
+      ],
+      [
+        "Mega_Vampirium_Magnate",
+        "Ore6",
+        "7",
+        "3",
+        "560",
+        "_"
+      ],
+      [
+        "Big_Glausse_Business",
+        "Ore7",
+        "5",
+        "0",
+        "12000000",
+        "_"
+      ],
+      [
+        "Starting_Molt_Investment",
+        "Ore9",
+        "0",
+        "6",
+        "510",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Evermere",
+        "Ore8",
+        "2",
+        "0",
+        "14000000",
+        "_"
+      ],
+      [
+        "Ultimate_Vampirium_Empire",
+        "Ore6",
+        "8",
+        "3",
+        "610",
+        "_"
+      ],
+      [
+        "Grand_Evermere_Deposit",
+        "Ore8",
+        "3",
+        "0",
+        "17000000",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Molt",
+        "Ore9",
+        "1",
+        "1",
+        "550",
+        "_"
+      ],
+      [
+        "Equitable_Evermere_Stake",
+        "Ore8",
+        "4",
+        "6",
+        "555",
+        "_"
+      ],
+      [
+        "True_Glausse_Capitalism",
+        "Ore7",
+        "6",
+        "0",
+        "20000000",
+        "_"
+      ],
+      [
+        "Unstoppable_Vampirium_Billionaire",
+        "Ore6",
+        "9",
+        "2",
+        "70",
+        "_"
+      ],
+      [
+        "Big_Evermere_Business",
+        "Ore8",
+        "5",
+        "5",
+        "620",
+        "_"
+      ],
+      [
+        "Mega_Glausse_Magnate",
+        "Ore7",
+        "7",
+        "0",
+        "24000000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Molt",
+        "Ore9",
+        "2",
+        "1",
+        "575",
+        "_"
+      ],
+      [
+        "Ultimate_Glausse_Empire",
+        "Ore7",
+        "8",
+        "6",
+        "605",
+        "_"
+      ],
+      [
+        "Starting_Bauble_Investment",
+        "Ore10",
+        "0",
+        "0",
+        "29000000",
+        "_"
+      ],
+      [
+        "True_Evermere_Capitalism",
+        "Ore8",
+        "6",
+        "1",
+        "605",
+        "_"
+      ],
+      [
+        "Grand_Molt_Deposit",
+        "Ore9",
+        "3",
+        "0",
+        "35000000",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Bauble",
+        "Ore10",
+        "1",
+        "1",
+        "635",
+        "_"
+      ],
+      [
+        "Equitable_Molt_Stake",
+        "Ore9",
+        "4",
+        "4",
+        "80",
+        "_"
+      ],
+      [
+        "Unstoppable_Glausse_Billionaire",
+        "Ore7",
+        "9",
+        "6",
+        "655",
+        "_"
+      ],
+      [
+        "Mega_Evermere_Magnate",
+        "Ore8",
+        "7",
+        "0",
+        "42000000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Bauble",
+        "Ore10",
+        "2",
+        "4",
+        "85",
+        "_"
+      ],
+      [
+        "Big_Molt_Business",
+        "Ore9",
+        "5",
+        "7",
+        "8",
+        "_"
+      ],
+      [
+        "Ultimate_Evermere_Empire",
+        "Ore8",
+        "8",
+        "3",
+        "670",
+        "_"
+      ],
+      [
+        "Starting_Gemerald_Investment",
+        "Ore11",
+        "0",
+        "0",
+        "50000000",
+        "_"
+      ],
+      [
+        "Unstoppable_Evermere_Billionaire",
+        "Ore8",
+        "9",
+        "2",
+        "75",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Gemerald",
+        "Ore11",
+        "1",
+        "1",
+        "665",
+        "_"
+      ],
+      [
+        "Grand_Bauble_Deposit",
+        "Ore10",
+        "3",
+        "0",
+        "60000000",
+        "_"
+      ],
+      [
+        "True_Molt_Capitalism",
+        "Ore9",
+        "6",
+        "4",
+        "85",
+        "_"
+      ],
+      [
+        "Starting_Topazium_Investment",
+        "Ore12",
+        "0",
+        "0",
+        "71000000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Gemerald",
+        "Ore11",
+        "2",
+        "1",
+        "695",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Topazium",
+        "Ore12",
+        "1",
+        "3",
+        "730",
+        "_"
+      ],
+      [
+        "Equitable_Bauble_Stake",
+        "Ore10",
+        "4",
+        "0",
+        "85000000",
+        "_"
+      ],
+      [
+        "Starting_Quartz_Investment",
+        "Ore13",
+        "0",
+        "6",
+        "705",
+        "_"
+      ],
+      [
+        "Mega_Molt_Magnate",
+        "Ore9",
+        "7",
+        "0",
+        "100000000",
+        "_"
+      ],
+      [
+        "Starting_Behemoure_Investment",
+        "Ore14",
+        "0",
+        "1",
+        "725",
+        "_"
+      ],
+      [
+        "Big_Bauble_Business",
+        "Ore10",
+        "5",
+        "2",
+        "85",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Behemoure",
+        "Ore14",
+        "1",
+        "1",
+        "755",
+        "_"
+      ],
+      [
+        "Small_Stash_of_Quartz",
+        "Ore13",
+        "1",
+        "0",
+        "120000000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Topazium",
+        "Ore12",
+        "2",
+        "1",
+        "790",
+        "_"
+      ],
+      [
+        "Grand_Gemerald_Deposit",
+        "Ore11",
+        "3",
+        "7",
+        "9",
+        "_"
+      ],
+      [
+        "True_Bauble_Capitalism",
+        "Ore10",
+        "6",
+        "0",
+        "150000000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Quartz",
+        "Ore13",
+        "2",
+        "5",
+        "800",
+        "_"
+      ],
+      [
+        "Ultimate_Molt_Empire",
+        "Ore9",
+        "8",
+        "4",
+        "90",
+        "_"
+      ],
+      [
+        "Equitable_Gemerald_Stake",
+        "Ore11",
+        "4",
+        "3",
+        "790",
+        "_"
+      ],
+      [
+        "Mega_Bauble_Magnate",
+        "Ore10",
+        "7",
+        "0",
+        "170000000",
+        "_"
+      ],
+      [
+        "Big_Gemerald_Business",
+        "Ore11",
+        "5",
+        "3",
+        "860",
+        "_"
+      ],
+      [
+        "Grand_Topazium_Deposit",
+        "Ore12",
+        "3",
+        "6",
+        "760",
+        "_"
+      ],
+      [
+        "Grand_Quartz_Deposit",
+        "Ore13",
+        "3",
+        "0",
+        "210000000",
+        "_"
+      ],
+      [
+        "Two_Fiddy_Behemoure",
+        "Ore14",
+        "2",
+        "1",
+        "825",
+        "_"
+      ],
+      [
+        "Equitable_Topazium_Stake",
+        "Ore12",
+        "4",
+        "0",
+        "250000000",
+        "_"
+      ],
+      [
+        "Unstoppable_Molt_Billionaire",
+        "Ore9",
+        "9",
+        "6",
+        "820",
+        "_"
+      ],
+      [
+        "Grand_Behemoure_Deposit",
+        "Ore14",
+        "3",
+        "5",
+        "1000",
+        "_"
+      ],
+      [
+        "True_Gemerald_Capitalism",
+        "Ore11",
+        "6",
+        "0",
+        "300000000",
+        "_"
+      ],
+      [
+        "Ultimate_Bauble_Empire",
+        "Ore10",
+        "8",
+        "1",
+        "855",
+        "_"
+      ],
+      [
+        "Equitable_Quartz_Stake",
+        "Ore13",
+        "4",
+        "2",
+        "90",
+        "_"
+      ],
+      [
+        "Unstoppable_Bauble_Billionaire",
+        "Ore10",
+        "9",
+        "0",
+        "350000000",
+        "_"
+      ],
+      [
+        "Big_Quartz_Business",
+        "Ore13",
+        "5",
+        "4",
+        "95",
+        "_"
+      ],
+      [
+        "Big_Topazium_Business",
+        "Ore12",
+        "5",
+        "6",
+        "875",
+        "_"
+      ],
+      [
+        "Equitable_Behemoure_Stake",
+        "Ore14",
+        "4",
+        "0",
+        "420000000",
+        "_"
+      ],
+      [
+        "Mega_Gemerald_Magnate",
+        "Ore11",
+        "7",
+        "2",
+        "100",
+        "_"
+      ],
+      [
+        "Big_Behemoure_Business",
+        "Ore14",
+        "5",
+        "0",
+        "500000000",
+        "_"
+      ],
+      [
+        "True_Topazium_Capitalism",
+        "Ore12",
+        "6",
+        "6",
+        "935",
+        "_"
+      ],
+      [
+        "True_Quartz_Capitalism",
+        "Ore13",
+        "6",
+        "1",
+        "890",
+        "_"
+      ],
+      [
+        "True_Behemoure_Capitalism",
+        "Ore14",
+        "6",
+        "0",
+        "590000000",
+        "_"
+      ],
+      [
+        "Mega_Topazium_Magnate",
+        "Ore12",
+        "7",
+        "3",
+        "930",
+        "_"
+      ],
+      [
+        "Ultimate_Gemerald_Empire",
+        "Ore11",
+        "8",
+        "0",
+        "710000000",
+        "_"
+      ],
+      [
+        "Mega_Quartz_Magnate",
+        "Ore13",
+        "7",
+        "4",
+        "100",
+        "_"
+      ],
+      [
+        "Unstoppable_Gemerald_Billionaire",
+        "Ore11",
+        "9",
+        "1",
+        "925",
+        "_"
+      ],
+      [
+        "Mega_Behemoure_Magnate",
+        "Ore14",
+        "7",
+        "0",
+        "840000000",
+        "_"
+      ],
+      [
+        "Ultimate_Topazium_Empire",
+        "Ore12",
+        "8",
+        "6",
+        "1000",
+        "_"
+      ],
+      [
+        "Ultimate_Quartz_Empire",
+        "Ore13",
+        "8",
+        "3",
+        "1000",
+        "_"
+      ],
+      [
+        "Ultimate_Behemoure_Empire",
+        "Ore14",
+        "8",
+        "0",
+        "1000000000",
+        "_"
+      ],
+      [
+        "Unstoppable_Topazium_Billionaire",
+        "Ore12",
+        "9",
+        "1",
+        "965",
+        "_"
+      ],
+      [
+        "Unstoppable_Quartz_Billionaire",
+        "Ore13",
+        "9",
+        "7",
+        "10",
+        "_"
+      ],
+      [
+        "Unstoppable_Behemoure_Billionaire",
+        "Ore14",
+        "9",
+        "1",
+        "1000",
+        "_"
+      ]
+    ],
+    [
+      [
+        "First_Tree",
+        "OakTree",
+        "5",
+        "2",
+        "30",
+        "_"
+      ],
+      [
+        "More_Tree",
+        "Tree8",
+        "5",
+        "0",
+        "10",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Tree9",
+        "5",
+        "3",
+        "45",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "OakTree",
+        "5",
+        "1",
+        "25",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "OakTree",
+        "5",
+        "1",
+        "50",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "OakTree",
+        "5",
+        "2",
+        "15",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "OakTree",
+        "5",
+        "0",
+        "15",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "OakTree",
+        "5",
+        "3",
+        "40",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "OakTree",
+        "5",
+        "2",
+        "5",
+        "_"
+      ]
+    ],
+    [
+      [
+        "First_Fish",
+        "Fish1",
+        "5",
+        "1",
+        "20",
+        "_"
+      ],
+      [
+        "More_Fish",
+        "Fish2",
+        "5",
+        "3",
+        "45",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish3",
+        "5",
+        "0",
+        "35",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish4",
+        "5",
+        "0",
+        "10",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "2",
+        "50",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "3",
+        "25",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "1",
+        "5",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "2",
+        "30",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "3",
+        "30",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "3",
+        "15",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "0",
+        "40",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "1",
+        "20",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "2",
+        "50",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "0",
+        "5",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Fish1",
+        "5",
+        "2",
+        "35",
+        "_"
+      ]
+    ],
+    [
+      [
+        "First_Bug",
+        "Bug1",
+        "5",
+        "3",
+        "50",
+        "_"
+      ],
+      [
+        "More_Bug",
+        "Bug2",
+        "5",
+        "2",
+        "15",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Bug3",
+        "5",
+        "1",
+        "25",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Bug1",
+        "5",
+        "0",
+        "40",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Bug1",
+        "5",
+        "2",
+        "10",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Bug1",
+        "5",
+        "2",
+        "35",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Bug1",
+        "5",
+        "3",
+        "35",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Bug1",
+        "5",
+        "0",
+        "5",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Bug1",
+        "5",
+        "1",
+        "45",
+        "_"
+      ],
+      [
+        "More_Ore",
+        "Bug1",
+        "5",
+        "3",
+        "20",
+        "_"
+      ]
+    ],
+    [
+      [
+        "Small_Copper_Class_Grant",
+        "Copper",
+        "3",
+        "0",
+        "10",
+        "_"
+      ],
+      [
+        "Medium_Copper_Class_Trust",
+        "Copper",
+        "6",
+        "0",
+        "25",
+        "_"
+      ],
+      [
+        "Large_Copper_Class_Endowment",
+        "Copper",
+        "8",
+        "1",
+        "25",
+        "_"
+      ],
+      [
+        "Small_Iron_Class_Grant",
+        "Iron",
+        "3",
+        "0",
+        "50",
+        "_"
+      ],
+      [
+        "Medium_Iron_Class_Trust",
+        "Iron",
+        "6",
+        "0",
+        "100",
+        "_"
+      ],
+      [
+        "Large_Iron_Class_Endowment",
+        "Iron",
+        "8",
+        "1",
+        "30",
+        "_"
+      ],
+      [
+        "Small_Gold_Class_Grant",
+        "Gold",
+        "3",
+        "0",
+        "200",
+        "_"
+      ],
+      [
+        "Medium_Gold_Class_Trust",
+        "Gold",
+        "6",
+        "0",
+        "350",
+        "_"
+      ],
+      [
+        "Large_Gold_Class_Endowment",
+        "Gold",
+        "8",
+        "1",
+        "40",
+        "_"
+      ],
+      [
+        "Small_Platinum_Class_Grant",
+        "Plat",
+        "3",
+        "0",
+        "600",
+        "_"
+      ],
+      [
+        "Medium_Platinum_Class_Trust",
+        "Plat",
+        "6",
+        "0",
+        "1000",
+        "_"
+      ],
+      [
+        "Large_Platinum_Class_Endowment",
+        "Plat",
+        "8",
+        "1",
+        "50",
+        "_"
+      ],
+      [
+        "Small_Dementia_Class_Grant",
+        "Dementia",
+        "3",
+        "0",
+        "1500",
+        "_"
+      ],
+      [
+        "Medium_Dementia_Class_Trust",
+        "Dementia",
+        "6",
+        "0",
+        "2000",
+        "_"
+      ],
+      [
+        "Large_Dementia_Class_Endowment",
+        "Dementia",
+        "8",
+        "1",
+        "75",
+        "_"
+      ],
+      [
+        "Small_Void_Class_Grant",
+        "Void",
+        "3",
+        "0",
+        "3000",
+        "_"
+      ],
+      [
+        "Medium_Void_Class_Trust",
+        "Void",
+        "6",
+        "0",
+        "4000",
+        "_"
+      ],
+      [
+        "Large_Void_Class_Endowment",
+        "Void",
+        "8",
+        "1",
+        "100",
+        "_"
+      ],
+      [
+        "Small_Lustre_Class_Grant",
+        "Lustre",
+        "3",
+        "0",
+        "5000",
+        "_"
+      ],
+      [
+        "Medium_Lustre_Class_Trust",
+        "Lustre",
+        "6",
+        "0",
+        "7500",
+        "_"
+      ],
+      [
+        "Large_Lustre_Class_Endowment",
+        "Lustre",
+        "8",
+        "1",
+        "150",
+        "_"
+      ],
+      [
+        "Small_Starfire_Class_Grant",
+        "Starfire",
+        "3",
+        "0",
+        "10000",
+        "_"
+      ],
+      [
+        "Medium_Starfire_Class_Trust",
+        "Starfire",
+        "6",
+        "0",
+        "15000",
+        "_"
+      ],
+      [
+        "Large_Starfire_Class_Endowment",
+        "Starfire",
+        "8",
+        "1",
+        "200",
+        "_"
+      ],
+      [
+        "Small_Dreadlo_Class_Grant",
+        "Dreadlo",
+        "3",
+        "0",
+        "20000",
+        "_"
+      ],
+      [
+        "Medium_Dreadlo_Class_Trust",
+        "Dreadlo",
+        "6",
+        "1",
+        "300",
+        "_"
+      ],
+      [
+        "Large_Dreadlo_Class_Endowment",
+        "Dreadlo",
+        "8",
+        "1",
+        "400",
+        "_"
+      ],
+      [
+        "Small_Godshard_Class_Grant",
+        "Godshard",
+        "3",
+        "0",
+        "25000",
+        "_"
+      ],
+      [
+        "Medium_Godshard_Class_Trust",
+        "Godshard",
+        "6",
+        "1",
+        "500",
+        "_"
+      ],
+      [
+        "Large_Godshard_Class_Endowment",
+        "Godshard",
+        "8",
+        "1",
+        "600",
+        "_"
+      ],
+      [
+        "Small_Sparkie_Class_Grant",
+        "Ore1",
+        "3",
+        "0",
+        "32500",
+        "_"
+      ],
+      [
+        "Medium_Sparkie_Class_Trust",
+        "Ore1",
+        "6",
+        "1",
+        "730",
+        "_"
+      ],
+      [
+        "Large_Sparkie_Class_Endowment",
+        "Ore1",
+        "8",
+        "1",
+        "900",
+        "_"
+      ],
+      [
+        "Small_Flintil_Class_Grant",
+        "Ore2",
+        "3",
+        "0",
+        "42500",
+        "_"
+      ],
+      [
+        "Medium_Flintil_Class_Trust",
+        "Ore2",
+        "6",
+        "1",
+        "1100",
+        "_"
+      ],
+      [
+        "Large_Flintil_Class_Endowment",
+        "Ore2",
+        "8",
+        "1",
+        "1300",
+        "_"
+      ],
+      [
+        "Small_Lunarite_Class_Grant",
+        "Ore3",
+        "3",
+        "0",
+        "55000",
+        "_"
+      ],
+      [
+        "Medium_Lunarite_Class_Trust",
+        "Ore3",
+        "6",
+        "1",
+        "1500",
+        "_"
+      ],
+      [
+        "Large_Lunarite_Class_Endowment",
+        "Ore3",
+        "8",
+        "1",
+        "1750",
+        "_"
+      ],
+      [
+        "Small_Celestium_Class_Grant",
+        "Ore4",
+        "3",
+        "0",
+        "70000",
+        "_"
+      ],
+      [
+        "Medium_Celestium_Class_Trust",
+        "Ore4",
+        "6",
+        "1",
+        "2000",
+        "_"
+      ],
+      [
+        "Large_Celestium_Class_Endowment",
+        "Ore4",
+        "8",
+        "1",
+        "2500",
+        "_"
+      ],
+      [
+        "Small_Faberge_Class_Grant",
+        "Ore5",
+        "3",
+        "0",
+        "87500",
+        "_"
+      ],
+      [
+        "Medium_Faberge_Class_Trust",
+        "Ore5",
+        "6",
+        "1",
+        "3000",
+        "_"
+      ],
+      [
+        "Large_Faberge_Class_Endowment",
+        "Ore5",
+        "8",
+        "1",
+        "3500",
+        "_"
+      ],
+      [
+        "Small_Vampirium_Class_Grant",
+        "Ore6",
+        "3",
+        "0",
+        "115000",
+        "_"
+      ],
+      [
+        "Medium_Vampirium_Class_Trust",
+        "Ore6",
+        "6",
+        "1",
+        "4250",
+        "_"
+      ],
+      [
+        "Large_Vampirium_Class_Endowment",
+        "Ore6",
+        "8",
+        "1",
+        "5000",
+        "_"
+      ],
+      [
+        "Small_Glausse_Class_Grant",
+        "Ore7",
+        "3",
+        "1",
+        "6000",
+        "_"
+      ],
+      [
+        "Medium_Glausse_Class_Trust",
+        "Ore7",
+        "6",
+        "1",
+        "7500",
+        "_"
+      ],
+      [
+        "Large_Glausse_Class_Endowment",
+        "Ore7",
+        "8",
+        "1",
+        "9000",
+        "_"
+      ],
+      [
+        "Small_Evermere_Class_Grant",
+        "Ore8",
+        "3",
+        "1",
+        "11000",
+        "_"
+      ],
+      [
+        "Medium_Evermere_Class_Trust",
+        "Ore8",
+        "6",
+        "1",
+        "13000",
+        "_"
+      ],
+      [
+        "Large_Evermere_Class_Endowment",
+        "Ore8",
+        "8",
+        "1",
+        "16000",
+        "_"
+      ],
+      [
+        "Small_Molt_Class_Grant",
+        "Ore9",
+        "3",
+        "1",
+        "20000",
+        "_"
+      ],
+      [
+        "Medium_Molt_Class_Trust",
+        "Ore9",
+        "6",
+        "1",
+        "25000",
+        "_"
+      ],
+      [
+        "Large_Molt_Class_Endowment",
+        "Ore9",
+        "8",
+        "1",
+        "30000",
+        "_"
+      ],
+      [
+        "Small_Bauble_Class_Grant",
+        "Ore10",
+        "3",
+        "1",
+        "37500",
+        "_"
+      ],
+      [
+        "Medium_Bauble_Class_Trust",
+        "Ore10",
+        "6",
+        "1",
+        "45000",
+        "_"
+      ],
+      [
+        "Large_Bauble_Class_Endowment",
+        "Ore10",
+        "8",
+        "1",
+        "55000",
+        "_"
+      ],
+      [
+        "Small_Gemerald_Class_Grant",
+        "Ore11",
+        "3",
+        "1",
+        "67500",
+        "_"
+      ],
+      [
+        "Medium_Gemerald_Class_Trust",
+        "Ore11",
+        "6",
+        "1",
+        "82500",
+        "_"
+      ],
+      [
+        "Large_Gemerald_Class_Endowment",
+        "Ore11",
+        "8",
+        "1",
+        "100000",
+        "_"
+      ],
+      [
+        "Small_Topazium_Class_Grant",
+        "Ore12",
+        "3",
+        "1",
+        "125000",
+        "_"
+      ],
+      [
+        "Medium_Topazium_Class_Trust",
+        "Ore12",
+        "6",
+        "1",
+        "150000",
+        "_"
+      ],
+      [
+        "Large_Topazium_Class_Endowment",
+        "Ore12",
+        "8",
+        "1",
+        "180000",
+        "_"
+      ],
+      [
+        "Small_Quartz_Class_Grant",
+        "Ore13",
+        "3",
+        "1",
+        "210000",
+        "_"
+      ],
+      [
+        "Medium_Quartz_Class_Trust",
+        "Ore13",
+        "6",
+        "1",
+        "250000",
+        "_"
+      ],
+      [
+        "Large_Quartz_Class_Endowment",
+        "Ore13",
+        "8",
+        "1",
+        "300000",
+        "_"
+      ],
+      [
+        "Small_Behemoure_Class_Grant",
+        "Ore14",
+        "3",
+        "1",
+        "350000",
+        "_"
+      ],
+      [
+        "Medium_Behemoure_Class_Trust",
+        "Ore14",
+        "6",
+        "1",
+        "405000",
+        "_"
+      ],
+      [
+        "Large_Behemoure_Class_Endowment",
+        "Ore14",
+        "8",
+        "1",
+        "475000",
+        "_"
+      ]
+    ]
+  ],
+  "ResourceFundInfo": [
+    [
+      "+{_Base_Mining_Efficiency",
+      "+{%_Mining_Efficiency",
+      "+}x_Mining_Efficiency",
+      "+{_Carry_Capacity_for_Ores",
+      "+{%_Forge_Speed",
+      "+{_Forge_Capacity",
+      "+{%_Mining_EXP_Gain",
+      "+{%_Mining_AFK_Gains_Rate"
+    ],
+    [
+      "+{_Base_Choppin_Efficiency",
+      "+{%_Choppin_Efficiency",
+      "+}x_Choppin_Efficiency",
+      "+{_Carry_Capacity_for_Logs",
+      "+{%_Filler",
+      "+{_Filler",
+      "+{%_Choppin_EXP_Gain",
+      "+{%_Choppin_AFK_Gains_Rate"
+    ],
+    [
+      "+{_Base_Fishing_Efficiency",
+      "+{%_Fishing_Efficiency",
+      "}x_Fishing_Efficiency",
+      "+{_Carry_Capacity_for_Fish",
+      "+{%_Filler",
+      "+{_Filler",
+      "+{%_Fishing_EXP_Gain",
+      "+{%_Fishing_AFK_Gains_Rate"
+    ],
+    [
+      "+{_Base_Catching_Efficiency",
+      "+{%_Catching_Efficiency",
+      "}x_Catching_Efficiency",
+      "+{_Carry_Capacity_for_Bugs",
+      "+{%_Filler",
+      "+{_Filler",
+      "+{%_Catching_EXP_Gain",
+      "+{%_Catching_AFK_Gains_Rate"
+    ],
+    [
+      "+{_Base_Damage",
+      "+{%_Total_Damage",
+      "+{%_Coins_from_Mobs",
+      "+{%_Class_EXP_Gain",
+      "+{%_Drop_Rate",
+      "+{_Carry_Cap_for_Mats",
+      "+{%_Filler",
+      "+{%_Filler"
+    ],
+    [
+      "10",
+      "100",
+      "250",
+      "1000",
+      "5000",
+      "20000",
+      "100000",
+      "1000000",
+      "25000000",
+      "1000000000"
     ]
   ],
   "RiftStuff": [
@@ -84983,7 +88742,7 @@
       "Infinite_Stars",
       "Filler",
       "Filler",
-      "314",
+      "377",
       "259",
       "Skill_Mastery",
       "Filler",
@@ -84998,7 +88757,7 @@
       "Stamp_Mastery",
       "Filler",
       "Filler",
-      "192",
+      "279",
       "259",
       "Eldritch_Artifact",
       "Filler",
@@ -85008,13 +88767,13 @@
       "Vial_Mastery",
       "Filler",
       "Filler",
-      "68",
+      "173",
       "259",
       "Construct_Mastery",
       "Filler",
       "Filler",
       "5",
-      "472",
+      "452",
       "Ruby_Cards",
       "Filler",
       "Filler",
@@ -85035,6 +88794,11 @@
       "Filler",
       "560",
       "574",
+      "Celestial_Skulls",
+      "Filler",
+      "Filler",
+      "55",
+      "259",
       "Rift_Guy",
       "Filler",
       "Filler"
@@ -85249,11 +89013,11 @@
       "3",
       "14",
       "7",
-      "9",
-      "9",
-      "9",
-      "9",
-      "9",
+      "0",
+      "4",
+      "3",
+      "6",
+      "14",
       "9",
       "9",
       "9",
@@ -90564,12 +94328,12 @@
     ],
     [
       [
-        "10",
-        "GrasslandaTown"
+        "13",
+        "MininggF"
       ],
       [
-        "12",
-        "GrasslandaTown"
+        "14",
+        "Miningz2"
       ]
     ],
     [
@@ -90789,7 +94553,11 @@
     [
       [
         "13",
-        "TreeInteriorA"
+        "Miningz1"
+      ],
+      [
+        "14",
+        "Miningz3"
       ]
     ],
     [
@@ -90844,24 +94612,40 @@
       [
         "13",
         "MininggE"
+      ],
+      [
+        "14",
+        "Miningz1"
       ]
     ],
     [
       [
-        "99",
-        "SewerC"
+        "17",
+        "Miningz2"
+      ],
+      [
+        "18",
+        "Miningz4"
       ]
     ],
     [
       [
-        "99",
-        "MininggB"
+        "17",
+        "Miningz3"
+      ],
+      [
+        "18",
+        "Miningz5"
       ]
     ],
     [
       [
-        "99",
-        "MininggD"
+        "19",
+        "Miningz4"
+      ],
+      [
+        "20",
+        "Miningz6"
       ]
     ],
     [
@@ -90914,14 +94698,22 @@
     ],
     [
       [
-        "Z",
-        "Z"
+        "15",
+        "Miningz5"
+      ],
+      [
+        "16",
+        "Miningz7"
       ]
     ],
     [
       [
-        "Z",
-        "Z"
+        "13",
+        "Miningz6"
+      ],
+      [
+        "14",
+        "Miningz7"
       ]
     ],
     [
@@ -93895,8 +97687,9 @@
       "EXP_Multiplier:",
       "Minigame_Reward_Multi:",
       "_",
-      "Chance@To_Mine_Current@Rock:",
-      "_"
+      "Chance_To_Mine_Rock:",
+      "_",
+      "Max_Ores_per_Slot:"
     ],
     [
       "Special_Craft_Chance:",
@@ -93912,7 +97705,9 @@
       "EXP_Multiplier:",
       "Minigame_Reward_Multi:",
       "_",
-      "Chance@To_Chop_Current@Tree:"
+      "Chance_To_Chop_Tree:",
+      "_",
+      "Max_Logs_per_Slot:"
     ],
     [
       "Fishing_Efficiency:",
@@ -93920,7 +97715,9 @@
       "Multi-Fish_Chance:",
       "Fish_Value_Per_Drop:",
       "EXP_Multiplier:",
-      "Minigame_Reward_Multi:"
+      "Minigame_Reward_Multi:",
+      "_",
+      "Max_Fish_per_Slot:"
     ],
     [
       "Your_Cauldron:",
@@ -93934,7 +97731,9 @@
       "Multi-Bug_Chance:",
       "Bug_Value_Per_Drop:",
       "EXP_Multiplier:",
-      "Minigame_Reward_Multi:"
+      "Minigame_Reward_Multi:",
+      "_",
+      "Max_Bugs_per_Slot:"
     ],
     [
       "Trapping_Efficiency:",
@@ -93943,7 +97742,9 @@
       "EXP_Multiplier:",
       "Minigame_Reward_Multi:",
       "_",
-      "Current_Active_Traps:"
+      "Current_Active_Traps:",
+      "_",
+      "_"
     ],
     [
       "Build_Rate:",
@@ -93959,7 +97760,9 @@
       "Charge_Speed:",
       "EXP_Multiplier:",
       "Minigame_Reward_Multi:",
-      "Current_Charge:"
+      "Current_Charge:",
+      "_",
+      "_"
     ],
     [
       "Cooking_Efficiency:",
@@ -94274,6 +98077,20 @@
     "Dreadlo",
     "Godshard",
     "Prehistrium",
+    "Ore1",
+    "Ore2",
+    "Ore3",
+    "Ore4",
+    "Ore5",
+    "Ore6",
+    "Ore7",
+    "Ore8",
+    "Ore9",
+    "Ore10",
+    "Ore11",
+    "Ore12",
+    "Ore13",
+    "Ore14",
     "CopperBar",
     "IronBar",
     "GoldBar",
@@ -94286,6 +98103,20 @@
     "DreadloBar",
     "GodshardBar",
     "PrehistriumBar",
+    "Ore1Bar",
+    "Ore2Bar",
+    "Ore3Bar",
+    "Ore4Bar",
+    "Ore5Bar",
+    "Ore6Bar",
+    "Ore7Bar",
+    "Ore8Bar",
+    "Ore9Bar",
+    "Ore10Bar",
+    "Ore11Bar",
+    "Ore12Bar",
+    "Ore13Bar",
+    "Ore14Bar",
     "OakTree",
     "BirchTree",
     "JungleTree",
@@ -94576,6 +98407,7 @@
     "EquipmentHats106",
     "EquipmentHats119",
     "EquipmentHats123",
+    "EquipmentHats151",
     "EquipmentHats5",
     "EquipmentHats6",
     "EquipmentHats7",
@@ -94664,6 +98496,7 @@
     "EquipmentHats132",
     "EquipmentHats140",
     "EquipmentHats147",
+    "EquipmentHats152",
     "EquipmentHats90",
     "EquipmentHats91",
     "EquipmentHats92",
@@ -94691,6 +98524,7 @@
     "EquipmentPunching10",
     "EquipmentPunching11",
     "EquipmentPunching12",
+    "EquipmentPunching13",
     "TestObj1",
     "TestObj7",
     "TestObj3",
@@ -94704,6 +98538,7 @@
     "EquipmentSword8",
     "EquipmentSword9",
     "EquipmentSword10",
+    "EquipmentSword11",
     "EquipmentBows1",
     "EquipmentBows3",
     "EquipmentBows4",
@@ -94718,6 +98553,7 @@
     "EquipmentBows13",
     "EquipmentBows14",
     "EquipmentBows15",
+    "EquipmentBows16",
     "EquipmentWands1",
     "EquipmentWands2",
     "EquipmentWands5",
@@ -94731,6 +98567,7 @@
     "EquipmentWands12",
     "EquipmentWands13",
     "EquipmentWands14",
+    "EquipmentWands15",
     "EquipmentShirts1",
     "EquipmentShirts17",
     "EquipmentShirts19",
@@ -94768,6 +98605,7 @@
     "EquipmentShirts38",
     "EquipmentShirts39",
     "EquipmentShirts41",
+    "EquipmentShirts42",
     "EquipmentPants1",
     "EquipmentPants2",
     "EquipmentPants3",
@@ -94794,6 +98632,7 @@
     "EquipmentPants30",
     "EquipmentPants31",
     "EquipmentPants32",
+    "EquipmentPants33",
     "EquipmentShoes1",
     "EquipmentShoes9",
     "EquipmentShoes15",
@@ -94829,6 +98668,7 @@
     "EquipmentShoes38",
     "EquipmentShoes40",
     "EquipmentShoes41",
+    "EquipmentShoes42",
     "EquipmentPendant9",
     "EquipmentPendant32",
     "EquipmentPendant10",
@@ -94921,6 +98761,7 @@
     "EquipmentCape21",
     "EquipmentCape22",
     "EquipmentCape23",
+    "EquipmentCape24",
     "EquipmentKeychain0",
     "EquipmentKeychain1",
     "EquipmentKeychain2",
@@ -95038,6 +98879,7 @@
     "EquipmentTools10",
     "EquipmentTools13",
     "EquipmentTools16",
+    "EquipmentTools17",
     "EquipmentToolsHatchet0",
     "EquipmentToolsHatchet3",
     "EquipmentToolsHatchet1",
@@ -95053,6 +98895,7 @@
     "EquipmentToolsHatchet10",
     "EquipmentToolsHatchet11",
     "EquipmentToolsHatchet13",
+    "EquipmentToolsHatchet14",
     "FishingRod2",
     "FishingRod3",
     "FishingRod4",
@@ -95065,6 +98908,7 @@
     "FishingRod11",
     "FishingRod12",
     "FishingRod13",
+    "FishingRod14",
     "CatchingNet2",
     "CatchingNet3",
     "CatchingNet4",
@@ -95077,6 +98921,7 @@
     "CatchingNet11",
     "CatchingNet12",
     "CatchingNet13",
+    "CatchingNet14",
     "TrapBoxSet1",
     "TrapBoxSet2",
     "TrapBoxSet3",
@@ -95088,6 +98933,7 @@
     "TrapBoxSet9",
     "TrapBoxSet10",
     "TrapBoxSet11",
+    "TrapBoxSet12",
     "WorshipSkull1",
     "WorshipSkull2",
     "WorshipSkull3",
@@ -95100,6 +98946,7 @@
     "WorshipSkull10",
     "WorshipSkull11",
     "WorshipSkull12",
+    "WorshipSkull13",
     "DNAgun0",
     "DNAgun1",
     "DNAgun2",

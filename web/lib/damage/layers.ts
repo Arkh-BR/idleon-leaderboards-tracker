@@ -56,7 +56,7 @@ export const DMG_LAYERS: readonly DmgLayer[] = [
         kind: "add",
         sources: [
           "wpSquared", "statType", "goldFoodBase", "statWpFloor", "arcade0", "owl1", "vault0", "vault20", "stampBaseDmg",
-          "etc16", "statue0", "boxBaseDmg", "bubbleHP", "bubbleSPD", "bubbleMP", "card4", "sigil4", "cardFallEvent2",
+          "etc16", "statue0", "boxBaseDmg", "bubbleHP", "bubbleSPD", "bubbleMP", "card4", "sigil4", "cardFallEvent2", "resFund40",
         ],
       },
       { key: "capBase", name: DMG_RULES.capBase, kind: "cap" },
@@ -85,7 +85,7 @@ export const DMG_LAYERS: readonly DmgLayer[] = [
         kind: "pct",
         sources: [
           "talent463", "bubbleW12", "bubbleA12", "bubbleM12", "tc31", "tc110", "tc125", "tc485", "tc305", "tc470", "bUpg57",
-          "talent290", "tc656", "talent649", "talent638", "talent658", "divMinor7",
+          "talent290", "tc656", "talent649", "talent638", "talent658", "divMinor7", "resFund41",
         ],
       },
       { key: "l1gold", name: "Golden Food", kind: "mult", sources: ["goldFoodDmg"] },
@@ -157,7 +157,7 @@ export const DMG_LAYERS: readonly DmgLayer[] = [
         name: "After soft cap",
         kind: "mult",
         sources: [
-          "etc72", "etc75", "etc104", "voting1", "fountain16", "sushi49", "superBit64", "ola232", "card96", "sticker", "tome6",
+          "etc72", "etc75", "etc104", "voting1", "fountain16", "critDamage", "sushi49", "superBit64", "ola232", "card96", "sticker", "tome6",
           "killroy",
         ],
       },

@@ -50,6 +50,7 @@ export const DR2_GROUPS: readonly StatGroup[] = [
   { key: "arcane", name: "🗺️ Arcane Map Bonus: Drop Rate", kind: "pct", sources: ["arcane"] },
   { key: "statue1", name: "👑 Royal Statue: Drop Rate", kind: "pct", sources: ["statue1"] },
   { key: "menagerie24", name: "🦁 Menagerie Boost: Drop Rate", kind: "pct", sources: ["menagerie24"] },
+  { key: "celestial1", name: "💀 Celestial Skulls: Drop Rate", kind: "mult", sources: ["celestial1"] },
   { key: "card101", name: "🃏 Drop Rate Multi Cards (Card Type 101)", kind: "pct", sources: ["card101"] },
   { key: "family32", name: "👪 Royal Guardian Family Bonus", kind: "pct", sources: ["family32"] },
   { key: "comp168", name: "🐾 Crystal Glunko (Companion 168)", kind: "mult", sources: ["comp168x"] },

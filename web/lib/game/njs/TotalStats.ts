@@ -35,6 +35,7 @@ import { Holes2 } from "./Holes2";
 import { JellyOperation } from "./JellyOperation";
 import { Labb } from "./Labb";
 import { MenagerieStuff } from "./MenagerieStuff";
+import { Stuff2 } from "./Stuff2";
 import { Minehead } from "./Minehead";
 import { Ninja } from "./Ninja";
 import { prayersReal } from "./prayersReal";
@@ -471,6 +472,7 @@ function dropRarity(ctx: Ctx): number {
       (1 + ArcaneType(ctx, "ArcaneMapMulti_bon", 0, 0) / 100) *
       (1 + RoyalG(ctx, "StatueBon", 1, 0) / 100) *
       (1 + MenagerieStuff(ctx, "BoostQTY", 24, 0) / 100) *
+      Stuff2(ctx, "CelestialSkullBonus", 1, 0) * // the Celestial Skulls (2026-12-13)
       (1 + CardBonusREAL(ctx, 101) / 100) *
       (1 + DNSM_FamBonusQTYs(ctx, "32") / 100) *
       (1 + 0.3 * Companions(ctx, 168)) *

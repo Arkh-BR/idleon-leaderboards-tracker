@@ -7,7 +7,7 @@
 //   recombining to the total (the page's Biggest Gains) and every runtime: / assumed: note of the full trace kept;
 // - the tree's root on real saves; the 4 Damage readings in the game's display format.
 // A describe body never reads a save: states load lazily inside `it`.
-import { afterAll, describe, it, expect } from "vitest";
+import { afterAll, describe, it, expect, vi } from "vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { DMG_LAYERS, DMG_MASTERY, DMG_NODES, DMG_RAT, DMG_ROOT, DMG_RULES } from "@/lib/damage/layers";
@@ -25,6 +25,11 @@ import { READINGS_DIR, loadReadings, readingSave } from "@/lib/readings/registry
 import type { StatResult } from "@/lib/statTracker/config";
 import { GOLDEN_SAVES } from "../support/saves";
 import { stubbed } from "../support/damageStub";
+import { hatAsOnTheReadings, mechanicsAsOnTheReadings } from "../support/readingEra";
+
+hatAsOnTheReadings(); // the readings predate the 2026-12-13 hat change
+vi.mock("@/lib/game/njs/CritDamage", async (orig) => (await import("../support/readingEra")).critMock(orig as never));
+vi.mock("@/lib/game/njs/Gallery", async (orig) => (await import("../support/readingEra")).galleryMock(orig as never));
 
 type Node = StatResult["tree"];
 const rel = (got: number, want: number) => Math.abs(got - want) <= 1e-9 * Math.max(1, Math.abs(want));
@@ -59,8 +64,8 @@ const ROOT_CHILDREN = [DMG_NODES.base, DMG_NODES.pct, DMG_NODES.mult, DMG_RULES.
 
 // ── the display config and the registry ─────────────────────────────────────────────────────────
 describe("the display config and the registry", () => {
-  it("lives in lib/damage/layers: 155 distinct source ids (Ruling B)", () => {
-    expect(IDS).toHaveLength(155);
+  it("lives in lib/damage/layers: 158 distinct source ids (Ruling B)", () => {
+    expect(IDS).toHaveLength(158);
     expect(new Set(IDS).size).toBe(IDS.length);
   });
 
@@ -279,7 +284,8 @@ describe.skipIf(!ARKHE || !ARLONG)("the tree's root on real saves", () => {
 
 // ── the game's own text ─────────────────────────────────────────────────────────────────────────
 describe("the Damage readings, through the adapter (Player Info's Min~Max)", () => {
-  const rows = loadReadings().filter((r) => r.stat === "damage");
+  mechanicsAsOnTheReadings(); // the readings predate the 2026-12-13 crit factor and Cape Vine fix
+    const rows = loadReadings().filter((r) => r.stat === "damage");
   it("the readings fixture has the 4 Damage readings", () => expect(rows.length).toBe(4));
   for (const r of rows) {
     // a known engine gap (fixtures/readings.json `knownGaps`) keeps the exact assert and runs through it.fails: it turns red the day it matches

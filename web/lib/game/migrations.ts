@@ -8,7 +8,7 @@
 //      empty with its starting lists (`if (0 == X.length)`), and pad some lists to the length the game data now has;
 //   3. on pressing Play, runs WhenUPressPlayButton, which runs on to OnPlayStart2, 3 and 4: the one-time migrations, blocks gated by
 //      `<N> > DoOnceREAL` that raise DoOnceREAL (to N.1...), so each runs once per account, in order; the next save stores the result
-//      (CloudSAVE writes CSver 34.05 and DoOnceREAL every time, @6473294).
+//      (CloudSAVE writes CSver 35.05 since the Mining Expansion, 2026-12-13, and DoOnceREAL every time).
 // `migrate` replays those steps on the parsed save, in the game's order, before the state is frozen, so an older save reads what the
 // game reads. Only the steps (or the parts of a step) whose result Artifact Find or the Damage plan's ports read (Artifact Find's terms
 // and the Tome score of its Lore Episode; the character stats) are ported, each with its gate and its offset in the live N.js; they were found by running the refused real saves (each next missing
@@ -26,7 +26,7 @@
 //   - a value the save cannot give is an assumption, named in `assumed` (the state keeps it, the trace shows it);
 //   - a save old enough to run a block that is not examined here (DoOnceREAL below OLDEST_GATE) is refused.
 import { asNumber } from "./attr";
-import { CompassUpg, MapAFKtarget, MapDetails, StatueInfo, Titans } from "./data";
+import { CompassUpg, MapAFKtarget, MapDetails, RANDOlist, ResourceFund, StatueInfo, Titans } from "./data";
 import { SAVE_ATTRS } from "./data/saveAttrs.gen";
 import { InvalidSaveValue, MissingSaveKey, OLDEST_GATE, UNPORTED_STEPS } from "./errors";
 
@@ -197,6 +197,8 @@ export const MIGRATIONS: readonly Step[] = Object.freeze([
   loaderInit("RoyalG", 33, 19944816, 6586076),
   loaderInit("RoyalMaps", 33, 19944816, 6586120),
   loaderInit("Menagerie", 34, 19944986, 6586152),
+  // CSver 35 (the Mining Expansion) also loads DailyGifts and DailyGiftPlush, which nothing ported reads
+  assumedEmpty("ResFund", 35, 20179829, "initialize4's fill (@6412808)"),
   // ── 2. initialize1..4 ──
   // initialize1 turns every null of OptionsListAccount into 0 (the Tome reads them). No real save has one, so the step never fires on one; the
   // three nulls of the HourZero save are holes that step 351's OptionsListAccount[449] = 0 creates later, after this step
@@ -269,11 +271,12 @@ export const MIGRATIONS: readonly Step[] = Object.freeze([
   initFill("initialize3", "Bubba", 6317345, () => BUBBA_ROWS.map((n) => filled(n, 0))),
   // Research[5] and [6] get random map positions (c.randomInt(650, 900)...), which the save cannot give: nothing Artifact Find or the
   // Tome reads them, so they stay empty here
-  initFill("initialize3", "Research", 6320178, (l) => {
+  initFill("initialize3", "Research", 6390297, (l) => {
     eachPlayer(l, "Lv0", (lv) => (lv[20] = 1)); // with Exp0[20] = 0 and ExpReq0[20] = 10
     return [
       filled(240, 0), filled(240, -1), filled(80, 0), filled(80, 0), filled(80, 0), [], [], [0, 75, 3, ...filled(17, 0)], filled(50, 0),
       filled(12, 0), filled(36, 0), [], filled(40, 0), filled(150, 0), filled(180, -1), filled(10, 0), filled(10, 0), filled(100, 0), [],
+      filled(14, 0), filled(35, 0), // the Mining Expansion's two lists (2026-12-13)
     ];
   }),
   initFill("initialize3", "Sushi", 6326856, () => {
@@ -290,6 +293,18 @@ export const MIGRATIONS: readonly Step[] = Object.freeze([
   }),
   // MenagerieStuff's own `0 == Menagerie.length` guard never sees the empty list in the game: this fill runs first
   initFill("initialize4", "Menagerie", 6336662, () => MENAGERIE_ROWS.map((n) => filled(n, 0))),
+  // the Resource Fund (Stuff2 ResFund_BonTOT reads tabs 0..4): seven lists, [5] and [6] of 5 and 10 zeros, then tabs 0..4 padded to ResourceFund
+  initFill("initialize4", "ResFund", 6412808, () => [[], [], [], [], [], filled(5, 0), filled(10, 0)]),
+  pad("initialize4", "ResFund[0..4] padded to ResourceFund", 6412808, (l) => {
+    const fund = present(l, "ResFund");
+    if (!fund) return false;
+    let changed = false;
+    for (let t = 0; t < 5; t++) {
+      const tab = list(l, "ResFund", t);
+      while (tab.length < (ResourceFund as unknown as readonly unknown[][])[t].length) tab.push(0), (changed = true);
+    }
+    return changed;
+  }),
   // AddNewStuff runs when the server answers (_event_ServerReached @19838535), between the loader's initialize1 chain and WhenUPressPlayButton. Only its
   // KillsLeft2Advance part is here (the Death Note reads it for every map of its pages, a map past the save's list included). The template is MapDetails[m][0] (the
   // behaviour's init @19978967). The cap fixes a stray value on a save of any version, so the step reports only the rows it added (the page says "migrated" from `steps`)
@@ -460,6 +475,25 @@ export const MIGRATIONS: readonly Step[] = Object.freeze([
   once("OnPlayStart4", 399, 399.1, 6468343, (l) => {
     const spelunk = present(l, "Spelunk");
     if (spelunk && 54 == spelunk.length) spelunk.push([]);
+  }),
+  // the Mining Expansion (2026-12-13): Cards[1].length is read (DNSM, Holes 8, Sailing). The OptionsListAccount pad to 686 does nothing
+  // after 371's to 701; `ca.remove` takes the first occurrence, once per RANDOlist[103] entry (a name listed twice goes twice)
+  once("OnPlayStart4", 401, 401.1, 6543342, (l) => {
+    const ola = list(l, "OptionsListAccount");
+    while (686 > ola.length) ola.push(0);
+    const found = present(l, "Cards[1]"); // the save key Cards1; absent, it is left to the reads
+    if (found) for (const name of RANDOlist[103]) if (found.includes(name)) found.splice(found.indexOf(name), 1);
+  }),
+  // the seven new mining maps took empty map slots: each character's kills on them restart from the template (AddNewStuff's, MapDetails[m][0])
+  once("OnPlayStart4", 404, 404.1, 6543950, (l) => {
+    for (let i = 0; i < l.players; i++) {
+      const key = playerKey("KillsLeft2Advance", i);
+      if (l.d[key] === undefined || l.d[key] === null) continue; // as AddNewStuff's step: a list the save lacks is left to the reads
+      const kla = listAt(l, key, []);
+      for (const m of [3, 25, 33, 34, 35, 44, 45]) kla[m] = structuredClone((MapDetails as unknown as unknown[][])[m][0]);
+    }
+    const research = present(l, "Research");
+    if (research && 19 == research.length) research.push(filled(14, 0), filled(35, 0));
   }),
 ]);
 

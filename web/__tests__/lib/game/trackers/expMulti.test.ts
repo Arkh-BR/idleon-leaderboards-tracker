@@ -61,8 +61,8 @@ const noMigrated = (note?: string) => note?.replace(/^migrated from an older gam
 
 // ── the display config and the registry ─────────────────────────────────────────────────────────
 describe("the display config and the registry", () => {
-  it("lives in lib/expMulti/layers: 98 distinct sources, 6 circumstantial ones (Ruling B)", () => {
-    expect(ALL_IDS).toHaveLength(98);
+  it("lives in lib/expMulti/layers: 99 distinct sources, 6 circumstantial ones (Ruling B)", () => {
+    expect(ALL_IDS).toHaveLength(99);
     expect(new Set(ALL_IDS).size).toBe(ALL_IDS.length);
     expect(layers.EXP_CIRCUMSTANTIAL_SOURCE_NAMES).toHaveLength(6);
   });

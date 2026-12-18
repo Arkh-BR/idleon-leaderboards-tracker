@@ -96,12 +96,12 @@ export const nametagTier = (level: number): number => asNumber("1,1.6,2,2.3,2.5"
 export const nametagItem = (e: number): string => (6 == e ? "EquipmentNametag6b" : `EquipmentNametag${e}`);
 
 /** An item's two unique stats (when its UQ text is not "0") and its STAT_LIST stats, times `multi`, added into `map` (the caches' step). */
-function addItem(map: Map<string, number>, item: Readonly<Record<string, unknown>>, multi: number, stats: Map<string, number> = map, statsFrom: ReadonlyMap<string, number> = map) {
+function addItem(map: Map<string, number>, item: Readonly<Record<string, unknown>>, multi: number) {
   for (let b = 0; b < 2; b++) {
     const txt = item[`UQ${Math.round(b + 1)}txt`];
     if ("0" != txt) map.set(hString(txt), asNumber(map.get(hString(txt))) + multi * asNumber(item[`UQ${Math.round(b + 1)}val`]));
   }
-  for (const s of STAT_LIST) stats.set(s, asNumber(statsFrom.get(s)) + multi * asNumber(item[s]));
+  for (const s of STAT_LIST) map.set(s, asNumber(map.get(s)) + multi * asNumber(item[s]));
 }
 
 /**
@@ -114,9 +114,8 @@ function addItem(map: Map<string, number>, item: Readonly<Record<string, unknown
  *  - Nametag: each nametag (Spelunk[17][e] >= 1, item "EquipmentNametag" + e, "6b" for 6) at 1 / 1.6 / 2 / 2.3 / 2.5 by its level, times
  *    GalleryBonusMulti;
  *  - PremHat: each hat of the Hatrack (Spelunk[46]) times HatrackBonusMulti;
- *  - CapeVine: each cape of the vine (Spelunk[54]) times CapevineBonusMulti(e). Its stats step reads `PremHatBonTOT` where it means its
- *    own map (`g = PremHatBonTOT` @11147071): each cape sets STR (and the other STAT_LIST stats) to the Hatrack's total plus its own, and
- *    the last cape's stands. Ported as the game has it.
+ *  - CapeVine: each cape of the vine (Spelunk[54]) times CapevineBonusMulti(e). Until the Mining Expansion (2026-12-13) its stats step read
+ *    `PremHatBonTOT` (each cape set the stats to the Hatrack's total plus its own); since then it reads its own map (@11234289), so the capes' stats add.
  */
 export function GalleryBonTOT(ctx: Ctx, which: "Trophy" | "Nametag" | "PremHat" | "CapeVine"): ReadonlyMap<string, number> {
   const map = new Map<string, number>();
@@ -144,9 +143,7 @@ export function GalleryBonTOT(ctx: Ctx, which: "Trophy" | "Nametag" | "PremHat" 
     }
     case "CapeVine": {
       const capes = listAt(ctx, "Spelunk", 54);
-      // the stats step reads PremHatBonTOT; the game would throw (null.h) were it never built, which the Hatrack is before the Cape Vine
-      const hats = GalleryBonTOT(ctx, "PremHat");
-      for (let e = 0; e < capes.length; e++) addItem(map, itemDef(hString(attr(ctx, "Spelunk", 54, e))), Gallery(ctx, "CapevineBonusMulti", e, 0), map, hats);
+      for (let e = 0; e < capes.length; e++) addItem(map, itemDef(hString(attr(ctx, "Spelunk", 54, e))), Gallery(ctx, "CapevineBonusMulti", e, 0));
       return map;
     }
   }

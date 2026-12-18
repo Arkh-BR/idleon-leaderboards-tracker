@@ -1,4 +1,4 @@
-// WorkbenchStuff("MultiKillTOTAL") (N.js @7810403 raw) on every real save and character, on map 33: its target has no monster definition, so
+// WorkbenchStuff("MultiKillTOTAL") (N.js @7810403 raw) on every real save and character, on map 46: its target has no monster definition, so
 // N.js itself throws there and the block refuses instead of answering. A describe body never reads a save.
 import { afterAll, describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";
@@ -10,7 +10,7 @@ import { buildGameState, type GameEnvelope } from "@/lib/game/state";
 import { WorkbenchStuff } from "@/lib/game/njs/WorkbenchStuff";
 const total = (c: Ctx) => WorkbenchStuff(c, "MultiKillTOTAL", 0, 0);
 const HOURZERO: string[] = []; // HourZero is out of the default corpus (PARITY_EXCLUDED, support/saves.ts): nothing is refused
-const NO_MONSTER = 'AFKtarget: expected a MonsterDefinitions key, got string "Z"'; // MapAFKtarget[33]
+const NO_MONSTER = 'AFKtarget: expected a MonsterDefinitions key, got string "Z"'; // MapAFKtarget[46]
 const PAIRS = 1153; // the default corpus: 105 saves x characters (HourZero is out, PARITY_EXCLUDED)
 
 const states = new Map<string, ReturnType<typeof buildGameState>>();
@@ -23,7 +23,7 @@ const stateOf = (path: string) => {
 
 describe.skipIf(GOLDEN_SAVES.length === 0)('WorkbenchStuff("MultiKillTOTAL") on every real save and character', () => {
 
-  it("map 33: no monster on its target, so every character is refused and none gets a value", () => {
+  it("map 46: no monster on its target, so every character is refused and none gets a value", () => {
     const invalid = new Set<string>();
     const refused = new Set<string>();
     let threw = 0;
@@ -32,7 +32,7 @@ describe.skipIf(GOLDEN_SAVES.length === 0)('WorkbenchStuff("MultiKillTOTAL") on 
       const state = stateOf(path);
       for (let ci = 0; ci < state.charNames.length; ci++) {
         try {
-          answered.push(`${basename(path)}#${ci}: ${total(makeCtx(state, { player: ci, map: 33 }))}`);
+          answered.push(`${basename(path)}#${ci}: ${total(makeCtx(state, { player: ci, map: 46 }))}`);
         } catch (e) {
           if (e instanceof InvalidSaveValue) {
             threw++;
@@ -42,9 +42,9 @@ describe.skipIf(GOLDEN_SAVES.length === 0)('WorkbenchStuff("MultiKillTOTAL") on 
         }
       }
     }
-    console.info(`[multikill @33] ${threw} refused (InvalidSaveValue) ${JSON.stringify([...invalid])}, ${refused.size} refused for other reasons, ${answered.length} answered`);
+    console.info(`[multikill @46] ${threw} refused (InvalidSaveValue) ${JSON.stringify([...invalid])}, ${refused.size} refused for other reasons, ${answered.length} answered`);
     expect(answered.slice(0, 20)).toEqual([]);
-    expect([...invalid], "the cause: map 33's AFK target, not any other bad value").toEqual([NO_MONSTER]);
+    expect([...invalid], "the cause: map 46's AFK target, not any other bad value").toEqual([NO_MONSTER]);
     expect(threw).toBe(PAIRS);
     expect([...refused].sort()).toEqual(HOURZERO);
   }, 1_800_000);

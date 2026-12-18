@@ -33,10 +33,12 @@ describe.skipIf(!HAVE_NJS)("lib/game data maps against the live N.js", () => {
   });
   // `Ma.<name>=function(){var a=new l;a.h["1"]=…;return a}`: run the builder with a stand-in for the game's map class
   const built = (name: string): unknown => {
-    const start = njs.indexOf(`Ma.${name}=function(){`);
-    if (start < 0) throw new Error(`Ma.${name} is not in the live N.js`);
+    // the class's minified name changes between builds (Ma, then Ka on 2026-12-13)
+    const m = new RegExp(`\\b[A-Za-z]{1,3}\\.${name}=function\\(\\)\\{`).exec(njs);
+    if (!m) throw new Error(`<class>.${name} is not in the live N.js`);
+    const start = m.index + m[0].indexOf(".") + 1 + `${name}=`.length;
     const end = njs.indexOf(";return a}", start) + ";return a}".length;
-    const fn = new Function("l", `return (${njs.slice(start + `Ma.${name}=`.length, end)})`)(function (this: { h: object }) { this.h = {}; });
+    const fn = new Function("l", `return (${njs.slice(start, end)})`)(function (this: { h: object }) { this.h = {}; });
     return (fn() as { h: unknown }).h;
   };
   it.each(["IDforETCbonus", "IDforCardBonus", "IDforCardSETbonus", "ClassStatTypes"])("%s is what N.js builds", (name) => {

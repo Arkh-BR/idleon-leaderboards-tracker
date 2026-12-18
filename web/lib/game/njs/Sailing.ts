@@ -18,6 +18,7 @@ import { Holes } from "./Holes";
 import { JellyOperation } from "./JellyOperation";
 import { MainframeBonus } from "./MainframeBonus";
 import { MenagerieStuff } from "./MenagerieStuff";
+import { OreMunch } from "./OreMunch";
 import { Minehead } from "./Minehead";
 import { NONdummies60 } from "./NONdummies";
 import { Ninja } from "./Ninja";
@@ -171,6 +172,7 @@ function boatArtiMulti(ctx: Ctx, b: number): number {
       Math.max(1, Companions(ctx, 56) / 5) *
       (1 + Holes(ctx, "MonumentROGbonuses", 1, 2) / 100) *
       (1 + FarmingStuffs(ctx, "ExoticBonusQTY", 45, 0) / 100) *
+      (1 + OreMunch(ctx, "UpgBonus", 0, 2) / 100) * // the Mining Expansion (2026-12-13)
       (1 + GamingStatType(ctx, "PaletteBonus", 5, 0) / 100) *
       Math.max(1, Math.pow(1.02, listAt(ctx, "Spelunk", 6).length) * GamingStatType(ctx, "SuperBitType", 26, 0))
   );

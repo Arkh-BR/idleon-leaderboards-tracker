@@ -54,8 +54,8 @@ const noMigrated = (note?: string) => note?.replace(/^migrated from an older gam
 
 // ── the display config and the registry ─────────────────────────────────────────────────────────
 describe("the display config and the registry", () => {
-  it("lives in lib/dropRateV2/layers: 79 distinct sources (Ruling B)", () => {
-    expect(ALL_IDS).toHaveLength(79);
+  it("lives in lib/dropRateV2/layers: 80 distinct sources (Ruling B)", () => {
+    expect(ALL_IDS).toHaveLength(80);
     expect(new Set(ALL_IDS).size).toBe(ALL_IDS.length);
   });
 

@@ -25,6 +25,13 @@ import { summarize } from "./engines";
 import { compareGroundTruth } from "./checks";
 import { runCases } from "./cases";
 import { TOME_TASKS } from "../../../lib/tome/tasks";
+import { RANDOlist } from "../../../lib/game/data";
+
+// DoOnceREAL 401 (the Mining Expansion, 2026-12-13) takes RANDOlist[103]'s items out of the found list (Cards1) when the game loads a save
+// below it; lib/game replays it, IT's parser does not. On such a save holding one of them, the reference's Items Found predates the game's own count.
+const ITEMS_FOUND = TOME_TASKS.indexOf("Items Found");
+const itemsFoundPredates401 = (data: Record<string, unknown> | undefined): boolean =>
+  Number(data?.DoOnceREAL) < 401 && Array.isArray(data?.Cards1) && (RANDOlist[103] as readonly string[]).some((n) => (data!.Cards1 as unknown[]).includes(n));
 
 // Date of the latest game update that changed a Tome task. A reference parsed
 // by idleontoolbox.com before it was computed against the OLD rules (e.g.
@@ -62,10 +69,13 @@ async function main(): Promise<void> {
     // row. Anything shorter comes from the pre-2026-08-25 layout.
     const staleRef =
       hasTomeRef && (gt.tomePoints.length < TOME_TASKS.length - 1 || parsedAt < REF_CUTOFF_MS);
+    const pre401 = hasTomeRef && itemsFoundPredates401(save.data);
+    const tomeRef = staleRef ? undefined : pre401 ? gt.tomePoints.map((v: number, i: number) => (i === ITEMS_FOUND ? got.tomeByTask[i] : v)) : gt.tomePoints;
+    if (pre401) console.log(`· ${name}: Items Found not compared (saved below DoOnceREAL 401; ours ${got.tomeByTask[ITEMS_FOUND]}, IT ${gt.tomePoints[ITEMS_FOUND]})`);
     const ms = compareGroundTruth(
       name,
       got,
-      { tomePoints: staleRef ? undefined : gt.tomePoints, dropRate: gt.dropRate },
+      { tomePoints: tomeRef, dropRate: gt.dropRate },
       // tomeTol=1 absorbs rounding off-by-ones. drTolPct only gates whether the
       // DR line prints; DR is informational + methodology-mismatched (see
       // header), so the exact threshold isn't meaningful — kept loose at 8.

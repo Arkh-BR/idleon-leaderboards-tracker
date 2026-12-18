@@ -151,9 +151,9 @@ describe.skipIf(noSaves)("Sailing BoatArtiMulti (N.js @10700072) and the tracker
 
 // ── the display config ──────────────────────────────────────────────────────────────────────────
 describe("the display config", () => {
-  it("lives in lib/artifactFind/groups: 24 groups, 35 sources", () => {
-    expect(ARTI_GROUPS).toHaveLength(24);
-    expect(IDS).toHaveLength(35);
+  it("lives in lib/artifactFind/groups: 25 groups, 36 sources", () => {
+    expect(ARTI_GROUPS).toHaveLength(25);
+    expect(IDS).toHaveLength(36);
   });
 
   // DNSM.TomeQTYtot once called lib/tome's computeTome (Ruling K). The Tome score is lib/game's own now (njs/TomeQTY.ts, Summoning TomePTS),

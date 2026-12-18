@@ -3,7 +3,7 @@
 // - the display config and the page's pure formula in lib/multikill/layers (Ruling B); the tracker registry;
 // - on a synthetic envelope (CI): the tree's shape, the sources' values, the tier's rows (the curses, the clam), the rule rows (the soft cap, the Cove), the status row and its guarded reads,
 //   the `assumed:` leaves kept on the page, the recombination guard (TreeTotalMismatch), the page's model giving the total back and its levers resolving;
-// - on every real save, character and map (251, 301, 306, 216, 14, 150, 40 and 33: the maps of njs/multikill.test.ts): the total is the one call, the Motherlode's Defence, the page's model giving
+// - on every real save, character and map (251, 301, 306, 216, 14, 150, 40 and 46: the maps of njs/multikill.test.ts): the total is the one call, the Motherlode's Defence, the page's model giving
 //   the total back from the flat tree and its tier rows, and every runtime: / assumed: note of the full trace kept;
 // - the Multikill readings in the game's display format (skipped until fixtures/readings.json has a multikill entry, Ruling MM).
 // A describe body never reads a save: states load lazily inside `it`.
@@ -125,7 +125,7 @@ describe("the tree on a synthetic envelope (runs in CI)", () => {
     const t = kid(tree({}, c).tree, MK_NODES.tier);
     const hp = HP_251 * 1.6;
     expect(t.val).toBe(2); // 2.1e10 reaches HP x 4 (1.92e10), not HP x 8
-    expect(t.children!.map((n) => n.name)).toEqual(["Max Damage", "Target HP", "Exponent", "Tier reached at", "Next tier at"]);
+    expect(t.children!.map((n) => n.name)).toEqual(["Max Damage", "Target HP", "Exponent", "Tier reached at", "Next tier at", "Tier cap"]);
     expect(t.children![0]).toMatchObject({ val: 2.1e10, fmt: "raw" });
     expect(t.children![0].children![0].name).toBe('DamageDealed("Max")');
     expect(t.children![1]).toMatchObject({ val: hp, fmt: "raw" });
@@ -314,12 +314,12 @@ describe("the tree on a synthetic envelope (runs in CI)", () => {
   });
 
   it("a map with no monster on its target is refused, as the block refuses it", () => {
-    expect(() => tree({}, {}, { map: 33 })).toThrow(InvalidSaveValue);
+    expect(() => tree({}, {}, { map: 46 })).toThrow(InvalidSaveValue);
   });
 });
 
 // ── every real save, character and map ──────────────────────────────────────────────────────────
-/** The maps of njs/multikill.test.ts: the Observed Max reference, the W7 ladder (306 is Clamworks), the Cove, 14, a town and a dungeon. Map 33 is refused, below. */
+/** The maps of njs/multikill.test.ts: the Observed Max reference, the W7 ladder (306 is Clamworks), the Cove, 14, a town and a dungeon. Map 46 is refused, below. */
 const MAPS = [251, 301, 306, 216, 14, 150, 40];
 /** N.js @6516967 gives the Motherlode's four targets Holes("MotherlodeEffBase", i, 0) as their Defence (the fish's / 4), not the table's. */
 const MOTHERLODE = ["Motherlode", "Bug14", "MotherlodeTREE", "MotherlodeFISH"];
@@ -402,7 +402,7 @@ describe.skipIf(noSaves)("computeGameMultikill on every real save, character and
     }, 3_600_000);
   }
 
-  it("map 33: no monster on its target, so the tracker refuses every character as the block does", () => {
+  it("map 46: no monster on its target, so the tracker refuses every character as the block does", () => {
     const invalid = new Set<string>();
     const refused = new Set<string>();
     const answered: string[] = [];
@@ -411,7 +411,7 @@ describe.skipIf(noSaves)("computeGameMultikill on every real save, character and
       const state = stateOf(path);
       for (let ci = 0; ci < state.charNames.length; ci++) {
         try {
-          answered.push(`${basename(path)}#${ci}: ${multikillTree(makeCtx(state, { player: ci, map: 33, trace: true })).total}`);
+          answered.push(`${basename(path)}#${ci}: ${multikillTree(makeCtx(state, { player: ci, map: 46, trace: true })).total}`);
         } catch (e) {
           if (e instanceof InvalidSaveValue) {
             threw++;
@@ -421,9 +421,9 @@ describe.skipIf(noSaves)("computeGameMultikill on every real save, character and
         }
       }
     }
-    console.info(`[multikill adapter @33] ${threw} refused (InvalidSaveValue) ${JSON.stringify([...invalid])}, ${refused.size} refused for other reasons, ${answered.length} answered`);
+    console.info(`[multikill adapter @46] ${threw} refused (InvalidSaveValue) ${JSON.stringify([...invalid])}, ${refused.size} refused for other reasons, ${answered.length} answered`);
     expect(answered.slice(0, 20)).toEqual([]);
-    expect([...invalid], "the cause: map 33's AFK target, not any other bad value").toEqual(['AFKtarget: expected a MonsterDefinitions key, got string "Z"']); // MapAFKtarget[33]
+    expect([...invalid], "the cause: map 46's AFK target, not any other bad value").toEqual(['AFKtarget: expected a MonsterDefinitions key, got string "Z"']); // MapAFKtarget[46]
     expect(threw).toBe(PAIRS);
     expect([...refused].sort()).toEqual(HOURZERO);
   }, 1_800_000);

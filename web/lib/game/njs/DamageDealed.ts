@@ -17,6 +17,7 @@ import { CardBonusREAL } from "./CardBonusREAL";
 import { CardSetBonuses } from "./CardSetBonuses";
 import { chipBonuses } from "./chipBonuses";
 import { Companions } from "./Companions";
+import { CritDamage } from "./CritDamage";
 import { Divinity } from "./Divinity";
 import { DNSM_AlchBubbles, DNSM_AlchVials, DNSM_BoxRewards, DNSM_FamBonusQTYs, DNSM_StarSigns } from "./DNSM";
 import { Dreamstuff } from "./Dreamstuff";
@@ -58,6 +59,7 @@ import { StampBonusOfTypeX } from "./StampBonusOfTypeX";
 import { Summoning } from "./Summoning";
 import { Summoning2 } from "./Summoning2";
 import { SushiStuff } from "./SushiStuff";
+import { Stuff2 } from "./Stuff2";
 import { TalentCalc } from "./TalentCalc";
 import { haveBan, Thingies } from "./Thingies";
 import { itemDef, TotalStats } from "./TotalStats";
@@ -127,7 +129,7 @@ function max(ctx: Ctx): number {
         (DNSM_AlchBubbles(ctx, "bdmgHP") * getLOG(ctx, Math.max(PlayerHPmax(ctx) - 250, 1)) +
           DNSM_AlchBubbles(ctx, "bdmgSPD") * (Log2(ctx, Math.max(PlayerSpeedBonus(ctx) - 0.1, 0)) / 0.25) +
           (DNSM_AlchBubbles(ctx, "bdmgMP") * getLOG(ctx, Math.max(PlayerMPmax(ctx) - 150, 1)) +
-            (CardBonusREAL(ctx, 4) + (Labb(ctx, "SigilBonus", "Blank", 4, 0) + RunCodeOfTypeXforThingY(ctx, "CardLv", "fallEvent2")))))));
+            (CardBonusREAL(ctx, 4) + (Labb(ctx, "SigilBonus", "Blank", 4, 0) + (RunCodeOfTypeXforThingY(ctx, "CardLv", "fallEvent2") + Stuff2(ctx, "ResFund_BonTOT", 4, 0))))))));
   L[0] = baseCap(L[0]); // @4109718
   L[0] = L[0] + baseDamageFoods(ctx); // @4110296, after the cap
 
@@ -166,7 +168,7 @@ function max(ctx: Ctx): number {
             getLOG(ctx, asNum(ctx, "OptionsListAccount", 161)) * GetTalentNumber(ctx, 1, 649) +
             (getLOG(ctx, asNum(ctx, "OptionsListAccount", 71)) * GetTalentNumber(ctx, 1, 638) + Math.min(ArbitraryCode(ctx, "TotalQuestsComplete"), GetTalentNumber(ctx, 1, 658)))) +
           // GetPlayersUsernames.indexOf(UserInfo[0]): the current character
-          Divinity(ctx, "Bonus_Minor", ctx.player, 7))) /
+          (Divinity(ctx, "Bonus_Minor", ctx.player, 7) + Stuff2(ctx, "ResFund_BonTOT", 4, 1)))) /
         100) *
     GoldFoodBonuses(ctx, "Damage");
 
@@ -267,6 +269,7 @@ function max(ctx: Ctx): number {
     (1 + EtcBonuses(ctx, "104") / 100) *
     (1 + Summoning(ctx, "VotingBonusz", 1, 0) / 100) *
     (1 + Holes2(ctx, "Fountain_BonTOT", 1, 16) / 100) *
+    Math.max(1, CritDamage(ctx) / 5) * // since the Mining Expansion (2026-12-13)
     (1 + SushiStuff(ctx, "RoG_BonusQTY", 49, 0) / 100) *
     (1 + 0.1 * GamingStatType(ctx, "SuperBitType", 64, 0)) *
     (1 + 10 * Math.floor((96 + asNum(ctx, "OptionsListAccount", 232)) / 100) / 100) *

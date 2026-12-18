@@ -73,6 +73,7 @@ const SOURCES: Record<string, Source> = {
   comp56: { name: "Magni Pufferfin (Companion 56)", fmt: "x", note: "÷ 5", of: (t) => t("Companions", 56) / 5 },
   monument1_2: { name: "Justice Monument: Artifact Find Chance", fmt: "+", of: (t) => t("Holes", "MonumentROGbonuses", 1, 2) },
   exotic45: { name: "5 Leaf Clover (Exotic Market 45)", fmt: "+", note: "x Artifact Find Chance", of: (t) => t("FarmingStuffs", "ExoticBonusQTY", 45, 0) },
+  oreMunch02: { name: "Sparkie Roast with Gravy (Ore Muncher)", fmt: "+", note: "x Artifact Find Chance: OreMunch[0][2] per level × its level (Research[20][2])", of: (t) => t("OreMunch", "UpgBonus", 0, 2) },
   palette5: { name: "Bright Cyan (Palette 5)", fmt: "+", note: "x Artifact Find chance", of: (t) => t("GamingStatType", "PaletteBonus", 5, 0) },
   // Spelunk[6].length is a plain read of the save (no call): the same strict read BoatArtiMulti made, which already passed
   spelunkBit26: { name: "Artifacto Discoveries (Super Bit 26)", fmt: "x", note: "1.02 ^ Spelunk discoveries × Super Bit 26", of: (t, ctx, leaf) => Math.pow(1.02, leaf("Spelunk[6].length", listAt(ctx, "Spelunk", 6).length, "a plain read of the save, not an N.js call")) * t("GamingStatType", "SuperBitType", 26, 0) },

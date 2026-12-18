@@ -1,7 +1,14 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, vi } from "vitest";
 import { computeReadingValue } from "@/lib/readings/compute";
 import { formatGameValue, normalizeGameText } from "@/lib/readings/format";
 import { loadReadings, readingSave, readingValues } from "@/lib/readings/registry";
+import { hatAsOnTheReadings, mechanicsAsOnTheReadings } from "../lib/game/support/readingEra";
+
+// every reading predates the Mining Expansion (2026-12-13): the game as it was then (support/readingEra.ts)
+hatAsOnTheReadings();
+mechanicsAsOnTheReadings();
+vi.mock("@/lib/game/njs/CritDamage", async (orig) => (await import("../lib/game/support/readingEra")).critMock(orig as never));
+vi.mock("@/lib/game/njs/Gallery", async (orig) => (await import("../lib/game/support/readingEra")).galleryMock(orig as never));
 
 // Every recorded in-game reading (the main stat and each `extra`) in the game's
 // own display format. Saves are private (gitignored): a reading without its save

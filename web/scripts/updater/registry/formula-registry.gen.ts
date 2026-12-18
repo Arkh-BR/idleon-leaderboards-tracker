@@ -94,6 +94,9 @@ export const FORMULA_REGISTRY: Record<string, string[]> = {
   "CardsCollected": [
     "lib/game/njs/Stuff2.ts"
   ],
+  "CelestialSkullBonus": [
+    "lib/game/njs/Stuff2.ts"
+  ],
   "ClamWorkBonus": [
     "lib/game/njs/Thingies.ts"
   ],
@@ -102,6 +105,9 @@ export const FORMULA_REGISTRY: Record<string, string[]> = {
   ],
   "CloudBonus": [
     "lib/game/njs/Dreamstuff.ts"
+  ],
+  "CoinDropMulti": [
+    "lib/game/njs/Stuff2.ts"
   ],
   "CompassBonus": [
     "lib/game/njs/Windwalker.ts"
@@ -221,6 +227,9 @@ export const FORMULA_REGISTRY: Record<string, string[]> = {
   "GlimboTotalTrades": [
     "lib/game/njs/Minehead.ts"
   ],
+  "GoldCapeVinesOwned": [
+    "lib/game/njs/Stuff2.ts"
+  ],
   "GrandDiscoveries_Total": [
     "lib/game/njs/Spelunk.ts"
   ],
@@ -290,6 +299,9 @@ export const FORMULA_REGISTRY: Record<string, string[]> = {
   ],
   "Max": [
     "lib/game/njs/DamageDealed.ts"
+  ],
+  "MaxOverkillTierz": [
+    "lib/game/njs/RunCodeOfTypeXforThingY.ts"
   ],
   "MaxTier": [
     "lib/game/njs/SushiStuff.ts"
@@ -402,6 +414,9 @@ export const FORMULA_REGISTRY: Record<string, string[]> = {
   "PtsLeftCook_Y": [
     "lib/cookingMastery/mastery.ts"
   ],
+  "PurpleChestSlugsOwned": [
+    "lib/game/njs/Stuff2.ts"
+  ],
   "RandoListo2[8]": [
     "lib/cookingMastery/mastery.ts"
   ],
@@ -413,6 +428,12 @@ export const FORMULA_REGISTRY: Record<string, string[]> = {
   ],
   "ReliquariumInPosession": [
     "lib/game/njs/Thingies.ts"
+  ],
+  "ResFund_BonTOT": [
+    "lib/game/njs/Stuff2.ts"
+  ],
+  "ResFund_Bonuses": [
+    "lib/game/njs/Stuff2.ts"
   ],
   "RibbonBonus": [
     "lib/game/njs/Summoning.ts"
@@ -592,6 +613,9 @@ export const FORMULA_REGISTRY: Record<string, string[]> = {
   "_customBlock_CookingR": [
     "lib/game/njs/CookingR.ts"
   ],
+  "_customBlock_CritDamage": [
+    "lib/game/njs/CritDamage.ts"
+  ],
   "_customBlock_DamageDealed": [
     "lib/damage/math.ts",
     "lib/game/njs/DamageDealed.ts"
@@ -682,6 +706,9 @@ export const FORMULA_REGISTRY: Record<string, string[]> = {
   ],
   "_customBlock_NotateNumber": [
     "lib/coinMulti/format.ts"
+  ],
+  "_customBlock_OreMunch": [
+    "lib/game/njs/OreMunch.ts"
   ],
   "_customBlock_PlayerAccTot": [
     "lib/game/njs/PlayerAccTot.ts"

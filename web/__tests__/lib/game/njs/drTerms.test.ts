@@ -38,6 +38,7 @@ import { Spelunk } from "@/lib/game/njs/Spelunk";
 import { RoyalG } from "@/lib/game/njs/RoyalG";
 import { ResearchStuff } from "@/lib/game/njs/ResearchStuff";
 import { MenagerieStuff } from "@/lib/game/njs/MenagerieStuff";
+import { Stuff2 } from "@/lib/game/njs/Stuff2";
 import { SushiStuff } from "@/lib/game/njs/SushiStuff";
 import { JellyOperation } from "@/lib/game/njs/JellyOperation";
 import { Minehead } from "@/lib/game/njs/Minehead";
@@ -123,6 +124,7 @@ const TERMS: Record<string, (c: Ctx) => number> = {
   arcane: (c) => ArcaneType(c, "ArcaneMapMulti_bon", 0, 0),
   statue1: (c) => RoyalG(c, "StatueBon", 1, 0),
   menagerie24: (c) => MenagerieStuff(c, "BoostQTY", 24, 0),
+  celestial1: (c) => Stuff2(c, "CelestialSkullBonus", 1, 0),
   card101: (c) => CardBonusREAL(c, 101),
   family32: (c) => DNSM_FamBonusQTYs(c, "32"),
   comp168x: (c) => 1 + 0.3 * comp(c, 168),

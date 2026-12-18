@@ -123,6 +123,7 @@ export const V1_SOURCES: readonly V1Source[] = [
   { id: "arcane", pool: "postMult", name: "Arcane Map Bonus", fmt: "+", note: "arcane map", from: "arcane" },
   { id: "statue1", pool: "postMult", name: "Royal Statue: Drop Rate", fmt: "+", note: "royal statue 1", from: "statue1" },
   { id: "menagerie24", pool: "postMult", name: "Menagerie Boost: Drop Rate (Boost 24)", fmt: "+", note: "menagerie boost 24", from: "menagerie24" },
+  { id: "celestial1", pool: "postMult", name: "Celestial Skulls: Drop Rate", fmt: "x", note: "×max(1, 1 + (skulls − 19) / 100), the skulls being OptionsListAccount[670]", from: "celestial1" },
   { id: "card101", pool: "postMult", name: "Drop Rate Multi Cards (Card Type 101)", fmt: "+", from: "card101" },
   { id: "family32", pool: "postMult", name: "Royal Guardian Family Bonus", fmt: "+", note: 'family bonus 16 (FamBonusQTYs["32"])', from: "family32" },
   { id: "rog", pool: "postMult", name: "Sushi + Jelly Drop Rate (RoG Bonus 48 + Jelly Bonus 14)", fmt: "+", note: "×(1 + (Sushi RoG 48 + Jelly RoG 14) / 100)", from: (o) => SOURCES.sushi48.of(o) + SOURCES.jelly14.of(o) },

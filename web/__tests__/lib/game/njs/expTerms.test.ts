@@ -37,6 +37,7 @@ import { Holes } from "@/lib/game/njs/Holes";
 import { Holes2 } from "@/lib/game/njs/Holes2";
 import { Breeding } from "@/lib/game/njs/Breeding";
 import { MenagerieStuff } from "@/lib/game/njs/MenagerieStuff";
+import { Stuff2 } from "@/lib/game/njs/Stuff2";
 import { JellyOperation } from "@/lib/game/njs/JellyOperation";
 import { ResearchStuff } from "@/lib/game/njs/ResearchStuff";
 import { FarmingStuffs } from "@/lib/game/njs/FarmingStuffs";
@@ -87,6 +88,7 @@ const TERMS: Record<string, (c: Ctx) => number> = {
   comp32: (c) => 1 + comp(c, 32),
   arenaCruc15: (c) => 1 + 0.2 * Breeding(c, "PetArenaCrucBonus", "0", 15, 0),
   menagerie23: (c) => 1 + MenagerieStuff(c, "BoostQTY", 23, 0) / 100,
+  celestial0: (c) => Stuff2(c, "CelestialSkullBonus", 0, 0),
   comp168: (c) => 1 + 0.4 * comp(c, 168),
   comp34: (c) => 1 + comp(c, 34),
   comp145: (c) => 1 + comp(c, 145),
