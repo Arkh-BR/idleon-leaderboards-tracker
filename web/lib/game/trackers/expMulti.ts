@@ -137,6 +137,7 @@ const SOURCES: Record<string, Source> = {
   msa4: { name: "MSA Totalizer (Class EXP)", of: ({ t }) => t("GamingStatType", "MSA_Bonus", 4, 0) },
   talent55: { name: "EXP Cultivation (Talent 55)", of: ({ t }) => t("getbonus2", 1, 55, -1) },
   cardSpring: { name: "Bubbulyte (Card springEvent1)", note: "× 2 per card level", of: ({ t }) => 2 * t("RunCodeOfTypeXforThingY", "CardLv", "springEvent1") },
+  cardXmas5: { name: "Giftmas Snowman Friend (Card xmasEvent5)", note: "× 2 per card level", of: ({ t }) => 2 * t("RunCodeOfTypeXforThingY", "CardLv", "xmasEvent5") },
   comp3: { name: "Crystal Custard (Companion 3)", of: ({ t }) => t("Companions", 3) },
   comp50add: { name: "Santa Snake (Companion 50)", of: ({ t }) => t("Companions", 50) },
   shimmer179: { name: "Island Shimmer", note: "OLA[179] × AllShimmerBonuses (The Shim Lantern, Artifact 31)", of: ({ t, leaf, c }) => leaf("OptionsListAccount[179]", asNum(c, "OptionsListAccount", 179), "Shimmer count") * t("Dreamstuff", "AllShimmerBonuses", 0) },
@@ -154,7 +155,8 @@ const SOURCES: Record<string, Source> = {
   ironSet: { name: "Iron Set", of: ({ t }) => t("GetSetBonus", "IRON_SET", "Bonus", 0, 0) },
   exotic50: { name: "Intelleaf (Exotic Market 50)", note: "Doubled by a Menagerie doubler", of: ({ t }) => t("FarmingStuffs", "ExoticBonusQTY", 50, 0) },
   ola421: { name: "Class EXP from Monsters (Hoops Shop 2)", note: "Level of Hoops shop upgrade 2 (OLA[421])", of: ({ leaf, c }) => leaf("OptionsListAccount[421]", asNum(c, "OptionsListAccount", 421), "Hoops shop level") },
-  stampClassxp: { name: "Gud EXP Stamp (Stamp A44)", note: "StampBonusOfTypeX(\"classxp\")", of: ({ t }) => t("StampBonusOfTypeX", "classxp") },
+  // a multiplier of its own since the Giftmas update (2026-12-19); it was in the additive pool before
+  stampClassxp: { name: "Gud EXP Stamp (Stamp A44)", note: "StampBonusOfTypeX(\"classxp\"): x Class EXP gain", of: ({ t }) => 1 + t("StampBonusOfTypeX", "classxp") / 100 },
   friend1: { name: "Class EXP Gain (Friend Bonus 1)", note: "Friend bonus type 1; scales with account level", of: ({ t }) => t("Thingies", "FriendBonusStatz", 1, 0) },
   comp47: { name: "Baby Boa (Companion 47)", of: ({ t }) => t("Companions", 47) },
   comp111: { name: "Clammie (Companion 111)", of: ({ t }) => t("Companions", 111) },

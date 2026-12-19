@@ -17,7 +17,7 @@ export const Stuff2 = block("Stuff2", (ctx, d: string, b: number, e: number) => 
       return Math.round(Summoning(ctx, "EventShopOwned", 48, 0));
     // @10990303: the golden cape vines, 1 + OptionsListAccount[669] + 3 with the Bundle ban_o
     case "GoldCapeVinesOwned":
-      return Math.round(1 + (asNum(ctx, "OptionsListAccount", 669) + 3 * Thingies(ctx, "Have_ban_o", 0, 0)));
+      return Math.round(1 + (asNum(ctx, "OptionsListAccount", 669) + (3 * Thingies(ctx, "Have_ban_o", 0, 0) + Summoning(ctx, "EventShopOwned", 69, 0))));
     // @10989192: 1 + Companion 38 (Balloonfish)
     case "CoinDropMulti":
       return 1 + Companions(ctx, 38);

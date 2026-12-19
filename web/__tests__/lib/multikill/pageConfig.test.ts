@@ -40,7 +40,9 @@ describe("Multikill page config", () => {
   it("loadTop drops the tier's and status's diagnostic children, keeps the values themselves", async () => {
     const top = await MULTIKILL_PAGE.loadTop();
     const flat = top.flatForClass(null);
-    expect(flat[`${MK_ROOT} / ${MK_NODES.tier}`]).toBe(51);
+    // the cap is 49 + Celestial Skulls since 2026-12-13 (MaxOverkillTierz); 104 skulls at most
+    const tier = flat[`${MK_ROOT} / ${MK_NODES.tier}`];
+    expect(Number.isInteger(tier) && tier >= 49 && tier <= 49 + 104).toBe(true);
     expect(flat[`${MK_ROOT} / ${MK_NODES.active}`]).toBe(1);
     for (const path of Object.keys(flat)) {
       expect(path.startsWith(`${MK_ROOT} / ${MK_NODES.tier} / `)).toBe(false);

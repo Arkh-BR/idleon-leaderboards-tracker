@@ -46,14 +46,14 @@ const at389 = (extra: Record<string, unknown> = {}) => ({
   Menagerie: lists(20, 50),
   ...extra,
 });
-/** The Resource Fund's steps on a save below CSver 35 (the Mining Expansion): assumed empty, filled, then its tabs padded. */
+/** The Resource Fund's steps on a save below CSver 35 (the Mining Expansion): empty (ClearLocalData resets it), filled, then its tabs padded. */
 const RESFUND = [
-  "ResFund = [] assumed (loader: CSver < 35 @20179829; no ClearLocalData reset)",
+  "ResFund = [] (loader: CSver < 35 @20192729, init @6667318)",
   "ResFund filled (initialize4 @6412808)",
   "ResFund[0..4] padded to ResourceFund (initialize4 @6412808)",
 ];
 /** The Mining Expansion's blocks, which every save saved before it runs. */
-const MINING = ["OnPlayStart4 DoOnceREAL < 401 @6543342", "OnPlayStart4 DoOnceREAL < 404 @6543950"];
+const MINING = ["OnPlayStart4 DoOnceREAL < 401 @6543342", "OnPlayStart4 DoOnceREAL < 404 @6543950", ...MIGRATIONS.filter((m) => m.id.includes("DoOnceREAL < 412 ")).map((m) => m.id)];
 const ids = (name: string) => MIGRATIONS.map((s) => s.id).filter((id) => id.includes(name));
 const step = (id: string) => {
   const s = MIGRATIONS.find((m) => m.id.startsWith(id));
@@ -71,7 +71,7 @@ describe("the loader: an attribute it reads only from a save version keeps its i
     const s = buildGameState(env({ CSver: 33.05 }));
     expect(s.data.Menagerie).toEqual(MENAGERIE);
     expect(s.migrations).toEqual(["Menagerie = [] (loader: CSver < 34 @19944986, init @6586152)", RESFUND[0], "Menagerie filled (initialize4 @6336662)", RESFUND[1], RESFUND[2]]);
-    expect(s.assumed.map((a) => a.key)).toEqual(["ResFund"]);
+    expect(s.assumed).toEqual([]);
   });
   it("RoyalG and RoyalMaps below CSver 33: their starting lists", () => {
     const s = buildGameState(env({ CSver: 32.05 }));
@@ -88,13 +88,13 @@ describe("the loader: an attribute it reads only from a save version keeps its i
     expect(sushi.map((l) => l.length)).toEqual([120, 120, 50, 15, 20, 100, 100, 100]);
     expect(sushi[1].slice(48, 72)).toEqual([-1, -1, 0, 0, 0, 0, 0, ...Array(10).fill(-1), 0, 0, 0, 0, 0, -1, -1]);
     expect(s.migrations.filter((m) => m.startsWith("Sushi"))).toEqual(["Sushi = [] assumed (loader: CSver < 30 @19944518; no ClearLocalData reset)", "Sushi filled (initialize3 @6326856)"]);
-    expect(s.assumed.map((a) => a.key)).toEqual(["Sushi", "ResFund"]);
+    expect(s.assumed.map((a) => a.key)).toEqual(["Sushi"]);
     expect(s.assumed[0].note).toBe("Sushi counted as empty on a save this old (the game's own default is not in its code)"); // what a page shows
     expect(s.assumed[0].detail).toMatch(/^Sushi: the loader reads it only from CSver 30 .* game\.mbs \(outside N\.js\), assumed empty/); // the debugging detail
   });
   it("below CSver 24, every gated attribute an older save needs: Compass, Arcane, MapBon (assumed), Spelunk, Bubba, Research, Sushi (assumed)", () => {
     const s = buildGameState(env({ CSver: 23.05, OptLacc: zeros(401), Lv0_0: zeros(25) }));
-    expect(s.assumed.map((a) => a.key)).toEqual(["MapBon", "Sushi", "ResFund"]);
+    expect(s.assumed.map((a) => a.key)).toEqual(["MapBon", "Sushi"]);
     const compass = s.data.Compass as unknown[][];
     expect(compass).toHaveLength(5);
     expect(compass[0].length).toBeGreaterThan(70); // padded to CompassUpg
@@ -184,7 +184,7 @@ describe("the OnPlayStart blocks: each runs when its gate is above DoOnceREAL, r
     expect((s.data.Ninja as unknown[][])[103]).toEqual(zeros(40));
     expect((s.data.OptLacc as number[])[519]).toBe(-1);
     expect((s.data.Menagerie as number[][])[0][6]).toBe(1);
-    expect(s.data.DoOnceREAL).toBe(404.1);
+    expect(s.data.DoOnceREAL).toBe(412.1);
     expect(s.migrations).toEqual(["OnPlayStart4 DoOnceREAL < 395 @6465133", "OnPlayStart4 DoOnceREAL < 399 @6468343", ...MINING]);
   });
   it("does not run a block whose gate is not above DoOnceREAL", () => {
@@ -199,9 +199,9 @@ describe("the OnPlayStart blocks: each runs when its gate is above DoOnceREAL, r
     const s = buildGameState(env(at389({ Spelunk: Array.from({ length: 50 }, () => [1]) })));
     expect((s.data.Spelunk as unknown[][]).slice(49)).toEqual([[1], [], [], [], [], []]); // the last one is 399's
   });
-  it("from DoOnceREAL 367.1 on, the blocks run in the game's order: 371, 378, 380, 382, 395, 399, 401, 404", () => {
+  it("from DoOnceREAL 367.1 on, the blocks run in the game's order: 371, 378, 380, 382, 395, 399, 401, 404, 412", () => {
     const s = buildGameState(env(at389({ DoOnceREAL: 367.1, OptLacc: [], Spelunk: Array.from({ length: 47 }, () => [1]), RoyalG: Array.from({ length: 23 }, () => []) })));
-    expect(s.migrations).toEqual([371, 378, 380, 382, 395, 399, 401, 404].map((g) => MIGRATIONS.find((m) => m.id.includes(`DoOnceREAL < ${g} `))!.id));
+    expect(s.migrations).toEqual([371, 378, 380, 382, 395, 399, 401, 404, 412].map((g) => MIGRATIONS.find((m) => m.id.includes(`DoOnceREAL < ${g} `))!.id));
     const ola = s.data.OptLacc as unknown[];
     expect(ola).toHaveLength(701); // 371 pads the list, 378 and 395 write into it
     expect([ola[200], ola[606], ola[519], ola[700]]).toEqual([1, "", -1, 0]);
@@ -211,7 +211,7 @@ describe("the OnPlayStart blocks: each runs when its gate is above DoOnceREAL, r
     expect(spelunk[49]).toEqual(zeros(37)); // 395
     expect(spelunk[54]).toEqual([]); // 399
     expect((s.data.RoyalG as unknown[][])[23]).toEqual(zeros(15)); // 382
-    expect(s.data.DoOnceREAL).toBe(404.1);
+    expect(s.data.DoOnceREAL).toBe(412.1);
     expect(s.assumed).toEqual([DROP_RATE_RECORD]); // 378 ran
   });
   it("382 adds the 24th RoyalG list only to a RoyalG of 23", () => {
@@ -323,8 +323,7 @@ describe("an assumption shows in the trace where it is read", () => {
     };
     const reset = tome((d) => (d.DoOnceREAL = 377));
     expect(reset.children[0].block).toBe("Tome.totalPoints"); // the score's own leaf first
-    // ARKHE predates the Mining Expansion (CSver 34.05): its ResFund is assumed empty, a leaf of its own, left out here
-    const record = (n: TraceNode) => n.children.filter((c) => c.block === "(assumed)" && c.args[0] !== "ResFund");
+    const record = (n: TraceNode) => n.children.filter((c) => c.block === "(assumed)");
     expect(record(reset).map((c) => [c.args[0], c.value, c.note])).toEqual([["OptLacc[200]", 1, `assumed: ${DROP_RATE_RECORD.note}`]]);
     expect(record(reset)[0].detail).toBe(DROP_RATE_RECORD.detail); // the full reason stays on the trace node
     expect(DROP_RATE_RECORD.detail).toMatch(/TomeQTY raises OptionsListAccount\[200\] to the live TotalStats\(Drop_Rarity\) first \(@5739715\), not ported/);
@@ -360,11 +359,11 @@ describe.skipIf(!existsSync(NJS))("against the live N.js", () => {
   // [attribute, the CSver the loader reads it from, whether ClearLocalData starts it as []]
   const LOADS: [string, number, boolean][] = [
     ["Compass", 24, true], ["Arcane", 25, true], ["MapBon", 26, false], ["Spelunk", 27, true], ["Bubba", 28, true], ["Research", 29, true],
-    ["Sushi", 30, false], ["RoyalG", 33, true], ["RoyalMaps", 33, true], ["Menagerie", 34, true], ["ResFund", 35, false],
+    ["Sushi", 30, false], ["RoyalG", 33, true], ["RoyalMaps", 33, true], ["Menagerie", 34, true], ["ResFund", 35, true],
   ];
   it("the loader reads each attribute only from its CSver, once; ClearLocalData starts it as [] or does not touch it, as the step says", () => {
     for (const [k, v, reset] of LOADS) {
-      expect(flat, k).toMatch(new RegExp(`${v}<=u\\.getLoad\\("CSver"\\)&&\\([^;]*?getLoad\\w*\\("${k}"\\)`));
+      expect(flat, k).toMatch(new RegExp(`${v}<=\\w\\.getLoad\\("CSver"\\)&&\\([^;]*?getLoad\\w*\\("${k}"\\)`));
       expect(flat.split(new RegExp(`getLoad\\w*\\("${k}"\\)`)).length - 1, k).toBe(1);
       expect(new RegExp(`(\\w)=\\[\\];\\w\\.gameAttributes\\.h\\.${k}=\\1`).test(clear), k).toBe(reset);
       expect(MIGRATIONS.some((m) => m.id.startsWith(`${k} = [] ${reset ? "" : "assumed "}(loader: CSver < ${v} @`)), k).toBe(true);
@@ -438,7 +437,7 @@ describe.skipIf(!existsSync(NJS))("against the live N.js", () => {
       'if(DummyNumber4<KillsLeft2Advance.length)for(f=0,p=Math.round(KillsLeft2Advance.length-DummyNumber4);f<p;)g=f++,this._DummyRepeatIndex=g+DummyNumber4,PlayerDATABASE.h[""+e].h.KillsLeft2Advance.push(KillsLeft2Advance[this._DummyRepeatIndex|0]);d=0;for(b=KillsLeft2Advance.length;d<b;)for(this._DummyRepeatIndex=d++,f=0,p=KillsLeft2Advance[this._DummyRepeatIndex|0].length;f<p;)if(n=f++,c.asNumber(KillsLeft2Advance[this._DummyRepeatIndex|0][n])<c.asNumber(PlayerDATABASE.h[""+e].h.KillsLeft2Advance[this._DummyRepeatIndex|0][n]))PlayerDATABASE.h[""+e].h.KillsLeft2Advance[this._DummyRepeatIndex|0][n]=KillsLeft2Advance[this._DummyRepeatIndex|0][n];else if(null==PlayerDATABASE.h[""+e].h.KillsLeft2Advance[this._DummyRepeatIndex|0][n]||"nan"==(""+h.string(PlayerDATABASE.h[""+e].h.KillsLeft2Advance[this._DummyRepeatIndex|0][n])).toLowerCase())PlayerDATABASE.h[""+e].h.KillsLeft2Advance[this._DummyRepeatIndex|0][n]=KillsLeft2Advance[this._DummyRepeatIndex|0][n];1>PlayerDATABASE.h[""+e].h.KillsLeft2Advance[17].length&&PlayerDATABASE.h[""+e].h.KillsLeft2Advance[17].push(0)'
     );
     // the attribute is the behaviour's own init fill (@19978967): the event runs later in the same class (@19838535)
-    expect(compact(flat.slice(from, from + 100000))).toContain("this._dummyList.push(CustomLists.h.MapDetails[this._DummyRepeatIndex|0][0][A]);KillsLeft2Advance.push(this._dummyList)");
+    expect(compact(flat.slice(from, from + 100000))).toContain("this._dummyList.push(CustomLists.h.MapDetails[this._DummyRepeatIndex|0][0][z]);KillsLeft2Advance.push(this._dummyList)");
   });
 
   it("initialize3's pads of Compass and MapBon are the ones ported", () => {
@@ -477,7 +476,7 @@ describe.skipIf(!existsSync(NJS))("against the live N.js", () => {
     expect(newer.map((x) => x.g)).toEqual([
       251, 254, 262, 263, 264, 265, 266, 267, 268, 271, 272, 273, 279, 280, 281, 282, 289, 291, 294, 295, 297, 299, 301, 302, 306, 310, 313, 314,
       315, 316, 327, 331, 333, 337, 339, 340, 351, 352, 366, 367, 369, 370, 371, 374, 375, 378, 380, 382, 384, 385, 386, 389, 390, 395, 398, 399,
-      401, 404,
+      401, 404, 412,
     ]);
     expect(gates.some((x) => x.g === OLDEST_GATE)).toBe(true); // the block the refusal stands for exists
     const at = once.map((o) => newer.find((x) => x.g === o.gate)!.at);
@@ -510,7 +509,7 @@ describe.skipIf(GOLDEN_SAVES.length === 0)("the real saves", () => {
         const [loader, fill, pad] = RESFUND;
         const cape = 399 > data.DoOnceREAL ? ["OnPlayStart4 DoOnceREAL < 399 @6468343"] : [];
         expect(s.migrations, file).toEqual([loader, "MapBon padded to MapAFKtarget (initialize3 @6297857)", fill, pad, ...cape, ...MINING]);
-        expect(s.assumed.map((x) => x.key), file).toEqual(["ResFund"]);
+        expect(s.assumed, file).toEqual([]);
         continue;
       }
       const group = `CSver ${data.CSver}, DoOnceREAL ${data.DoOnceREAL}: ${s.migrations.length} steps`;
@@ -518,13 +517,13 @@ describe.skipIf(GOLDEN_SAVES.length === 0)("the real saves", () => {
     }
     expect(Object.fromEntries(seen)).toEqual({
       // HourZero (CSver 23) is out of the default corpus (support/saves.ts PARITY_EXCLUDED). Since the Mining Expansion (2026-12-13) every save
-      // also runs the ResFund steps, the MapBon pad and 401/404
-      "CSver 29.05, DoOnceREAL 340.1: 25 steps": ["5OhTree.json"],
-      "CSver 30.05, DoOnceREAL 367.1: 21 steps": ["0celot8.json"],
-      "CSver 32.05, DoOnceREAL 378.1: 16 steps": ["100Cotton.json", "100Cotton.json", "24632463.json", "Brokami.json", "Exrom.json", "GIM_SSS.json", "Pontinhas.json"],
-      "CSver 33.05, DoOnceREAL 382.1: 10 steps": ["1st_Giri.json", "1st_Giri.json"],
-      "CSver 33.05, DoOnceREAL 385.1: 10 steps": ["01010111001.json", "0xEXCEED.json", "26515665165165.json", "Jrod11.json", "Rinkzate.json", "arkhe-it-profile-2026-09-24.json"],
-      "CSver 33.05, DoOnceREAL 389.1: 10 steps": [
+      // also runs the ResFund steps, the MapBon pad and 401/404 (412 since 2026-12-19)
+      "CSver 29.05, DoOnceREAL 340.1: 26 steps": ["5OhTree.json"],
+      "CSver 30.05, DoOnceREAL 367.1: 22 steps": ["0celot8.json"],
+      "CSver 32.05, DoOnceREAL 378.1: 17 steps": ["100Cotton.json", "100Cotton.json", "24632463.json", "Brokami.json", "Exrom.json", "GIM_SSS.json", "Pontinhas.json"],
+      "CSver 33.05, DoOnceREAL 382.1: 11 steps": ["1st_Giri.json", "1st_Giri.json"],
+      "CSver 33.05, DoOnceREAL 385.1: 11 steps": ["01010111001.json", "0xEXCEED.json", "26515665165165.json", "Jrod11.json", "Rinkzate.json", "arkhe-it-profile-2026-09-24.json"],
+      "CSver 33.05, DoOnceREAL 389.1: 11 steps": [
         "B0schi.json", "Dragonlzl.json", "FenrirAdra.json", "Frans813.json", "Grandesz.json", "MarleyLongbott.json", "Pepega777.json", "TinTim.json",
         "arkhe-2026-09-23.json", "arkhe-live-2026-09-23.json", "arkhe-live-2026-09-24.json", "breakinbrad.json", "dida123.json", "joelok.json", "ryujinsan.json",
       ],
@@ -534,7 +533,7 @@ describe.skipIf(GOLDEN_SAVES.length === 0)("the real saves", () => {
   it("the assumptions show on the page's tree: Sushi (and the reset Drop Rate record) on 5OhTree, the reset record on 0celot8, none on a current save", () => {
     const sushi = /^assumed: Sushi counted as empty on a save this old/;
     const record = `assumed: ${DROP_RATE_RECORD.note}`;
-    expect(state("5OhTree.json").assumed.map((a) => a.key)).toEqual(["Sushi", "ResFund", "OptLacc[200]"]);
+    expect(state("5OhTree.json").assumed.map((a) => a.key)).toEqual(["Sushi", "OptLacc[200]"]);
     const t5 = notes(gameArtifactFind(state("5OhTree.json"), 0).tree);
     expect(t5.some((n) => sushi.test(n))).toBe(true);
     expect(t5).toContain(record);

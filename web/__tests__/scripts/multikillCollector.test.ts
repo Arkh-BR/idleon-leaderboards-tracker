@@ -30,11 +30,12 @@ describe("Multikill Observed Max", () => {
     expect(flat[`${MK_ROOT} / ${MK_NODES.perTier}`]).toBe(100);
   });
 
-  it("the generated reference sits on the W6 page at tier 51; a Royal Guardian never sees the gated buffs", () => {
+  it("the generated reference sits on the W6 page at a tier within the cap (49 + Celestial Skulls); a Royal Guardian never sees the gated buffs", () => {
     expect(TOP_MULTIKILL_PLAYERS_SCANNED).toBeGreaterThanOrEqual(20);
     const top = topMultikillFlatForClass(null);
     expect(top[MK_ROOT]).toBeGreaterThan(0);
-    expect(top[`${MK_ROOT} / ${MK_NODES.tier}`]).toBe(51);
+    const tier = top[`${MK_ROOT} / ${MK_NODES.tier}`];
+    expect(Number.isInteger(tier) && tier >= 49 && tier <= 49 + 104).toBe(true);
     expect(top[`${MK_ROOT} / ${MK_NODES.perTier} / Death Note (W6 page)`]).toBeGreaterThan(0);
     expect(topMultikillFlatForClass("Royal_Guardian")[T46]).toBe(0);
     expect(topMultikillFlatForClass("Royal_Guardian")[T469]).toBe(0);

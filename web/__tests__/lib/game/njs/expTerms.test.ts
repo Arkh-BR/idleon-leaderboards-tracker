@@ -162,6 +162,7 @@ const TERMS: Record<string, (c: Ctx) => number> = {
   talent55: (c) => getbonus2(c, 1, 55, -1),
   // ExpGainLUK6
   cardSpring: (c) => 2 * RunCodeOfTypeXforThingY(c, "CardLv", "springEvent1"),
+  cardXmas5: (c) => 2 * RunCodeOfTypeXforThingY(c, "CardLv", "xmasEvent5"),
   comp3: (c) => comp(c, 3),
   comp50add: (c) => comp(c, 50),
   shimmer179: (c) => asNum(c, "OptionsListAccount", 179) * Dreamstuff(c, "AllShimmerBonuses", 0),
@@ -180,7 +181,7 @@ const TERMS: Record<string, (c: Ctx) => number> = {
   ironSet: (c) => GetSetBonus(c, "IRON_SET", "Bonus", 0, 0),
   exotic50: (c) => FarmingStuffs(c, "ExoticBonusQTY", 50, 0),
   ola421: (c) => asNum(c, "OptionsListAccount", 421),
-  stampClassxp: (c) => StampBonusOfTypeX(c, "classxp"),
+  stampClassxp: (c) => 1 + StampBonusOfTypeX(c, "classxp") / 100,
   friend1: (c) => Thingies(c, "FriendBonusStatz", 1, 0),
   comp47: (c) => comp(c, 47),
   comp111: (c) => comp(c, 111),

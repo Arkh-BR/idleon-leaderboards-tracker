@@ -39,7 +39,7 @@ export const EXP_GROUPS: readonly StatGroup[] = [
     kind: "mult",
     sources: [
       "arcane1", "bigFish4", "dancingCoral3", "coralKid", "cardSet12", "bubba6", "sushi15",
-      "cloud70", "fountain16", "royalStatue3",
+      "stampClassxp", "cloud70", "fountain16", "royalStatue3",
     ],
   },
   { key: "g08", name: "💎 Classy Discoveries", kind: "mult", sources: ["classy"] },
@@ -57,9 +57,9 @@ export const EXP_GROUPS: readonly StatGroup[] = [
       "ach57", "ach357", "ach61", "ach124", "ach188", "arcade12", "sigil8", "ach286", "shiny1",
       "msa4", "talent55",
       // ExpGainLUK6 (with ExpGainLUK4 inside it, after the monument)
-      "cardSpring", "comp3", "comp50add", "shimmer179", "goldFood", "owl0", "vote15", "monument1_6",
+      "cardSpring", "cardXmas5", "comp3", "comp50add", "shimmer179", "goldFood", "owl0", "vote15", "monument1_6",
       "compass51", "hole47", "win23", "grimoire24", "vault3", "vault35", "hole83",
-      "ironSet", "exotic50", "ola421", "stampClassxp", "friend1", "comp47", "comp111", "button8",
+      "ironSet", "exotic50", "ola421", "friend1", "comp47", "comp111", "button8",
       "comp128add",
     ],
   },
