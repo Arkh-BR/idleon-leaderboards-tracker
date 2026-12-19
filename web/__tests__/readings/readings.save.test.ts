@@ -9,6 +9,7 @@ hatAsOnTheReadings();
 mechanicsAsOnTheReadings();
 vi.mock("@/lib/game/njs/CritDamage", async (orig) => (await import("../lib/game/support/readingEra")).critMock(orig as never));
 vi.mock("@/lib/game/njs/Gallery", async (orig) => (await import("../lib/game/support/readingEra")).galleryMock(orig as never));
+vi.mock("@/lib/game/ctx", async (orig) => (await import("../lib/game/support/readingEra")).ctxMock(orig as never));
 
 // Every recorded in-game reading (the main stat and each `extra`) in the game's
 // own display format. Saves are private (gitignored): a reading without its save

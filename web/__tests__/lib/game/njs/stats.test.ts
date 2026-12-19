@@ -20,6 +20,7 @@ import { hatAsOnTheReadings, mechanicsAsOnTheReadings } from "../support/reading
 hatAsOnTheReadings(); // the readings predate the 2026-12-13 hat change
 vi.mock("@/lib/game/njs/CritDamage", async (orig) => (await import("../support/readingEra")).critMock(orig as never));
 vi.mock("@/lib/game/njs/Gallery", async (orig) => (await import("../support/readingEra")).galleryMock(orig as never));
+vi.mock("@/lib/game/ctx", async (orig) => (await import("../support/readingEra")).ctxMock(orig as never));
 
 /** The lib/game value of each stat, as the Player Info panel shows it (before its display format); `speed` is the move speed Damage reads. */
 const STATS: Partial<Record<StatKey | "speed", (c: Ctx) => number>> = {

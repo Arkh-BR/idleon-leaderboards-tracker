@@ -107,7 +107,7 @@ describe("the tree on a synthetic envelope (runs in CI)", () => {
     expect(val(t, "g06", "eventShop9")).toBe(0.5);
     expect(val(t, "g07", "eventShop20")).toBe(1.2);
     expect(val(t, "g16", "dustWalker")).toBeCloseTo((3 * Math.log(1000)) / 2.30259, 12);
-    expect(val(t, "g18", "statue19")).toBe(2.5); // the Pecunia statue is /100, the others are not
+    expect(val(t, "g18", "statue19")).toBe(2.5); // the Pecunia statue is /100 (and Friend Bonus 5 since 2026-12-19), the arena terms are not
     expect(val(t, "g19", "vault34")).toBe(24);
     expect(val(t, "g17", "vote34")).toBe(11);
     expect(val(t, "g23", "ola420")).toBe(7);
@@ -129,7 +129,7 @@ describe("the tree on a synthetic envelope (runs in CI)", () => {
       expect(t.val).toBe(total);
     }
     const { tree: t } = tree();
-    const raws = ["comp24", "comp38", "comp45", "comp159", "eventShop9", "eventShop20", "arena5", "arena14", "statue19"];
+    const raws = ["comp24", "comp38", "comp45", "comp159", "eventShop9", "eventShop20", "arena5", "friend5", "arena14", "statue19"];
     COIN_GROUPS.forEach((g, i) => g.sources.forEach((id, k) => expect(t.children![i].children![k].fmt, id).toBe(raws.includes(id) ? "raw" : "+")));
   });
 

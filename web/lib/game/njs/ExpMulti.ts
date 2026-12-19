@@ -148,12 +148,14 @@ export const ExpMulti: (ctx: Ctx, d: number) => number = block("ExpMulti", (ctx,
     (1 + CardSetBonuses(c, 0, "12") / 100) *
     (1 + Bubbastuff(c, "BubbaRoG_Bonuses", 6, 0) / 100) *
     (1 + SushiStuff(c, "RoG_BonusQTY", 15, 0) / 100) *
+    (1 + StampBonusOfTypeX(c, "classxp") / 100) *
     (1 + (5 * Dreamstuff(c, "CloudBonus", 70)) / 100) *
     (1 + Holes2(c, "Fountain_BonTOT", 0, 16) / 100) *
     (1 + RoyalG(c, "StatueBon", 3, 0) / 100);
   exp5 = exp5 * Math.max(1, Math.pow(1.03, listAt(c, "Spelunk", 6).length) * GamingStatType(c, "SuperBitType", 24, 0) * (1 + Summoning2(c, "MeritocBonusz", 27, 0) / 100));
   const exp6 =
     2 * RunCodeOfTypeXforThingY(c, "CardLv", "springEvent1") +
+    2 * RunCodeOfTypeXforThingY(c, "CardLv", "xmasEvent5") +
     (Companions(c, 3) +
       Companions(c, 50) +
       (asNum(c, "OptionsListAccount", 179) * Dreamstuff(c, "AllShimmerBonuses", 0) +
@@ -165,9 +167,8 @@ export const ExpMulti: (ctx: Ctx, d: number) => number = block("ExpMulti", (ctx,
                   (GetSetBonus(c, "IRON_SET", "Bonus", 0, 0) +
                     (FarmingStuffs(c, "ExoticBonusQTY", 50, 0) +
                       (asNum(c, "OptionsListAccount", 421) +
-                        (StampBonusOfTypeX(c, "classxp") +
-                          (Thingies(c, "FriendBonusStatz", 1, 0) +
-                            (Companions(c, 47) + (Companions(c, 111) + (Minehead(c, "Button_Bonuses", 8, 0) + Companions(c, 128))))))))))))))));
+                        (Thingies(c, "FriendBonusStatz", 1, 0) +
+                          (Companions(c, 47) + (Companions(c, 111) + (Minehead(c, "Button_Bonuses", 8, 0) + Companions(c, 128)))))))))))))));
   return (
     WorkbenchStuff(c, "AdditionExtraEXPnDR", 0, 0) *
     (1 + exp3 / 100) *

@@ -57,8 +57,8 @@ describe("the worn items", () => {
     const catalog = kid(top(parts(ctx(data, seeds), "2"), "Equipment Bonuses"), "Available DR Items (not equipped)");
     expect(catalog).toMatchObject({ val: 0, fmt: "+", note: "Every item in the game with this DR stat type; equip any to add its bonus" });
     expect(kid(catalog, "Pendants — 1 item").children).toEqual([{ name: "Chaotic Amarok Pendant", val: 0, fmt: "+", note: "Not equipped — would grant +5 drop rate" }]);
-    // Prehistoric Battlehair: UQ1 %_DROP_RATE 70 since the Mining Expansion (2026-12-13)
-    expect(names(kid(catalog, "Helmets — 5 items"))).toEqual(["Prehistoric Battlehair", "Emperor Kabuto", "Crown of the Gods", "Skulled Helmet of the Divine", "Efaunt Helmet"]);
+    // Brimstone Fullhelm (EquipmentHats151, UQ1 %_DROP_RATE 70): new in the Giftmas update (2026-12-19), which also put Prehistoric Battlehair back
+    expect(names(kid(catalog, "Helmets — 5 items"))).toEqual(["Brimstone Fullhelm", "Emperor Kabuto", "Crown of the Gods", "Skulled Helmet of the Divine", "Efaunt Helmet"]);
     expect(kid(kid(catalog, "Keychains — 1 item"), "Relic Chain").note).toBe("Not equipped — would grant +0 drop rate");
     const groups = names(catalog);
     expect(groups).toEqual([...groups].sort());

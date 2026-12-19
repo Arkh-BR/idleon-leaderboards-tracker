@@ -198,7 +198,8 @@ export const MIGRATIONS: readonly Step[] = Object.freeze([
   loaderInit("RoyalMaps", 33, 19944816, 6586120),
   loaderInit("Menagerie", 34, 19944986, 6586152),
   // CSver 35 (the Mining Expansion) also loads DailyGifts and DailyGiftPlush, which nothing ported reads
-  assumedEmpty("ResFund", 35, 20179829, "initialize4's fill (@6412808)"),
+  // ResFund: ClearLocalData resets it to [] since the Giftmas update (2026-12-19, @6667318), so a save below the gate starts empty
+  loaderInit("ResFund", 35, 20192729, 6667318),
   // ── 2. initialize1..4 ──
   // initialize1 turns every null of OptionsListAccount into 0 (the Tome reads them). No real save has one, so the step never fires on one; the
   // three nulls of the HourZero save are holes that step 351's OptionsListAccount[449] = 0 creates later, after this step
@@ -495,6 +496,13 @@ export const MIGRATIONS: readonly Step[] = Object.freeze([
     const research = present(l, "Research");
     if (research && 19 == research.length) research.push(filled(14, 0), filled(35, 0));
   }),
+  // the Giftmas update (2026-12-19) emptied the seven mining maps' RoyalMaps lists (the outposts count, RoyalG TotalStatz 4, reads them).
+  // Not ported, as nothing here reads them: the outpost maps' [0] fill and OptionsListAccount / Research[13] resets moved here from 380
+  // and 398, RoyalG[7] of those maps set to 2, OptionsListAccount[672] = 100
+  once("OnPlayStart4", 412, 412.1, 6547355, (l) => {
+    const maps = present(l, "RoyalMaps"); // absent, it is left to the reads
+    if (maps) for (const m of [3, 25, 33, 34, 35, 44, 45]) maps[m] = [];
+  }, "RoyalMaps part"),
 ]);
 
 /**
@@ -647,10 +655,9 @@ export function migrate(
 //     (Research[13][0..1], OptionsListAccount[449/519], Holes[11][82]); 367 (Holes[29] null -> 0, Holes[26/27][15/16]); 369 (CogOrder
 //     "Player_" slots to "Blank"), 370 (CookMaster ranks), 374 (OptionsListAccount[602] + 2), 375 (Holes[11] null -> 0: lib/tome reads
 //     Number(null) = 0 alike), 385 (Ribbon), 386 (five Research lists after the 14th: nothing reads past Research[12]), 389
-//     (Sushi[4][8] = 0, Research[7][10] = 3), 390 (Holes[28] to 60), 398 (OptionsListAccount and GemItemsPurchased resets,
-//     Research[13], cleanMarkedFiles); the rest of 380 (each Royal Guardian
-//     outpost map without a list gets [0] through RoyalG("HasOutpost"), which the Tome's outpost count, lists of 3 fields or more,
-//     does not count; every LockedSlots padded to 112).
+//     (Sushi[4][8] = 0, Research[7][10] = 3), 390 (Holes[28] to 60), 398 (OptionsListAccount[26] and GemItemsPurchased resets,
+//     cleanMarkedFiles; its Research[13] and OptionsListAccount resets moved to 412 on 2026-12-19); the rest of 380 (every LockedSlots
+//     padded to 112; its outpost [0] fill moved to 412, which the Tome's outpost count, lists of 3 fields or more, does not count).
 // Re-audited for the keys the Coin Multi ports read (Coin Task 2: Holes[11][65..70], [13], [15], [22], [24], [26], Arcane, Cards[0], FarmCrop, BundlesReceived, Lab[14], Sailing[3], Lv0[10],
 // OptionsListAccount[340, 362, 420, 464, 476]; a write scan of the live N.js, @6184758-6475000 and AddNewStuff): the writes on a real save are the blocks 251 and 262 (Holes, above), the
 // Sailing[3] blocks above, and OptionsListAccount[464] = 0 in block 294, now ported with the rest of it. Lab[14] (< 203), Lv0[10] and the older Sailing[3] writes are below any real save;
