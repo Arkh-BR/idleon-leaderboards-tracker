@@ -186,7 +186,7 @@ function nametagPart(c: Ctx, id: string, stat: string): ArkhNode {
   const placed: Placed[] = [];
   (galleryOn(c) ? listAt(c, "Spelunk", 17) : []).forEach((_, e) => {
     const level = asNum(c, "Spelunk", 17, e);
-    if (1 <= level) placed.push({ key: nametagItem(e), tier: nametagTier(level), where: raw("Level", level), note: `gallery level ${level}` });
+    if (1 <= level) placed.push({ key: nametagItem(e), tier: nametagTier(c, level), where: raw("Level", level), note: `gallery level ${level}` });
   });
   const rows = placedRows(c, stat, placed, NAMETAGS);
   return row("Nametag Bonuses", sum(rows), "+", `nametag ${id}`, rows);

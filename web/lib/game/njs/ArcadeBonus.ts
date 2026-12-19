@@ -19,7 +19,8 @@ export const ArcadeBonus = block("ArcadeBonus", (ctx, d: number) => {
   // N.js `101 == ArcadeUpg[d|0]`: loose equality on the raw element
   const level = attr(ctx, "ArcadeUpg", d | 0);
   if (101 == level) multi = 2 * multi;
-  else if (102 == level) multi = 6 * multi;
+  // @2026-12-19: Companion 178 raises the 102 multiplier from 6 to 6 + its bonus, capped at 10
+  else if (102 == level) multi = 1 <= Companions(ctx, 178) ? multi * Math.min(10, 6 + Companions(ctx, 178)) : 6 * multi;
   if (1 == Companions(ctx, 27)) multi = 2 * multi;
   return multi * ArbitraryCode5Inputs(ctx, hString(info[3]), asNumber(info[1]), asNumber(info[2]), asNum(ctx, "ArcadeUpg", d | 0), 0, 0);
 });

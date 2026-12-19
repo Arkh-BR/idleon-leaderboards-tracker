@@ -125,7 +125,7 @@ export function equipEtcLine(ctx: Ctx, f: number, O: number, e: number): { stat:
  *  3. @4171970 (not in a dungeon): STR/AGI/WIS/LUK times 1 + (their % talent + their % stamp) / 100;
  *  4. @4172893 (not in a dungeon): the obols' total of `d` (ScrollCircleINFO.ts), times 1 + (their obol talent + 40 x Super Bit 2) / 100
  *     for STR/AGI/WIS/LUK and times MenagerieStuff("ObolMISCmulti") for any other stat (@4175537); for "calcEtcBonuses" the obols' stats
- *     named in IDforETCbonus go into the ETC map.
+ *     named in IDforETCbonus go into the ETC map, times MenagerieStuff("ObolMISCmulti").
  * The "Power" stats (Weapon_Power, the tool powers, Dung_Power) take another rule in step 1 (powerCounts below), @4158761.
  */
 function head(ctx: Ctx, d: string): Head {
@@ -172,11 +172,11 @@ function head(ctx: Ctx, d: string): Head {
     const names = Object.values(IDforETCbonus); // DNSM.TotalStatsETCmap2List
     for (const [stat, , , total] of ObolStats(ctx)) {
       if (stat == d) dn2 = dn2 + total;
-      if (calcEtc && contains(names, stat)) etcAdd(hString(stat), total);
+      // @2026-12-19: the obols' ETC stats are now times MenagerieStuff("ObolMISCmulti") too
+      if (calcEtc && contains(names, stat)) etcAdd(hString(stat), MenagerieStuff(ctx, "ObolMISCmulti", 0, 0) * total);
     }
     const obol = OBOL[d];
-    // ponytail: the ETC map ignores TotalStatsDN (TotalStats("calcEtcBonuses") answers 0), so its obol multiplier
-    // (MenagerieStuff("ObolMISCmulti")) is not computed for it
+    // TotalStats("calcEtcBonuses") answers 0, so its own TotalStatsDN2 multiplier is skipped
     if (obol !== undefined) dn2 = dn2 * (1 + (GetTalentNumber(ctx, 1, obol) + 40 * GamingStatType(ctx, "SuperBitType", 2, 0)) / 100);
     else if (!calcEtc) dn2 = dn2 * MenagerieStuff(ctx, "ObolMISCmulti", 0, 0);
     dn = dn + dn2;

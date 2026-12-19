@@ -77,7 +77,7 @@ const FACTORS: [string, number, number][] = [
   ['Summoning["RooBonuses",6,0]', 35, 1.35],
   ['Summoning["VotingBonusz",34,0]', 65, 1.65],
   ['Breeding["PetArenaBonus","0",5,0]', 2.2, 2.1], // 1 + .5 x 2.2
-  ['Thingies["FriendBonusStatz",5,0]', 0.55, 1.55],
+  ['Thingies["FriendBonusStatz",5,0]', 55, 1.55], // / 100 since the Giftmas update (2026-12-19)
   ['Breeding["PetArenaBonus","0",14,0]', 1.95, 2.95],
   ['ArbitraryCode["StatueBonusGiven19"]', 85, 1.85], // the statue alone is / 100 in this raw factor
   ["MainframeBonus[9]", 12, 1.12],
@@ -138,7 +138,7 @@ describe("every factor alone", () => {
   it("the terms of one factor add", () => {
     close(cash({}, { 'ResearchStuff["Grid_Bonus",149,0]': 40, 'ResearchStuff["Grid_Bonus",169,0]': 45 }), 1.85);
     close(cash({}, { 'MealBonus["Cash"]': 5, 'Sailing["ArtifactBonus",1,0]': 15, 'Summoning["RooBonuses",6,0]': 35, 'Summoning["VotingBonusz",34,0]': 65 }), 2.2);
-    close(cash({}, { 'Breeding["PetArenaBonus","0",5,0]': 2.2, 'Thingies["FriendBonusStatz",5,0]': 0.55, 'Breeding["PetArenaBonus","0",14,0]': 1.95, 'ArbitraryCode["StatueBonusGiven19"]': 85 }), 1 + (1.1 + 0.55 + 1.95 + 0.85));
+    close(cash({}, { 'Breeding["PetArenaBonus","0",5,0]': 2.2, 'Thingies["FriendBonusStatz",5,0]': 55, 'Breeding["PetArenaBonus","0",14,0]': 1.95, 'ArbitraryCode["StatueBonusGiven19"]': 85 }), 1 + (1.1 + 0.55 + 1.95 + 0.85));
     close(cash({}, { "MainframeBonus[9]": 12, 'Summoning["VaultUpgBonus",34,0]': 2, 'Summoning["VaultKillzTotal",8,0]': 7, 'Summoning["VaultUpgBonus",37,0]': 3, 'Summoning["VaultKillzTotal",9,0]': 11 }), 1 + (12 + 14 + 33) / 100);
     close(cash({}, { 'Divinity["Bonus_Minor",-1,3]': 11, 'FarmingStuffs["CropSCbonus",4,0]': 13 }), 1.24);
   });

@@ -90,8 +90,9 @@ const STAT_LIST = "Weapon_Power,STR,AGI,WIS,LUK,Defence".split(","); // DNSM.Gal
 /** What the trophy in Spelunk[16][e] counts for, before GalleryBonusMulti: DNSM.GalleryDN2, or from slot 48 on its podium's. */
 export const trophyTier = (ctx: Ctx, e: number): number =>
   48 > e ? 0.3 : Gallery(ctx, "PodiumsOwned_Lv4", 0, 0) > e - 48 ? 2.5 : Gallery(ctx, "PodiumsOwned_Lv3", 0, 0) > e - 48 ? 2 : Gallery(ctx, "PodiumsOwned_Lv2", 0, 0) > e - 48 ? 1.5 : 1;
-/** What a nametag of Spelunk[17] at `level` (1 or more) counts for, before GalleryBonusMulti. */
-export const nametagTier = (level: number): number => asNumber("1,1.6,2,2.3,2.5".split(",")[Math.min(4, Math.round(level - 1)) | 0]);
+/** What a nametag of Spelunk[17] at `level` (1 or more) counts for, before GalleryBonusMulti; Event Shop 72 lifts the top tier to 3. */
+export const nametagTier = (ctx: Ctx, level: number): number =>
+  asNumber((1 == Summoning(ctx, "EventShopOwned", 72, 0) ? "1,1.6,2,2.3,3" : "1,1.6,2,2.3,2.5").split(",")[Math.min(4, Math.round(level - 1)) | 0]);
 /** The item of Spelunk[17][e]. */
 export const nametagItem = (e: number): string => (6 == e ? "EquipmentNametag6b" : `EquipmentNametag${e}`);
 
@@ -132,7 +133,7 @@ export function GalleryBonTOT(ctx: Ctx, which: "Trophy" | "Nametag" | "PremHat" 
       const tags = listAt(ctx, "Spelunk", 17);
       for (let e = 0; e < tags.length; e++) {
         if (!(1 <= asNum(ctx, "Spelunk", 17, e))) continue;
-        addItem(map, itemDef(nametagItem(e)), nametagTier(asNum(ctx, "Spelunk", 17, e)) * Gallery(ctx, "GalleryBonusMulti", 0, 0));
+        addItem(map, itemDef(nametagItem(e)), nametagTier(ctx, asNum(ctx, "Spelunk", 17, e)) * Gallery(ctx, "GalleryBonusMulti", 0, 0));
       }
       return map;
     }

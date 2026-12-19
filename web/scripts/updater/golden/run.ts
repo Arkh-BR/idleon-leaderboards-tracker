@@ -32,6 +32,13 @@ import { RANDOlist } from "../../../lib/game/data";
 const ITEMS_FOUND = TOME_TASKS.indexOf("Items Found");
 const itemsFoundPredates401 = (data: Record<string, unknown> | undefined): boolean =>
   Number(data?.DoOnceREAL) < 401 && Array.isArray(data?.Cards1) && (RANDOlist[103] as readonly string[]).some((n) => (data!.Cards1 as unknown[]).includes(n));
+// DoOnceREAL 412 (the Giftmas update, 2026-12-19) empties the RoyalMaps lists of the seven mining maps (their outposts go); same story for the
+// Outposts Built task on a save below it with an outpost (3 fields or more) on one of them.
+const OUTPOSTS = TOME_TASKS.indexOf("Royal Guardian Outposts Built");
+const outpostsPredate412 = (data: Record<string, unknown> | undefined): boolean => {
+  const maps = typeof data?.RoyalMaps === "string" ? JSON.parse(data.RoyalMaps) : data?.RoyalMaps;
+  return Number(data?.DoOnceREAL) < 412 && Array.isArray(maps) && [3, 25, 33, 34, 35, 44, 45].some((m) => (maps[m]?.length ?? 0) >= 3);
+};
 
 // Date of the latest game update that changed a Tome task. A reference parsed
 // by idleontoolbox.com before it was computed against the OLD rules (e.g.
@@ -70,8 +77,11 @@ async function main(): Promise<void> {
     const staleRef =
       hasTomeRef && (gt.tomePoints.length < TOME_TASKS.length - 1 || parsedAt < REF_CUTOFF_MS);
     const pre401 = hasTomeRef && itemsFoundPredates401(save.data);
-    const tomeRef = staleRef ? undefined : pre401 ? gt.tomePoints.map((v: number, i: number) => (i === ITEMS_FOUND ? got.tomeByTask[i] : v)) : gt.tomePoints;
+    const pre412 = hasTomeRef && outpostsPredate412(save.data);
+    const skip = new Set([...(pre401 ? [ITEMS_FOUND] : []), ...(pre412 ? [OUTPOSTS] : [])]);
+    const tomeRef = staleRef ? undefined : gt.tomePoints.map((v: number, i: number) => (skip.has(i) ? got.tomeByTask[i] : v));
     if (pre401) console.log(`· ${name}: Items Found not compared (saved below DoOnceREAL 401; ours ${got.tomeByTask[ITEMS_FOUND]}, IT ${gt.tomePoints[ITEMS_FOUND]})`);
+    if (pre412) console.log(`· ${name}: Outposts Built not compared (mining-map outposts, saved below DoOnceREAL 412; ours ${got.tomeByTask[OUTPOSTS]}, IT ${gt.tomePoints[OUTPOSTS]})`);
     const ms = compareGroundTruth(
       name,
       got,

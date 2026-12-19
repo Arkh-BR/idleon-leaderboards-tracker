@@ -30,6 +30,7 @@ import { hatAsOnTheReadings, mechanicsAsOnTheReadings } from "../support/reading
 hatAsOnTheReadings(); // the readings predate the 2026-12-13 hat change
 vi.mock("@/lib/game/njs/CritDamage", async (orig) => (await import("../support/readingEra")).critMock(orig as never));
 vi.mock("@/lib/game/njs/Gallery", async (orig) => (await import("../support/readingEra")).galleryMock(orig as never));
+vi.mock("@/lib/game/ctx", async (orig) => (await import("../support/readingEra")).ctxMock(orig as never));
 
 type Node = StatResult["tree"];
 const rel = (got: number, want: number) => Math.abs(got - want) <= 1e-9 * Math.max(1, Math.abs(want));
