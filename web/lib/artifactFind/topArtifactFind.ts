@@ -2,13 +2,13 @@
 // best-of-each-source pools of every char run through ONE combine() pass
 // (the same math a real save uses), no class talents gated. Use topArtifactFlatForClass(classKey).
 // Large file: lazy-load it, don't import statically.
-// Generated 2026-12-22T11:08:53.264Z · 95 players. Refresh: scripts/update-top-artifact.ts.
+// Generated 2026-12-25T11:25:25.840Z · 90 players. Refresh: scripts/update-top-artifact.ts.
 
 type FlatMap = Readonly<Record<string, number>>;
 
 export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
   "all": {
-    "Artifact Find": 240647572135146900000,
+    "Artifact Find": 218595303422050140000,
     "Artifact Find / ☠️ Davey Jones": 16.799999999999997,
     "Artifact Find / ☠️ Davey Jones / Davey Jones": 16.799999999999997,
     "Artifact Find / ☠️ Davey Jones / Davey Jones / Sailing(\"DaveyJonesBonus\", 0, 0)": 16.799999999999997,
@@ -16,10 +16,10 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26)": 7.998674705139815,
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26) / GamingStatType(\"SuperBitType\", 26, 0)": 1,
     "Artifact Find / ⛏️ Artifacto Discoveries (Super Bit 26) / Artifacto Discoveries (Super Bit 26) / Spelunk[6].length": 105,
-    "Artifact Find / ⛏️ Sparkie Roast with Gravy (Ore Muncher)": 5.55,
-    "Artifact Find / ⛏️ Sparkie Roast with Gravy (Ore Muncher) / Sparkie Roast with Gravy (Ore Muncher)": 455,
-    "Artifact Find / ⛏️ Sparkie Roast with Gravy (Ore Muncher) / Sparkie Roast with Gravy (Ore Muncher) / OreMunch(\"UpgBonus\", 0, 2)": 455,
-    "Artifact Find / ➕ Additive Pool": 87.93446821460027,
+    "Artifact Find / ⛏️ Sparkie Roast with Gravy (Ore Muncher)": 5.25,
+    "Artifact Find / ⛏️ Sparkie Roast with Gravy (Ore Muncher) / Sparkie Roast with Gravy (Ore Muncher)": 425,
+    "Artifact Find / ⛏️ Sparkie Roast with Gravy (Ore Muncher) / Sparkie Roast with Gravy (Ore Muncher) / OreMunch(\"UpgBonus\", 0, 2)": 425,
+    "Artifact Find / ➕ Additive Pool": 87.36464201460026,
     "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 32)": 353.46534653465346,
     "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 32) / ArcadeBonus(32)": 353.46534653465346,
     "Artifact Find / ➕ Additive Pool / Artifact Find Arcade Bonus (Arcade 66)": 120.59701492537313,
@@ -32,10 +32,10 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / ➕ Additive Pool / Boat Captain (Artifact Find Chance) / CaptBonusCalc(3, 0)": 2345,
     "Artifact Find / ➕ Additive Pool / Captains of type 6": 500,
     "Artifact Find / ➕ Additive Pool / Captains of type 6 / NONdummies.60": 20,
-    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2)": 1141.6719599999997,
-    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2) / FarmingStuffs(\"StickerBonus\", 2, 99)": 1141.6719599999997,
-    "Artifact Find / ➕ Additive Pool / Fauxory Tusk (Artifact 3)": 2716,
-    "Artifact Find / ➕ Additive Pool / Fauxory Tusk (Artifact 3) / Sailing(\"ArtifactBonus\", 3, 0)": 2716,
+    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2)": 1077.68934,
+    "Artifact Find / ➕ Additive Pool / Chocotastic Muffin Sticker (Sticker 2) / FarmingStuffs(\"StickerBonus\", 2, 99)": 1077.68934,
+    "Artifact Find / ➕ Additive Pool / Fauxory Tusk (Artifact 3)": 2723,
+    "Artifact Find / ➕ Additive Pool / Fauxory Tusk (Artifact 3) / Sailing(\"ArtifactBonus\", 3, 0)": 2723,
     "Artifact Find / ➕ Additive Pool / Higher Artifact Find Chance Shiny Pet (Breeding 21)": 180,
     "Artifact Find / ➕ Additive Pool / Higher Artifact Find Chance Shiny Pet (Breeding 21) / Breeding(\"ShinyBonusS\", \"Nah\", 21, -1)": 180,
     "Artifact Find / ➕ Additive Pool / Sailing Artifact Chance (Fractal Island 3)": 20,
@@ -53,9 +53,9 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / 🌟 Glowing Veil (Pristine Charm 2)": 1.4,
     "Artifact Find / 🌟 Glowing Veil (Pristine Charm 2) / Glowing Veil (Pristine Charm 2)": 40,
     "Artifact Find / 🌟 Glowing Veil (Pristine Charm 2) / Glowing Veil (Pristine Charm 2) / Ninja(\"PristineBon\", 2, 0)": 40,
-    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45)": 1.2734136830911025,
-    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45) / 5 Leaf Clover (Exotic Market 45)": 27.341368309110244,
-    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45) / 5 Leaf Clover (Exotic Market 45) / FarmingStuffs(\"ExoticBonusQTY\", 45, 0)": 27.341368309110244,
+    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45)": 1.2258343634116193,
+    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45) / 5 Leaf Clover (Exotic Market 45)": 22.58343634116193,
+    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45) / 5 Leaf Clover (Exotic Market 45) / FarmingStuffs(\"ExoticBonusQTY\", 45, 0)": 22.58343634116193,
     "Artifact Find / 🍣 Cucumber Uramaki (Sushi Tier 8)": 1.3,
     "Artifact Find / 🍣 Cucumber Uramaki (Sushi Tier 8) / Cucumber Uramaki (Sushi Tier 8) — artifact find chance (RoG Bonus 7)": 30,
     "Artifact Find / 🍣 Cucumber Uramaki (Sushi Tier 8) / Cucumber Uramaki (Sushi Tier 8) — artifact find chance (RoG Bonus 7) / SushiStuff(\"RoG_BonusQTY\", 7, 0)": 30,
@@ -116,10 +116,10 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / 🦈 Killroy Skull Shop (Artifact Find)": 1.9221183800623054,
     "Artifact Find / 🦈 Killroy Skull Shop (Artifact Find) / Artifact Find Chance (Killroy Skull Shop 11)": 1.9221183800623054,
     "Artifact Find / 🦈 Killroy Skull Shop (Artifact Find) / Artifact Find Chance (Killroy Skull Shop 11) / RandomEvent(\"KillroyBonuses\", 0, 0)": 1.9221183800623054,
-    "Artifact Find / 🧪 Turtle Tisane (Vial 74)": 5.1392,
-    "Artifact Find / 🧪 Turtle Tisane (Vial 74) / Turtle Tisane (Vial 74)": 413.92,
-    "Artifact Find / 🧪 Turtle Tisane (Vial 74) / Turtle Tisane (Vial 74) / DNSM.AlchVials(\"6turtle\")": 413.92,
-    "Artifact Find / 🧪 Turtle Tisane (Vial 74) / Turtle Tisane (Vial 74) / DNSM.AlchVials(\"6turtle\") / CauldronStats(\"VialBonus\", 4, 74, 0)": 413.92,
+    "Artifact Find / 🧪 Turtle Tisane (Vial 74)": 5.16,
+    "Artifact Find / 🧪 Turtle Tisane (Vial 74) / Turtle Tisane (Vial 74)": 416,
+    "Artifact Find / 🧪 Turtle Tisane (Vial 74) / Turtle Tisane (Vial 74) / DNSM.AlchVials(\"6turtle\")": 416,
+    "Artifact Find / 🧪 Turtle Tisane (Vial 74) / Turtle Tisane (Vial 74) / DNSM.AlchVials(\"6turtle\") / CauldronStats(\"VialBonus\", 4, 74, 0)": 416,
     "Artifact Find / 🧪 Turtle Tisane (Vial 74) / Turtle Tisane (Vial 74) / DNSM.AlchVials(\"6turtle\") / CauldronStats(\"VialBonus\", 4, 74, 0) / MainframeBonus(10)": 2,
     "Artifact Find / 🧪 Turtle Tisane (Vial 74) / Turtle Tisane (Vial 74) / DNSM.AlchVials(\"6turtle\") / CauldronStats(\"VialBonus\", 4, 74, 0) / MainframeBonus(10) / GenINFO[92][10]": 1,
     "Artifact Find / 🪼 Sapphire Ring (Jelly Obstruction 20)": 1.2,
