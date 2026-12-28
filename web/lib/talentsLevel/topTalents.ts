@@ -13,13 +13,13 @@
 // default tree (they would all resolve to identical numbers anyway).
 // Auto-refreshed by scripts/update-top-talents.ts.
 //
-// Snapshot generated: 2026-12-25T11:26:50.355Z
-// Players scanned: 91
+// Snapshot generated: 2026-12-28T12:53:10.864Z
+// Players scanned: 93
 
 import type { ArkhNode } from "../dropRate/node";
 
-export const HYPO_TALENTS_GENERATED_AT = "2026-12-25T11:26:50.355Z";
-export const HYPO_TALENTS_PLAYERS_SCANNED = 91;
+export const HYPO_TALENTS_GENERATED_AT = "2026-12-28T12:53:10.864Z";
+export const HYPO_TALENTS_PLAYERS_SCANNED = 93;
 
 export const HYPO_DEFAULT_TREE: ArkhNode = {
   "name": "Effective Level",
@@ -782,7 +782,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Divinity Lv",
-              "val": 1070,
+              "val": 1087,
               "fmt": "raw"
             },
             {
@@ -894,7 +894,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Player Lv",
-              "val": 2116,
+              "val": 2122,
               "fmt": "raw",
               "note": "Lv0[0]"
             }
@@ -1717,7 +1717,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Divinity Lv",
-                "val": 1070,
+                "val": 1087,
                 "fmt": "raw"
               },
               {
@@ -1829,7 +1829,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Player Lv",
-                "val": 2116,
+                "val": 2122,
                 "fmt": "raw",
                 "note": "Lv0[0]"
               }
