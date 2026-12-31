@@ -13,13 +13,13 @@
 // default tree (they would all resolve to identical numbers anyway).
 // Auto-refreshed by scripts/update-top-talents.ts.
 //
-// Snapshot generated: 2026-12-28T12:53:10.864Z
-// Players scanned: 93
+// Snapshot generated: 2026-12-31T12:01:14.323Z
+// Players scanned: 91
 
 import type { ArkhNode } from "../dropRate/node";
 
-export const HYPO_TALENTS_GENERATED_AT = "2026-12-28T12:53:10.864Z";
-export const HYPO_TALENTS_PLAYERS_SCANNED = 93;
+export const HYPO_TALENTS_GENERATED_AT = "2026-12-31T12:01:14.323Z";
+export const HYPO_TALENTS_PLAYERS_SCANNED = 91;
 
 export const HYPO_DEFAULT_TREE: ArkhNode = {
   "name": "Effective Level",
@@ -31,13 +31,13 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
       "name": "Base Level",
       "val": 441,
       "fmt": "raw",
-      "note": "min(invested, cap) — owner: Skotchz",
+      "note": "min(invested, cap) — owner: Scotchz",
       "children": [
         {
           "name": "Points Invested",
           "val": 441,
           "fmt": "raw",
-          "note": "actual save — owner: Skotchz"
+          "note": "actual save — owner: Scotchz"
         },
         {
           "name": "Max Book Lv Cap",
@@ -255,7 +255,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
       "fmt": "+",
       "children": [
         {
-          "name": "Symbols Of Beyond ~g (Talent 374)",
+          "name": "Symbols of Beyond ~R (Talent 149)",
           "val": 23,
           "fmt": "raw",
           "note": "intervalAdd(1,20,441)",
@@ -264,13 +264,13 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
               "name": "Base Level",
               "val": 441,
               "fmt": "raw",
-              "note": "min(invested, cap) — owner: Skotchz",
+              "note": "min(invested, cap) — owner: Scotchz",
               "children": [
                 {
                   "name": "Points Invested",
                   "val": 441,
                   "fmt": "raw",
-                  "note": "actual save — owner: Skotchz"
+                  "note": "actual save — owner: Scotchz"
                 },
                 {
                   "name": "Max Book Lv Cap",
@@ -511,7 +511,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
             },
             {
               "name": "Family Guy Multi (×) — potential buff",
-              "val": 1.3584199584199583,
+              "val": 1.3584631360332295,
               "fmt": "raw",
               "note": "1 + decay(x1, x2, Base+Bonus)/100",
               "children": [
@@ -744,15 +744,9 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
                 },
                 {
                   "name": "Bonus Levels",
-                  "val": 296,
+                  "val": 297,
                   "fmt": "+",
                   "note": "Σ ATL (unbuffed FB68, excl. super)"
-                },
-                {
-                  "name": "Super Levels",
-                  "val": 125,
-                  "fmt": "+",
-                  "note": "Spelunk super talent (separated)"
                 }
               ]
             }
@@ -782,7 +776,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Divinity Lv",
-              "val": 1087,
+              "val": 1089,
               "fmt": "raw"
             },
             {
@@ -894,7 +888,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Player Lv",
-              "val": 2122,
+              "val": 2149,
               "fmt": "raw",
               "note": "Lv0[0]"
             }
@@ -972,13 +966,13 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
         "name": "Base Level",
         "val": 441,
         "fmt": "raw",
-        "note": "min(invested, cap) — owner: Skotchz",
+        "note": "min(invested, cap) — owner: Scotchz",
         "children": [
           {
             "name": "Points Invested",
             "val": 441,
             "fmt": "raw",
-            "note": "actual save — owner: Skotchz"
+            "note": "actual save — owner: Scotchz"
           },
           {
             "name": "Max Book Lv Cap",
@@ -1196,7 +1190,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
         "fmt": "+",
         "children": [
           {
-            "name": "Symbols Of Beyond ~g (Talent 374)",
+            "name": "Symbols of Beyond ~R (Talent 149)",
             "val": 23,
             "fmt": "raw",
             "note": "intervalAdd(1,20,441)",
@@ -1205,13 +1199,13 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
                 "name": "Base Level",
                 "val": 441,
                 "fmt": "raw",
-                "note": "min(invested, cap) — owner: Skotchz",
+                "note": "min(invested, cap) — owner: Scotchz",
                 "children": [
                   {
                     "name": "Points Invested",
                     "val": 441,
                     "fmt": "raw",
-                    "note": "actual save — owner: Skotchz"
+                    "note": "actual save — owner: Scotchz"
                   },
                   {
                     "name": "Max Book Lv Cap",
@@ -1443,16 +1437,16 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
                 "note": "max across account — 1 mage char",
                 "children": [
                   {
-                    "name": "Char 1 Lv",
-                    "val": 2016,
+                    "name": "Char 5 Lv",
+                    "val": 2037,
                     "fmt": "raw",
-                    "note": "Mirakki — elemental sorcerer (cls 34) — ACTIVE char (gets Family Guy buff if it wins the slot)"
+                    "note": "Skootchz — elemental sorcerer (cls 34) — ACTIVE char (gets Family Guy buff if it wins the slot)"
                   }
                 ]
               },
               {
                 "name": "Family Guy Multi (×) — potential buff",
-                "val": 1.3582463465553236,
+                "val": 1.3584631360332295,
                 "fmt": "raw",
                 "note": "1 + decay(x1, x2, Base+Bonus)/100",
                 "children": [
@@ -1685,9 +1679,15 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
                   },
                   {
                     "name": "Bonus Levels",
-                    "val": 296,
+                    "val": 297,
                     "fmt": "+",
                     "note": "Σ ATL (unbuffed FB68, excl. super)"
+                  },
+                  {
+                    "name": "Super Levels",
+                    "val": 125,
+                    "fmt": "+",
+                    "note": "Spelunk super talent (separated)"
                   }
                 ]
               }
@@ -1717,7 +1717,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Divinity Lv",
-                "val": 1087,
+                "val": 1089,
                 "fmt": "raw"
               },
               {
@@ -1829,7 +1829,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Player Lv",
-                "val": 2122,
+                "val": 2149,
                 "fmt": "raw",
                 "note": "Lv0[0]"
               }
