@@ -4,14 +4,14 @@
 // pass (the same math a real save uses), gated PER CLASS for the formula's
 // class talents. Use topAfkFlatForClass(classKey).
 // Large file: lazy-load it, don't import statically.
-// Generated 2026-12-31T11:54:41.717Z · 90 players. Refresh: scripts/update-top-afk.ts.
+// Generated 2027-01-01T12:09:31.721Z · 91 players. Refresh: scripts/update-top-afk.ts.
 
 type FlatMap = Readonly<Record<string, number>>;
 
 export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
   "archer": {
-    "AFK Gains Rate": 3476.8888093876153,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.7518986210286,
+    "AFK Gains Rate": 3477.203185486049,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.78478862958383,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Bundle": 30,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Bundle / BundlesReceived.bun_u": 1,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains (Divinity Minor Bonus 5)": 338.54326344510184,
@@ -40,8 +40,8 @@ export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains (Winner Bonus 11) / Summoning(\"WinBonus\", 11, 0)": 233.688,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains Rate Arcade Bonus (Arcade 6)": 8.039800995024876,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains Rate Arcade Bonus (Arcade 6) / ArcadeBonus(6)": 8.039800995024876,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment)": 1345.4369343065691,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment) / EtcBonuses(\"59\")": 1345.4369343065691,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment)": 1348.7259351620949,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment) / EtcBonuses(\"59\")": 1348.7259351620949,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Axolotl (Companion 25)": 50,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Axolotl (Companion 25) / Companions(25)": 50,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Base fighting rate (40%)": 40,
@@ -121,8 +121,8 @@ export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "AFK Gains Rate / 🦪 The Clamworks": 1,
   },
   "beginner": {
-    "AFK Gains Rate": 3476.8888093876153,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.7518986210286,
+    "AFK Gains Rate": 3477.203185486049,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.78478862958383,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Bundle": 30,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Bundle / BundlesReceived.bun_u": 1,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains (Divinity Minor Bonus 5)": 338.54326344510184,
@@ -151,8 +151,8 @@ export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains (Winner Bonus 11) / Summoning(\"WinBonus\", 11, 0)": 233.688,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains Rate Arcade Bonus (Arcade 6)": 8.039800995024876,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains Rate Arcade Bonus (Arcade 6) / ArcadeBonus(6)": 8.039800995024876,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment)": 1345.4369343065691,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment) / EtcBonuses(\"59\")": 1345.4369343065691,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment)": 1348.7259351620949,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment) / EtcBonuses(\"59\")": 1348.7259351620949,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Axolotl (Companion 25)": 50,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Axolotl (Companion 25) / Companions(25)": 50,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Base fighting rate (40%)": 40,
@@ -232,8 +232,8 @@ export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "AFK Gains Rate / 🦪 The Clamworks": 1,
   },
   "mage": {
-    "AFK Gains Rate": 3476.8888093876153,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.7518986210286,
+    "AFK Gains Rate": 3477.203185486049,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.78478862958383,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Bundle": 30,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Bundle / BundlesReceived.bun_u": 1,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains (Divinity Minor Bonus 5)": 338.54326344510184,
@@ -262,8 +262,8 @@ export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains (Winner Bonus 11) / Summoning(\"WinBonus\", 11, 0)": 233.688,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains Rate Arcade Bonus (Arcade 6)": 8.039800995024876,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains Rate Arcade Bonus (Arcade 6) / ArcadeBonus(6)": 8.039800995024876,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment)": 1345.4369343065691,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment) / EtcBonuses(\"59\")": 1345.4369343065691,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment)": 1348.7259351620949,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment) / EtcBonuses(\"59\")": 1348.7259351620949,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Axolotl (Companion 25)": 50,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Axolotl (Companion 25) / Companions(25)": 50,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Base fighting rate (40%)": 40,
@@ -343,8 +343,8 @@ export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "AFK Gains Rate / 🦪 The Clamworks": 1,
   },
   "warrior": {
-    "AFK Gains Rate": 3476.8888093876153,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.7518986210286,
+    "AFK Gains Rate": 3477.203185486049,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.78478862958383,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Bundle": 30,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Bundle / BundlesReceived.bun_u": 1,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains (Divinity Minor Bonus 5)": 338.54326344510184,
@@ -373,8 +373,8 @@ export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains (Winner Bonus 11) / Summoning(\"WinBonus\", 11, 0)": 233.688,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains Rate Arcade Bonus (Arcade 6)": 8.039800995024876,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / AFK Gains Rate Arcade Bonus (Arcade 6) / ArcadeBonus(6)": 8.039800995024876,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment)": 1345.4369343065691,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment) / EtcBonuses(\"59\")": 1345.4369343065691,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment)": 1348.7259351620949,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / All AFK Gain (Equipment) / EtcBonuses(\"59\")": 1348.7259351620949,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Axolotl (Companion 25)": 50,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Axolotl (Companion 25) / Companions(25)": 50,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Base fighting rate (40%)": 40,
@@ -458,26 +458,26 @@ export const TOP_AFK_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
 // Keyed "family:profile" — the class talents a profile adds back.
 export const TOP_AFK_PROFILE_OVERRIDES: Readonly<Record<string, FlatMap>> = {
   "archer:t268": {
-    "AFK Gains Rate": 3478.69498966652,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.9408610934348,
+    "AFK Gains Rate": 3479.009365764954,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.97375110199005,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Idle Shooting (Talent 268)": 18.896247240618102,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Idle Shooting (Talent 268) / GetTalentNumber(1, 268)": 18.896247240618102,
   },
   "beginner:t79": {
-    "AFK Gains Rate": 3478.8238191453506,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.9543392257802,
+    "AFK Gains Rate": 3479.138195243785,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.9872292343355,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Sleepin' On The Job (Talent 79)": 20.244060475161987,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Sleepin' On The Job (Talent 79) / GetTalentNumber(1, 79)": 20.244060475161987,
   },
   "mage:t448": {
-    "AFK Gains Rate": 3478.6910016492357,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.9404438673058,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / Idle Casting (Talent 448)": 18.854524627720505,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool / Idle Casting (Talent 448) / GetTalentNumber(1, 448)": 18.854524627720505,
+    "AFK Gains Rate": 3479.0022826465583,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.9730100665685,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / Idle Casting (Talent 448)": 18.822143698468786,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool / Idle Casting (Talent 448) / GetTalentNumber(1, 448)": 18.822143698468786,
   },
   "warrior:t88": {
-    "AFK Gains Rate": 3478.69475625682,
-    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.940836674126,
+    "AFK Gains Rate": 3479.0091323552538,
+    "AFK Gains Rate / ⚔️ Fighting AFK pool": 363.9737266826812,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Idle Brawling (Talent 88)": 18.893805309734514,
     "AFK Gains Rate / ⚔️ Fighting AFK pool / Idle Brawling (Talent 88) / GetTalentNumber(1, 88)": 18.893805309734514,
   },

@@ -2,13 +2,13 @@
 // best-of-each-source pools of every char run through ONE combine() pass
 // (the same math a real save uses), no class talents gated. Use topArtifactFlatForClass(classKey).
 // Large file: lazy-load it, don't import statically.
-// Generated 2026-12-31T11:58:59.195Z · 90 players. Refresh: scripts/update-top-artifact.ts.
+// Generated 2027-01-01T12:12:49.381Z · 91 players. Refresh: scripts/update-top-artifact.ts.
 
 type FlatMap = Readonly<Record<string, number>>;
 
 export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
   "all": {
-    "Artifact Find": 293473753179078820000,
+    "Artifact Find": 364762408550403300000,
     "Artifact Find / ☠️ Davey Jones": 16.799999999999997,
     "Artifact Find / ☠️ Davey Jones / Davey Jones": 16.799999999999997,
     "Artifact Find / ☠️ Davey Jones / Davey Jones / Sailing(\"DaveyJonesBonus\", 0, 0)": 16.799999999999997,
@@ -47,15 +47,15 @@ export const TOP_ARTI_FAMILY_FLAT: Readonly<Record<string, FlatMap>> = {
     "Artifact Find / ⭐ Artifosho Star Sign": 2.5,
     "Artifact Find / ⭐ Artifosho Star Sign / Artifosho (Star Sign 61)": 150,
     "Artifact Find / ⭐ Artifosho Star Sign / Artifosho (Star Sign 61) / DNSM.StarSigns(\"61\")": 150,
-    "Artifact Find / 🌊 Nightmariner": 1062.2067930193282,
-    "Artifact Find / 🌊 Nightmariner / Nightmariner (Menagerie)": 1062.2067930193282,
-    "Artifact Find / 🌊 Nightmariner / Nightmariner (Menagerie) / MenagerieStuff(\"NightmarinerBon\", 0, 0)": 1062.2067930193282,
+    "Artifact Find / 🌊 Nightmariner": 1086.2132016822088,
+    "Artifact Find / 🌊 Nightmariner / Nightmariner (Menagerie)": 1086.2132016822088,
+    "Artifact Find / 🌊 Nightmariner / Nightmariner (Menagerie) / MenagerieStuff(\"NightmarinerBon\", 0, 0)": 1086.2132016822088,
     "Artifact Find / 🌟 Glowing Veil (Pristine Charm 2)": 1.4,
     "Artifact Find / 🌟 Glowing Veil (Pristine Charm 2) / Glowing Veil (Pristine Charm 2)": 40,
     "Artifact Find / 🌟 Glowing Veil (Pristine Charm 2) / Glowing Veil (Pristine Charm 2) / Ninja(\"PristineBon\", 2, 0)": 40,
-    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45)": 1.2734136830911025,
-    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45) / 5 Leaf Clover (Exotic Market 45)": 27.341368309110244,
-    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45) / 5 Leaf Clover (Exotic Market 45) / FarmingStuffs(\"ExoticBonusQTY\", 45, 0)": 27.341368309110244,
+    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45)": 1.5477624934703118,
+    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45) / 5 Leaf Clover (Exotic Market 45)": 54.77624934703117,
+    "Artifact Find / 🌿 5 Leaf Clover (Exotic Market 45) / 5 Leaf Clover (Exotic Market 45) / FarmingStuffs(\"ExoticBonusQTY\", 45, 0)": 54.77624934703117,
     "Artifact Find / 🍣 Cucumber Uramaki (Sushi Tier 8)": 1.3,
     "Artifact Find / 🍣 Cucumber Uramaki (Sushi Tier 8) / Cucumber Uramaki (Sushi Tier 8) — artifact find chance (RoG Bonus 7)": 30,
     "Artifact Find / 🍣 Cucumber Uramaki (Sushi Tier 8) / Cucumber Uramaki (Sushi Tier 8) — artifact find chance (RoG Bonus 7) / SushiStuff(\"RoG_BonusQTY\", 7, 0)": 30,

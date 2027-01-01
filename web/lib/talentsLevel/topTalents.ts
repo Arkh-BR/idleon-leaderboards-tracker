@@ -13,13 +13,13 @@
 // default tree (they would all resolve to identical numbers anyway).
 // Auto-refreshed by scripts/update-top-talents.ts.
 //
-// Snapshot generated: 2026-12-31T12:01:14.323Z
-// Players scanned: 91
+// Snapshot generated: 2027-01-01T12:14:30.585Z
+// Players scanned: 92
 
 import type { ArkhNode } from "../dropRate/node";
 
-export const HYPO_TALENTS_GENERATED_AT = "2026-12-31T12:01:14.323Z";
-export const HYPO_TALENTS_PLAYERS_SCANNED = 91;
+export const HYPO_TALENTS_GENERATED_AT = "2027-01-01T12:14:30.585Z";
+export const HYPO_TALENTS_PLAYERS_SCANNED = 92;
 
 export const HYPO_DEFAULT_TREE: ArkhNode = {
   "name": "Effective Level",
@@ -497,7 +497,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Best Mage Lv",
-              "val": 2041,
+              "val": 2046,
               "fmt": "raw",
               "note": "max across account — 1 mage char",
               "children": [
@@ -888,7 +888,7 @@ export const HYPO_DEFAULT_TREE: ArkhNode = {
           "children": [
             {
               "name": "Player Lv",
-              "val": 2149,
+              "val": 2150,
               "fmt": "raw",
               "note": "Lv0[0]"
             }
@@ -1432,7 +1432,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Best Mage Lv",
-                "val": 2041,
+                "val": 2046,
                 "fmt": "raw",
                 "note": "max across account — 1 mage char",
                 "children": [
@@ -1829,7 +1829,7 @@ export const HYPO_TREE_OVERRIDES: Record<string, ArkhNode> = {
             "children": [
               {
                 "name": "Player Lv",
-                "val": 2149,
+                "val": 2150,
                 "fmt": "raw",
                 "note": "Lv0[0]"
               }
